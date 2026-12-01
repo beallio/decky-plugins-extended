@@ -211,7 +211,7 @@ https://github.com/sonck201/warp-deck
 https://github.com/th3pajay/DeckyNews
 https://github.com/TochaRude/VPN-WoL-Decky
 https://github.com/Hintay/decky-rustdeck
-https://github.com/kedMertens/steamdbDeckyButton
+https://github.com/evkosenk/steamdbDeckyButton
 https://github.com/mysteriousHerb/just-clock
 https://github.com/SethPDA/Decky-Audio-Switcher
 https://github.com/SnakeTheDev/decky-display
@@ -242,4 +242,8 @@ https://github.com/JDLKMR/Remove-Decky-Warnings
 https://github.com/JDLKMR/Decky-AppID-Lister
 https://github.com/JasperJz/hhd-decky-steamos-ally
 https://github.com/shikamaru2694/CuivarPulse
+https://github.com/JDLKMR/Decky-3D-Game-Cases
+https://github.com/JDLKMR/Decky-Cover-Overlayer
+https://github.com/JDLKMR/Decky-Collections-Shortcut
+https://github.com/JDLKMR/Decky-CheevoViewer
 https://github.com/soullegacyvn-ux/Master-Browser
