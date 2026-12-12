@@ -1,11 +1,11 @@
 {
-  "captured_at": "2026-12-11T08:50:49.904452+00:00",
+  "captured_at": "2026-12-12T05:01:39.795875+00:00",
   "stable": [
     {
       "author": "Wayne Heaney",
       "created": "2024-01-08T16:36:17Z",
       "description": "Virtual display, VR-Lite, and Follow modes for supported XR glasses",
-      "downloads": 52467,
+      "downloads": 52478,
       "id": 1,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/XR%20Gaming-9d81059ecd13e79204fff23ce47e20abc422f41e22c50e3e2d8c1cad2ded8e99.png",
       "name": "XR Gaming",
@@ -21,14 +21,14 @@
         "xreal"
       ],
       "updated": "2026-10-20T18:57:24Z",
-      "updates": 38448,
+      "updates": 38465,
       "versions": [
         {
           "created": "2026-10-20T18:57:24Z",
-          "downloads": 1152,
+          "downloads": 1163,
           "hash": "b73c6b697b4f588b789d1d77be27e46512d4aa133df43128bbeafc48b1905892",
           "name": "1.6.2",
-          "updates": 3038
+          "updates": 3055
         },
         {
           "created": "2026-04-02T00:44:38Z",
@@ -170,7 +170,7 @@
       "author": "DeckThemes",
       "created": "2023-04-06T02:44:54Z",
       "description": "Dynamically loads themes developed with CSS into the Steam UI. For more information, visit deckthemes.com.",
-      "downloads": 1698261,
+      "downloads": 1698959,
       "id": 7,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/CSS%20Loader-521e6e0b59bd89ba3632f15b7a1463cb96127a8a43449d487a4e49b1f1cbafe2.png",
       "name": "CSS Loader",
@@ -178,25 +178,25 @@
         "style"
       ],
       "updated": "2026-10-19T23:43:49Z",
-      "updates": 513812,
+      "updates": 514789,
       "versions": [
         {
           "created": "2026-10-19T23:43:49Z",
-          "downloads": 49823,
+          "downloads": 50519,
           "hash": "99beaf1374af82408e6d056e0b0147e5fca544e1035fa7ab88419231697bc231",
           "name": "2.1.3",
-          "updates": 156295
+          "updates": 157269
         },
         {
           "created": "2024-07-06T11:37:37Z",
-          "downloads": 1162364,
+          "downloads": 1162365,
           "hash": "1a1e8f4dded8494febe56df16429ef5bba1e5b8feb3fd989d5808fbef0d71350",
           "name": "2.1.2",
-          "updates": 207526
+          "updates": 207528
         },
         {
           "created": "2024-04-19T09:21:43Z",
-          "downloads": 216725,
+          "downloads": 216726,
           "hash": "9f83a4c8a95c1e71a56dd375d4ab137d1e2ed9f0e037dbf39a81fa31b65070a4",
           "name": "2.1.1",
           "updates": 1981
@@ -206,7 +206,7 @@
           "downloads": 111091,
           "hash": "188d67cdb5d4f407d6ed000c50592be2377af927f67925bc5e41b20b22c001dd",
           "name": "2.1.0",
-          "updates": 1484
+          "updates": 1485
         },
         {
           "created": "2024-02-27T10:29:40Z",
@@ -390,7 +390,7 @@
       "author": "Scrumplex",
       "created": "2022-11-19T22:42:09Z",
       "description": "Adjust color settings of your Deck",
-      "downloads": 529556,
+      "downloads": 529686,
       "id": 10,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/vibrantDeck-cf0a9fb5eaed94bf5ab0d94a3440ad97b1f555dfafaa21eb65e0ab2a683046b1.jpg",
       "name": "vibrantDeck",
@@ -399,14 +399,14 @@
         "vibrant"
       ],
       "updated": "2024-05-19T18:25:52Z",
-      "updates": 105833,
+      "updates": 105851,
       "versions": [
         {
           "created": "2024-05-19T18:25:52Z",
-          "downloads": 432712,
+          "downloads": 432842,
           "hash": "272f6f3cd66c5d5c9b50ff46463ad509c8afc014633febd22046ff1aee52ee0f",
           "name": "2.0.1",
-          "updates": 66102
+          "updates": 66120
         },
         {
           "created": "2024-01-20T03:58:15Z",
@@ -534,7 +534,7 @@
       "author": "NGnius",
       "created": "2022-08-08T21:02:27Z",
       "description": "Fan controls",
-      "downloads": 176876,
+      "downloads": 176949,
       "id": 11,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Fantastic-b4e4df9c5e23c0a8138f4f0963e59b8eed54b41993bb6d6e0b13ceb22277f752.png",
       "name": "Fantastic",
@@ -544,21 +544,21 @@
         "utility"
       ],
       "updated": "2024-03-17T01:04:49Z",
-      "updates": 35519,
+      "updates": 35525,
       "versions": [
         {
           "created": "2024-03-17T01:04:49Z",
-          "downloads": 158246,
+          "downloads": 158319,
           "hash": "a70f291d2ba681fb6757c0c7e139d3fadd9a350cf3f755a9a1f668cae18b8b8a",
           "name": "0.5.1",
-          "updates": 16809
+          "updates": 16814
         },
         {
           "created": "2024-01-08T17:16:24Z",
           "downloads": 13668,
           "hash": "da4e7e0262b21c1c4018ff7e07c2bc30528667f18ffd4c0229b6582ab45f830e",
           "name": "0.5.0",
-          "updates": 16977
+          "updates": 16978
         },
         {
           "created": "2023-05-30T18:30:44Z",
@@ -623,7 +623,7 @@
       "author": "Miro Bouma",
       "created": "2023-03-18T00:48:06Z",
       "description": "Control running media players using the DBUS interface (MPRIS). Media player has to be started through game mode.",
-      "downloads": 77643,
+      "downloads": 77653,
       "id": 12,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MusicControl-d48fd63af4abfc35b9acd75e907d3c081538f4726d5ef95b35c00b035c540b25.png",
       "name": "MusicControl",
@@ -637,7 +637,7 @@
       "versions": [
         {
           "created": "2024-08-12T00:00:36Z",
-          "downloads": 77456,
+          "downloads": 77466,
           "hash": "246b89fd653c60a735b1cc401d1b0937d5cb969eea9024561661ff741f081d62",
           "name": "1.1.6",
           "updates": 14284
@@ -719,7 +719,7 @@
       "author": "popsUlfr & wynn1212 & AkazaRenn",
       "created": "2022-08-17T20:32:47Z",
       "description": "Pause/Resume games to redirect resources and even play/stop apps that don't natively have an immediate option to do so.",
-      "downloads": 2981,
+      "downloads": 3041,
       "id": 13,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Pause%20Games-14da87b69a6682d5cee6644f03daa6e4b13655ef96061f097d963ac84a5ef9af.jpg",
       "name": "Pause Games",
@@ -735,14 +735,14 @@
         "suspend"
       ],
       "updated": "2026-10-20T15:04:35Z",
-      "updates": 15402,
+      "updates": 15495,
       "versions": [
         {
           "created": "2026-10-20T15:04:35Z",
-          "downloads": 2970,
+          "downloads": 3030,
           "hash": "4aefdfb0ef25dea9c6d9fd037731c8b99ee8a1be966c2f7d5b0602112ef29f62",
           "name": "1.0.3",
-          "updates": 15388
+          "updates": 15481
         },
         {
           "created": "2026-09-02T05:19:14Z",
@@ -828,7 +828,7 @@
       "author": "Schelstraete Bart",
       "created": "2023-04-01T16:53:50Z",
       "description": "Display tappable ProtonDB badges on your game pages",
-      "downloads": 1077162,
+      "downloads": 1077587,
       "id": 14,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/ProtonDB%20Badges-aa57ab7fbf2d1fcbd51e8d671c7e702405df674aeac6de039f77a135c8c7586a.png",
       "name": "ProtonDB Badges",
@@ -836,21 +836,21 @@
         "protondb"
       ],
       "updated": "2026-10-14T08:00:23Z",
-      "updates": 564396,
+      "updates": 565022,
       "versions": [
         {
           "created": "2026-10-14T08:00:23Z",
-          "downloads": 38006,
+          "downloads": 38431,
           "hash": "90a3453ac02709cad64096e7539fd8141fa56f99ae3441fc24a4990dc9684358",
           "name": "1.3.4",
-          "updates": 121251
+          "updates": 121876
         },
         {
           "created": "2026-01-07T23:08:55Z",
           "downloads": 251722,
           "hash": "54fadb8faec26bb8667a6fd7c61167bc4e5584414f142ae455c74a381ee23891",
           "name": "1.2.0",
-          "updates": 233077
+          "updates": 233078
         },
         {
           "created": "2024-09-12T07:11:13Z",
@@ -943,7 +943,7 @@
       "author": "EMERALD0874 & Beebles",
       "created": "2022-08-22T17:46:47Z",
       "description": "Replaces Steam UI sound effects with custom sounds and adds music to menus.",
-      "downloads": 448367,
+      "downloads": 448594,
       "id": 16,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Audio%20Loader.png",
       "name": "Audio Loader",
@@ -953,21 +953,21 @@
         "style"
       ],
       "updated": "2025-10-05T02:33:03Z",
-      "updates": 187538,
+      "updates": 187575,
       "versions": [
         {
           "created": "2025-10-05T02:33:03Z",
-          "downloads": 167261,
+          "downloads": 167488,
           "hash": "fd5a090c2e2cd4da6723d7bd08937ab31b9f8d4663510431713da531343e303f",
           "name": "1.6.1",
-          "updates": 95183
+          "updates": 95218
         },
         {
           "created": "2024-10-22T18:42:34Z",
           "downloads": 151475,
           "hash": "0c104f697dc99d54601446495964b407d6b61786e0b029117db3a597d63eeb61",
           "name": "1.6.0",
-          "updates": 56562
+          "updates": 56564
         },
         {
           "created": "2024-01-20T04:20:45Z",
@@ -1074,7 +1074,7 @@
       "author": "Outpox",
       "created": "2022-08-29T21:57:20Z",
       "description": "Quickly connect to your already paired bluetooth devices.",
-      "downloads": 536697,
+      "downloads": 536862,
       "id": 18,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Bluetooth-c04d77cc7911ae2ed69cf648dc7066b0c27b150c3fe1043ca7d0956338464826.png",
       "name": "Bluetooth",
@@ -1083,14 +1083,14 @@
         "utility"
       ],
       "updated": "2026-10-23T15:11:19Z",
-      "updates": 179085,
+      "updates": 179302,
       "versions": [
         {
           "created": "2026-10-23T15:11:19Z",
-          "downloads": 10268,
+          "downloads": 10433,
           "hash": "f07f7b74f31da15b5e3a8234a3f00faa01365b56b8f496aca7bb79120be7b8a5",
           "name": "3.1.1",
-          "updates": 28794
+          "updates": 29011
         },
         {
           "created": "2026-10-20T15:53:31Z",
@@ -1176,7 +1176,7 @@
       "author": "popsUlfr",
       "created": "2022-09-01T18:13:26Z",
       "description": "Quickly scribble down important codes or notes during your play sessions.",
-      "downloads": 55142,
+      "downloads": 55158,
       "id": 19,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Notebook-57e1f714c85cf8b3b19da9ef5ce2df0af004fa3b193a40fee831ae7a5795b077.png",
       "name": "Notebook",
@@ -1189,14 +1189,14 @@
         "write"
       ],
       "updated": "2024-07-31T01:16:56Z",
-      "updates": 5279,
+      "updates": 5280,
       "versions": [
         {
           "created": "2024-07-31T01:16:56Z",
-          "downloads": 40977,
+          "downloads": 40993,
           "hash": "c35b09de4bba4b4157fbe84cb7b0d20fc3924f78fa3c48ae17686b4314c1cc0c",
           "name": "0.1.5",
-          "updates": 4881
+          "updates": 4882
         },
         {
           "created": "2023-05-15T18:58:36Z",
@@ -1240,7 +1240,7 @@
       "author": "NGnius",
       "created": "2022-09-25T18:35:40Z",
       "description": "Power tweaks for power users",
-      "downloads": 614732,
+      "downloads": 614874,
       "id": 21,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/PowerTools-5390b97fa41a45fcfb6529406527059b33c9d982872a286b9dbbbd06c74ca28d.png",
       "name": "PowerTools",
@@ -1250,21 +1250,21 @@
         "utility"
       ],
       "updated": "2024-06-18T14:02:00Z",
-      "updates": 143850,
+      "updates": 143880,
       "versions": [
         {
           "created": "2024-06-18T14:02:00Z",
-          "downloads": 435677,
+          "downloads": 435819,
           "hash": "47614f53b8c538c4caa15f89a01e4ab106fa328e89f78545bacb3166d104d964",
           "name": "2.0.3",
-          "updates": 68106
+          "updates": 68134
         },
         {
           "created": "2024-05-03T03:45:34Z",
           "downloads": 95567,
           "hash": "0532bb4701f45797726d7a852acc80580463720e2b160cae03906141b521dab0",
           "name": "2.0.2",
-          "updates": 525
+          "updates": 527
         },
         {
           "created": "2024-01-20T04:00:58Z",
@@ -1357,7 +1357,7 @@
       "author": "Camzie99",
       "created": "2023-04-06T15:52:26Z",
       "description": "A simplistic scanmem wrapper for Decky. Enabling scanning for and editing values in memory.",
-      "downloads": 69886,
+      "downloads": 69901,
       "id": 22,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Memory%20Deck-8c8df5469ac2d65d192489cf0e4e7003a609bf90d904baa78c130bdbb2fa996b.png",
       "name": "Memory Deck",
@@ -1367,14 +1367,14 @@
         "scanmem"
       ],
       "updated": "2024-05-07T17:58:14Z",
-      "updates": 10950,
+      "updates": 10952,
       "versions": [
         {
           "created": "2024-05-07T17:58:14Z",
-          "downloads": 60111,
+          "downloads": 60126,
           "hash": "69f4707c2a0580f64df260fbd3de205e068a825b620769038c7bdaec516c104e",
           "name": "0.1.8",
-          "updates": 9553
+          "updates": 9555
         },
         {
           "created": "2023-05-21T06:54:54Z",
@@ -1453,7 +1453,7 @@
       "author": "Justin Marentette",
       "created": "2022-10-09T22:46:29Z",
       "description": "A boot/suspend animation management plugin.",
-      "downloads": 914140,
+      "downloads": 914465,
       "id": 23,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Animation%20Changer-2f01eb07e607c3ebd99b7e76648bc2486910d33081fa8571a8f18f718727d8bd.png",
       "name": "Animation Changer",
@@ -1462,21 +1462,21 @@
         "utility"
       ],
       "updated": "2025-02-10T21:25:10Z",
-      "updates": 291384,
+      "updates": 291441,
       "versions": [
         {
           "created": "2025-02-10T21:25:10Z",
-          "downloads": 495393,
+          "downloads": 495718,
           "hash": "f2c62b90ca60d8a80b6d0f75d8027552b1509c7a05842c6f4a24a9072846d133",
           "name": "1.3.2",
-          "updates": 250689
+          "updates": 250745
         },
         {
           "created": "2024-05-07T17:56:13Z",
           "downloads": 317188,
           "hash": "dfb5a6c6d7ddd5847f247596b3d19bbe937dbf4385c09ab8377526c87de31045",
           "name": "1.3.1",
-          "updates": 29937
+          "updates": 29938
         },
         {
           "created": "2023-05-15T18:53:14Z",
@@ -1555,7 +1555,7 @@
       "author": "Isiah Lloyd",
       "created": "2023-02-26T21:06:29Z",
       "description": "Search and play music from internet radio stations while gaming",
-      "downloads": 68254,
+      "downloads": 68264,
       "id": 24,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/RadiYo%21-647f2b5ca97b7ee7e5b0057560cf5ac19416bf7c6a1648bceb0715ed323cc4af.png",
       "name": "RadiYo!",
@@ -1569,7 +1569,7 @@
       "versions": [
         {
           "created": "2024-03-17T01:02:39Z",
-          "downloads": 61206,
+          "downloads": 61216,
           "hash": "647111578aa7a5ecd16af8d7fe6c068a6d7ea8737c6dce5ac2d52e84a549ec43",
           "name": "1.3",
           "updates": 4915
@@ -1630,7 +1630,7 @@
       "author": "contributors and morwy",
       "created": "2023-04-03T00:22:42Z",
       "description": "A plugin to show you game lengths according to How Long To Beat",
-      "downloads": 362597,
+      "downloads": 362789,
       "id": 26,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/HLTB%20for%20Deck-b407060820a5928d859fba7510b21733ebd6b77a1ae6ec47d6b8dba01aa5d4e9.png",
       "name": "HLTB for Deck",
@@ -1640,14 +1640,14 @@
         "utility"
       ],
       "updated": "2026-10-19T23:43:41Z",
-      "updates": 532150,
+      "updates": 532482,
       "versions": [
         {
           "created": "2026-10-19T23:43:41Z",
-          "downloads": 14721,
+          "downloads": 14913,
           "hash": "bd54a23b0b8ec0798aa590e5be236522a593529d7680e77fb888e2971bf3d558",
           "name": "2.0.12",
-          "updates": 56129
+          "updates": 56461
         },
         {
           "created": "2026-09-08T17:41:16Z",
@@ -1824,7 +1824,7 @@
       "author": "jurassicplayer",
       "created": "2022-10-27T21:44:30Z",
       "description": "Automatically suspend on low power.",
-      "downloads": 49388,
+      "downloads": 49400,
       "id": 27,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/AutoSuspend-47bf9a1cf53655eafefe893d58e6e442952789c4d4f58909eb46c5275741d1f7.png",
       "name": "AutoSuspend",
@@ -1835,14 +1835,14 @@
         "utility"
       ],
       "updated": "2025-12-26T23:49:40Z",
-      "updates": 32756,
+      "updates": 32762,
       "versions": [
         {
           "created": "2025-12-26T23:49:40Z",
-          "downloads": 8160,
+          "downloads": 8172,
           "hash": "20ceb9aa5327226326531d947e4a7a5318ba78b73f503266996a81877cffa536",
           "name": "2.2.0",
-          "updates": 16102
+          "updates": 16108
         },
         {
           "created": "2024-01-20T03:58:21Z",
@@ -1928,7 +1928,7 @@
       "author": "Kernel Panic",
       "created": "2023-05-15T18:35:46Z",
       "description": "Plugin for viewing RetroAchievements progress. Part of the EmuDeck Project",
-      "downloads": 148301,
+      "downloads": 148334,
       "id": 28,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Emuchievements-3a3fc6e73d049b216d95cfce8ca671dae88595fb2af9d73641e32e451b4bfc49.png",
       "name": "Emuchievements",
@@ -1937,21 +1937,21 @@
         "retroachievements"
       ],
       "updated": "2025-07-10T19:23:00Z",
-      "updates": 61713,
+      "updates": 61721,
       "versions": [
         {
           "created": "2025-07-10T19:23:00Z",
-          "downloads": 64232,
+          "downloads": 64265,
           "hash": "98dcb443e81b9f9011cfe77c69eb659869c8e2df2df8b0a443df66cbfc2f5a89",
           "name": "2.0.5",
-          "updates": 39885
+          "updates": 39892
         },
         {
           "created": "2024-03-15T19:18:07Z",
           "downloads": 69347,
           "hash": "d9d43e9d0720615d109746a658fbbfd4b0d69e69b7444310e25ad62e415f7980",
           "name": "2.0.3",
-          "updates": 6518
+          "updates": 6519
         },
         {
           "created": "2024-01-20T04:00:59Z",
@@ -1995,7 +1995,7 @@
       "author": "Benjamin Kohler",
       "created": "2023-03-17T18:40:15Z",
       "description": "Enables VPN support within Gaming Mode and activates OpenVPN support for Network Manager.",
-      "downloads": 83982,
+      "downloads": 84015,
       "id": 30,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/TunnelDeck-0c35ec89be6646bab3c29cee8d167a178452049d0a5fc8b8461670dcd9c0449b.png",
       "name": "TunnelDeck",
@@ -2004,14 +2004,14 @@
         "vpn"
       ],
       "updated": "2026-11-05T22:27:29Z",
-      "updates": 18750,
+      "updates": 18807,
       "versions": [
         {
           "created": "2026-11-05T22:27:29Z",
-          "downloads": 1442,
+          "downloads": 1475,
           "hash": "9e1794477fe3a21ec7a42a47ed4145306c029f29ee1ec4ca317fd8a31ca24964",
           "name": "1.0.6",
-          "updates": 7142
+          "updates": 7199
         },
         {
           "created": "2024-10-22T18:12:18Z",
@@ -2048,7 +2048,7 @@
       "author": "jurassicplayer",
       "created": "2022-12-20T12:54:21Z",
       "description": "A plugin to manage, notify, and automatically update flatpaks on your steamdeck console",
-      "downloads": 227545,
+      "downloads": 227637,
       "id": 32,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/AutoFlatpaks-93dbace5a31e869ea8e1c6e822c17a8498e651d86c83a195d9bb501030321758.png",
       "name": "AutoFlatpaks",
@@ -2060,14 +2060,14 @@
         "utility"
       ],
       "updated": "2025-06-29T19:22:33Z",
-      "updates": 104537,
+      "updates": 104549,
       "versions": [
         {
           "created": "2025-06-29T19:22:33Z",
-          "downloads": 79591,
+          "downloads": 79683,
           "hash": "344fce82cfb4800caccb4d6c0ec46e1ad6c9594a622d5baa0bb31286baf2d1a5",
           "name": "1.6.8",
-          "updates": 53229
+          "updates": 53241
         },
         {
           "created": "2024-07-31T20:57:21Z",
@@ -2160,7 +2160,7 @@
       "author": "FrogTheFrog",
       "created": "2023-04-09T22:27:29Z",
       "description": "MoonDeck lets you play any of your Steam games via Moonlight without needing to add them to Sunshine first, providing a similar experience to GeForce GameStream or Steam Remote Play.",
-      "downloads": 129422,
+      "downloads": 129475,
       "id": 35,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MoonDeck-eef913c811ed95e24fa296e445a6815027ff920b7912c8a01cf9fda81fc4060b.png",
       "name": "MoonDeck",
@@ -2171,14 +2171,14 @@
         "streaming"
       ],
       "updated": "2026-10-20T19:16:24Z",
-      "updates": 172157,
+      "updates": 172226,
       "versions": [
         {
           "created": "2026-10-20T19:16:24Z",
-          "downloads": 2994,
+          "downloads": 3047,
           "hash": "e43ad27e0ecb0c46076791d453e9ec27ae906752a10bc6269d628cc530ea4e19",
           "name": "1.13.0",
-          "updates": 11103
+          "updates": 11172
         },
         {
           "created": "2026-09-15T09:32:40Z",
@@ -2558,7 +2558,7 @@
       "author": "SteamGridDB",
       "created": "2022-12-18T21:21:19Z",
       "description": "Customize your library with user-submitted images or local files, and other style tweaks like square capsules, uniform sizing, and more!",
-      "downloads": 1767999,
+      "downloads": 1768817,
       "id": 36,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/SteamGridDB-1a938447c46d3d7816c87181c20b96ca438840cbdbb556c13c37cf1f923b3512.png",
       "name": "SteamGridDB",
@@ -2567,28 +2567,28 @@
         "sgdb"
       ],
       "updated": "2026-10-07T19:45:20Z",
-      "updates": 1272771,
+      "updates": 1273734,
       "versions": [
         {
           "created": "2026-10-07T19:45:20Z",
-          "downloads": 73605,
+          "downloads": 74420,
           "hash": "e84f5b1f111af8862b06218479491fbf61036e1bfd9f16f93f9901e9b9ebc5e0",
           "name": "1.8.1",
-          "updates": 188924
+          "updates": 189877
         },
         {
           "created": "2026-03-27T16:53:16Z",
-          "downloads": 252092,
+          "downloads": 252094,
           "hash": "6d6eca184677dc9ff7736439ee7a575ca8ab386c5ffb1627d446bc43dbd1ecf3",
           "name": "1.7.1",
-          "updates": 293251
+          "updates": 293258
         },
         {
           "created": "2025-10-28T02:35:51Z",
           "downloads": 252303,
           "hash": "f18279dc95b6ee003a7f53a84e8f7eee3a8fdd042ef67e5160c91c31ad12659f",
           "name": "1.7.0",
-          "updates": 264047
+          "updates": 264048
         },
         {
           "created": "2025-07-07T14:18:55Z",
@@ -2599,10 +2599,10 @@
         },
         {
           "created": "2024-09-05T14:49:49Z",
-          "downloads": 491744,
+          "downloads": 491745,
           "hash": "b84f0a3f83b6e5d7cbc0ba9360bde33cfb400cf5f2a5d5c38f44a488e2c91a57",
           "name": "1.5.1-loaderv2",
-          "updates": 135446
+          "updates": 135447
         },
         {
           "created": "2024-08-24T12:11:19Z",
@@ -2616,7 +2616,7 @@
           "downloads": 346664,
           "hash": "c9243a2e95098899a08e2b2dab4a881fc029527b055a2a7741f8f3772bf7946b",
           "name": "1.4.0",
-          "updates": 3439
+          "updates": 3440
         },
         {
           "created": "2024-01-20T03:59:08Z",
@@ -2730,7 +2730,7 @@
       "author": "Deceptacle",
       "created": "2023-03-18T00:48:24Z",
       "description": "Displays current Steam Deck game in Discord",
-      "downloads": 115972,
+      "downloads": 116028,
       "id": 37,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Discord%20Status-97272e072a4a387ab14f139b77c7d3e0a9e597b04b40270b7999acad958378ec.png",
       "name": "Discord Status",
@@ -2738,14 +2738,14 @@
         "discord"
       ],
       "updated": "2025-12-20T04:43:28Z",
-      "updates": 49005,
+      "updates": 49018,
       "versions": [
         {
           "created": "2025-12-20T04:43:28Z",
-          "downloads": 40526,
+          "downloads": 40582,
           "hash": "00a45dd919abb6e050685e1e408ce8023b9c4a09d6e91ba528d50aed2a63bf45",
           "name": "1.5.0",
-          "updates": 16501
+          "updates": 16514
         },
         {
           "created": "2025-01-14T19:47:53Z",
@@ -2789,7 +2789,7 @@
       "author": "Isiah Lloyd",
       "created": "2023-06-17T21:06:57Z",
       "description": "Control the volume of applications and connected Bluetooth sources.",
-      "downloads": 119245,
+      "downloads": 119285,
       "id": 38,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Volume%20Mixer-f7fabe091001ef1c0df7b6f56e70de470e7ba333904d01034008ad517eee6ed5.png",
       "name": "Volume Mixer",
@@ -2802,7 +2802,7 @@
       "versions": [
         {
           "created": "2024-01-20T03:59:56Z",
-          "downloads": 115573,
+          "downloads": 115613,
           "hash": "11b259ad234d0e97cfef4e6a2af3f1edfb0908d5482765af56b86b0a4601c5f3",
           "name": "1.2.1-1",
           "updates": 17825
@@ -2828,7 +2828,7 @@
       "author": "Jose Fernandez, Ludovic Galibert",
       "created": "2023-03-17T04:15:59Z",
       "description": "The missing game controller menu. Displays the current battery % and charging status. Supports: DualSense, DualShock 4, Nintendo Switch Pro Controller",
-      "downloads": 133635,
+      "downloads": 133722,
       "id": 40,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Controller%20Tools-4b57995ff4fa5e078263ac3403603afde0302c9c2f7a7741d0fc3429dbc001fd.png",
       "name": "Controller Tools",
@@ -2841,14 +2841,14 @@
         "xbox"
       ],
       "updated": "2024-11-25T00:53:49Z",
-      "updates": 38648,
+      "updates": 38652,
       "versions": [
         {
           "created": "2024-11-25T00:53:49Z",
-          "downloads": 120998,
+          "downloads": 121085,
           "hash": "9450e54cbf28082d4513838d0dcd42bf04ffc08ae5a6472d0c1f88677782e3ef",
           "name": "2.0.2",
-          "updates": 35405
+          "updates": 35409
         },
         {
           "created": "2024-10-22T18:37:59Z",
@@ -2920,7 +2920,7 @@
       "author": "Saumya Banthia",
       "created": "2023-04-12T05:16:28Z",
       "description": "A Decky plugin to activate and deactivate Tailscale, while staying in Gaming mode. [Note: Tailscale needs to be installed, this works only like a switch for the same.]",
-      "downloads": 31749,
+      "downloads": 31779,
       "id": 43,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Tailscale%20Control.png",
       "name": "Tailscale Control",
@@ -2928,14 +2928,14 @@
         "tailscale"
       ],
       "updated": "2024-04-02T21:13:38Z",
-      "updates": 4878,
+      "updates": 4879,
       "versions": [
         {
           "created": "2024-04-02T21:13:38Z",
-          "downloads": 29562,
+          "downloads": 29592,
           "hash": "06411711b27101d438339000da3d91202d682862710b02ef3ddf2462e642448a",
           "name": "0.1.3",
-          "updates": 2603
+          "updates": 2604
         },
         {
           "created": "2024-02-18T00:33:10Z",
@@ -2993,7 +2993,7 @@
       "author": "dafta",
       "created": "2023-02-02T07:34:41Z",
       "description": "A plugin that allows your Steam Deck to transfer files to your PC via MTP and USB",
-      "downloads": 184031,
+      "downloads": 184107,
       "id": 44,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/DeckMTP-6cb48ce500f55131e6562ff3afb5808e4c9c35291e71f0ec421d82317867df67.png",
       "name": "DeckMTP",
@@ -3004,14 +3004,14 @@
         "utility"
       ],
       "updated": "2025-08-07T00:26:42Z",
-      "updates": 74144,
+      "updates": 74153,
       "versions": [
         {
           "created": "2025-08-07T00:26:42Z",
-          "downloads": 50638,
+          "downloads": 50714,
           "hash": "a60cbe438226109a21a3eabf881a73460bfb9d70871b70a1508cfa17e3fed496",
           "name": "1.0.5",
-          "updates": 29998
+          "updates": 30007
         },
         {
           "created": "2025-03-31T00:30:59Z",
@@ -3069,7 +3069,7 @@
       "author": "geeksville",
       "created": "2023-03-07T23:12:47Z",
       "description": "Automatic save game snapshot/restore for Steam",
-      "downloads": 23877,
+      "downloads": 23879,
       "id": 46,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Steamback-e5f4826ada525272ea82cf80307d041c8147322e7f2130f8dac24fd2f1f65021.png",
       "name": "Steamback",
@@ -3082,7 +3082,7 @@
       "versions": [
         {
           "created": "2024-01-20T03:59:44Z",
-          "downloads": 22958,
+          "downloads": 22960,
           "hash": "ed5f2fbb47cdfc3aa9a4349a139ab20c29976117a3be0de7e8a588bb265ee7f3",
           "name": "1.0.0-1",
           "updates": 3864
@@ -3115,7 +3115,7 @@
       "author": "Fisch03",
       "created": "2023-03-17T23:13:46Z",
       "description": "Quickly Launch Non-Steam-Apps from the Quick Access menu without adding them as Shortcuts, or add them to the Steam Library.",
-      "downloads": 95232,
+      "downloads": 95249,
       "id": 48,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Quick%20Launch-7c408083451947f5be988e7a1905fd731631c10b248839bb7efb50b6cc0f181c.png",
       "name": "Quick Launch",
@@ -3123,14 +3123,14 @@
         "utility"
       ],
       "updated": "2025-12-17T18:50:14Z",
-      "updates": 33853,
+      "updates": 33855,
       "versions": [
         {
           "created": "2025-12-17T18:50:14Z",
-          "downloads": 20541,
+          "downloads": 20558,
           "hash": "709746bfe2a7e19bda54b4de0b3f4a311053de10fa58aa070d421dbf92317ede",
           "name": "1.2.1",
-          "updates": 15433
+          "updates": 15435
         },
         {
           "created": "2024-02-12T20:49:44Z",
@@ -3181,7 +3181,7 @@
       "author": "GedasFX",
       "created": "2023-03-19T04:41:04Z",
       "description": "Manage cloud saves for games that do not support it in [current year].",
-      "downloads": 70372,
+      "downloads": 70393,
       "id": 49,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Cloud%20Save-392f21ae74dd967981b5943587c7a2f6a5e8ce97aabfb78bfbbd3c141562dbe7.png",
       "name": "Decky Cloud Save",
@@ -3195,7 +3195,7 @@
       "versions": [
         {
           "created": "2024-09-12T07:07:01Z",
-          "downloads": 42024,
+          "downloads": 42045,
           "hash": "b311d967ddf1b0f0046d36929645855891a40173e3a93f6f0cd8b1576b04b411",
           "name": "1.4.2",
           "updates": 7659
@@ -3263,7 +3263,7 @@
       "author": "Matt Carlucci",
       "created": "2023-03-27T22:13:58Z",
       "description": "Quickly visualize, select and clear shader cache and compatibility data.",
-      "downloads": 469326,
+      "downloads": 469553,
       "id": 50,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Storage%20Cleaner-9880dcffdd7e9f7db4b7016aec1b6553ffcb1614da3abcb7d608aa1e9d6fb6d6.png",
       "name": "Storage Cleaner",
@@ -3280,14 +3280,14 @@
         "utility"
       ],
       "updated": "2024-10-22T18:43:44Z",
-      "updates": 133270,
+      "updates": 133293,
       "versions": [
         {
           "created": "2024-10-22T18:43:44Z",
-          "downloads": 304034,
+          "downloads": 304261,
           "hash": "1afa1a6f129c5d419de0e0bf0f6db8d8e50385a5659179346e996031ea372591",
           "name": "1.4.0",
-          "updates": 67548
+          "updates": 67571
         },
         {
           "created": "2024-02-15T04:22:59Z",
@@ -3352,7 +3352,7 @@
       "author": "OMGDuke, MegalonVII",
       "created": "2023-04-08T16:36:48Z",
       "description": "Play theme songs on your game pages",
-      "downloads": 386408,
+      "downloads": 386558,
       "id": 52,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Game%20Theme%20Music-dce63e3764f8114afd8e21ae8288bb54c09077d8202baa7dab572b352cb12512.png",
       "name": "Game Theme Music",
@@ -3360,21 +3360,21 @@
         "audio"
       ],
       "updated": "2025-10-28T02:34:54Z",
-      "updates": 188397,
+      "updates": 188491,
       "versions": [
         {
           "created": "2025-10-28T02:34:54Z",
-          "downloads": 107642,
+          "downloads": 107789,
           "hash": "9ce293ab4db212c03c6b96dfbc5e4d92e874d33387463f53223773921f75a80e",
           "name": "1.7.1-1",
-          "updates": 77576
+          "updates": 77658
         },
         {
           "created": "2025-01-14T20:02:58Z",
-          "downloads": 81858,
+          "downloads": 81861,
           "hash": "2a9fced36b3d34bd4bd4bd7963787b486bf39137f9d444632140ab1fe1872de8",
           "name": "1.7.0",
-          "updates": 67310
+          "updates": 67320
         },
         {
           "created": "2024-09-12T07:10:26Z",
@@ -3388,7 +3388,7 @@
           "downloads": 80549,
           "hash": "c3f52e18d472d023b8950cdaddfb2ec367c77054264d2fc82eff9b3e037aedc3",
           "name": "1.5.0",
-          "updates": 1488
+          "updates": 1489
         },
         {
           "created": "2024-01-20T03:59:51Z",
@@ -3416,7 +3416,7 @@
           "downloads": 471,
           "hash": "e2a3e67611a1e648ac4fdfdd3c8cd86b9fb3f12e314f369f79501e077d5ad844",
           "name": "1.3.2",
-          "updates": 481
+          "updates": 482
         }
       ],
       "visible": true
@@ -3425,7 +3425,7 @@
       "author": "Jariullah Safi",
       "created": "2023-04-12T17:46:07Z",
       "description": "A plugin for copying over screenshots to the Pictures folder",
-      "downloads": 29571,
+      "downloads": 29573,
       "id": 53,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Shotty-1d91927415ae472afab4b28f6d4dd7c2d7b73e70b68a89a1836c683bc449bff3.png",
       "name": "Shotty",
@@ -3437,7 +3437,7 @@
       "versions": [
         {
           "created": "2024-04-01T14:19:06Z",
-          "downloads": 25320,
+          "downloads": 25322,
           "hash": "ab7f6618b264a0cb766525e788cef6c3e1478c0fef98a701225e5e8af441e2fe",
           "name": "0.1.0",
           "updates": 1592
@@ -3463,7 +3463,7 @@
       "author": "yxx",
       "created": "2023-05-28T17:17:27Z",
       "description": "A decky plugin for custom performance monitoring style.",
-      "downloads": 93562,
+      "downloads": 93602,
       "id": 56,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MangoPeel-52ba42012bc0a46044793bbc34a0242519338bd33b8594240b0796c9c32561bb.png",
       "name": "MangoPeel",
@@ -3472,18 +3472,18 @@
         "mangohud"
       ],
       "updated": "2025-11-13T15:40:52Z",
-      "updates": 48952,
+      "updates": 48965,
       "versions": [
         {
           "created": "2025-11-13T15:40:52Z",
-          "downloads": 32184,
+          "downloads": 32223,
           "hash": "71dc21ce5f9f4ee0573bd927e9b444d45dc47327888ca78ed063c7bcc57bfac1",
           "name": "0.0.7",
-          "updates": 15637
+          "updates": 15650
         },
         {
           "created": "2025-07-13T20:07:42Z",
-          "downloads": 11290,
+          "downloads": 11291,
           "hash": "98e49ff7fec8e33e32a8eaa45f4b12181b1e90a448662d17b5c53a4090f8226a",
           "name": "0.0.6",
           "updates": 14112
@@ -3537,7 +3537,7 @@
       "author": "Saumya Banthia",
       "created": "2023-06-02T01:13:21Z",
       "description": "A Decky plugin to boost volume.",
-      "downloads": 110818,
+      "downloads": 110862,
       "id": 58,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Volume%20Boost.png",
       "name": "Volume Boost",
@@ -3550,14 +3550,14 @@
         "volume"
       ],
       "updated": "2026-04-21T19:58:05Z",
-      "updates": 31585,
+      "updates": 31594,
       "versions": [
         {
           "created": "2026-04-21T19:58:05Z",
-          "downloads": 19220,
+          "downloads": 19264,
           "hash": "2cc576a7f60751306d690268e227df626e59d3733680ced753de4c116629a9cc",
           "name": "0.0.7",
-          "updates": 15353
+          "updates": 15362
         },
         {
           "created": "2024-04-10T16:00:25Z",
@@ -3594,7 +3594,7 @@
       "author": "Jesse Bofill",
       "created": "2023-06-10T13:52:58Z",
       "description": "A web browser with multiple features including tabs!, limited gamepad support, favorites and a multifunction search/url bar.",
-      "downloads": 217610,
+      "downloads": 217680,
       "id": 59,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Web%20Browser-ecbc735316cf6dd27394d34a15fb88ae06992583b059362d694fde544427533c.png",
       "name": "Web Browser",
@@ -3604,14 +3604,14 @@
         "web"
       ],
       "updated": "2026-01-05T15:35:56Z",
-      "updates": 119901,
+      "updates": 119913,
       "versions": [
         {
           "created": "2026-01-05T15:35:56Z",
-          "downloads": 48275,
+          "downloads": 48344,
           "hash": "1192864fddc5d72550346b8dff02c21d71f0c40a06ac41c4e67bb6220d267f9d",
           "name": "1.4.3",
-          "updates": 20104
+          "updates": 20116
         },
         {
           "created": "2025-10-06T11:12:23Z",
@@ -3629,7 +3629,7 @@
         },
         {
           "created": "2025-03-18T22:33:26Z",
-          "downloads": 40354,
+          "downloads": 40355,
           "hash": "dce6565123bcde7f43bda7995876c11bb81cc56e38268581c66473b5ec3eb8bd",
           "name": "1.4.0",
           "updates": 25410
@@ -3704,7 +3704,7 @@
       "author": "Grimbakor",
       "created": "2023-06-25T16:52:23Z",
       "description": "A simple on-demand web server that enables remote file browsing, downloads, and uploads via any web browser on the same network.",
-      "downloads": 39677,
+      "downloads": 39690,
       "id": 60,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/DeckyFileServer-439f6627c9b56b7f8813c6d17b7a30294b9e7728d75d6fd0acb1866cc61e599f.png",
       "name": "DeckyFileServer",
@@ -3712,14 +3712,14 @@
         "root"
       ],
       "updated": "2026-02-18T21:37:50Z",
-      "updates": 20760,
+      "updates": 20762,
       "versions": [
         {
           "created": "2026-02-18T21:37:50Z",
-          "downloads": 6671,
+          "downloads": 6684,
           "hash": "7dc2ecdcd05aa415d1ac90afaff28ecb17f77809a2bc7a77aee8e92505b976f0",
           "name": "1.2.0",
-          "updates": 4519
+          "updates": 4521
         },
         {
           "created": "2025-10-13T23:21:45Z",
@@ -3777,7 +3777,7 @@
       "author": "Travis Lane (Tormak), Jesse Bofill, & Kernel Panic",
       "created": "2023-07-03T16:08:51Z",
       "description": "Gives you full control over your Steam library! Support for customizing, adding, and hiding Library Tabs.",
-      "downloads": 313572,
+      "downloads": 313684,
       "id": 61,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/TabMaster-2528f87eed33004efbea4a4de9076c0885b74b13b015e2103dbb7d73ba139a8c.png",
       "name": "TabMaster",
@@ -3787,21 +3787,21 @@
         "Tabs"
       ],
       "updated": "2026-07-27T15:56:49Z",
-      "updates": 315149,
+      "updates": 315212,
       "versions": [
         {
           "created": "2026-07-27T15:56:49Z",
-          "downloads": 20826,
+          "downloads": 20938,
           "hash": "e08333859a32b0c177b8e9a7959c5eeeafe38f946578f7f1d161c721f0e05da5",
           "name": "2.15.1",
-          "updates": 28032
+          "updates": 28094
         },
         {
           "created": "2026-03-18T22:20:03Z",
           "downloads": 24463,
           "hash": "bd77e1b8b97da1603e36f3fd8d91caf3b48932a353ffbaca3e91749dc266328f",
           "name": "2.15.0",
-          "updates": 29054
+          "updates": 29055
         },
         {
           "created": "2025-12-06T15:31:07Z",
@@ -3971,7 +3971,7 @@
       "author": "ILadis",
       "created": "2023-07-29T16:57:46Z",
       "description": "A TeamSpeak 3 client plugin that integrates TeamSpeak 3 into Steam Deck's quick access menu.",
-      "downloads": 8403,
+      "downloads": 8405,
       "id": 62,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/TS3%20QuickAccess-84921449c7c9dc1d46fa8a15f9a286dc0f240dc3411066bd68d9edd34a5eb671.png",
       "name": "TS3 QuickAccess",
@@ -3983,7 +3983,7 @@
       "versions": [
         {
           "created": "2024-09-13T20:53:12Z",
-          "downloads": 5669,
+          "downloads": 5671,
           "hash": "04c853f6e0e20373d1262bf9a57a01f4123598797d73c8a52cdcc64cfe44845c",
           "name": "1.2.0",
           "updates": 830
@@ -4044,7 +4044,7 @@
       "author": "jwhitlow45",
       "created": "2023-08-05T07:29:51Z",
       "description": "Notifications for free games on Steam, GOG, Epic Games, and Itch.io!",
-      "downloads": 198348,
+      "downloads": 198426,
       "id": 63,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Free%20Loader-532ae8cf47ec0b98f004bb879879db5b13f6767d9e047157c976490362372027.png",
       "name": "Free Loader",
@@ -4063,14 +4063,14 @@
         "store"
       ],
       "updated": "2026-10-14T07:59:20Z",
-      "updates": 158073,
+      "updates": 158165,
       "versions": [
         {
           "created": "2026-10-14T07:59:20Z",
-          "downloads": 6068,
+          "downloads": 6146,
           "hash": "05208aee6f6ba824391d8ddc81b1168b2599a9711e7528cdaa789f6cc710b42a",
           "name": "1.6.0",
-          "updates": 18297
+          "updates": 18389
         },
         {
           "created": "2026-02-11T23:57:21Z",
@@ -4156,7 +4156,7 @@
       "author": "Capypara",
       "created": "2023-08-16T07:53:40Z",
       "description": "Plugin for managing Syncthing to synchronize files with other devices. Not officially affiliated with the Syncthing project.",
-      "downloads": 36107,
+      "downloads": 36127,
       "id": 64,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Syncthing-3e29af4598a6ba655f4c69e6f1a4a720f40501ba2667703db66a8c5b00db2eda.png",
       "name": "Syncthing",
@@ -4169,14 +4169,14 @@
         "syncthing"
       ],
       "updated": "2026-02-06T23:54:58Z",
-      "updates": 27122,
+      "updates": 27125,
       "versions": [
         {
           "created": "2026-02-06T23:54:58Z",
-          "downloads": 10993,
+          "downloads": 11013,
           "hash": "27e47379c280c92253d5533435f57c33b332b215f866d2ac4493daf18ec0d1c4",
           "name": "0.2.7",
-          "updates": 8595
+          "updates": 8598
         },
         {
           "created": "2025-09-17T18:31:13Z",
@@ -4227,7 +4227,7 @@
       "author": "Alex4386",
       "created": "2023-08-17T21:45:54Z",
       "description": "Your terminal is going places. The decky plugin that adds terminal emulator plugin for \"game mode\"",
-      "downloads": 43326,
+      "downloads": 43342,
       "id": 65,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Terminal.png",
       "name": "Decky Terminal",
@@ -4235,14 +4235,14 @@
         "terminal"
       ],
       "updated": "2025-07-02T13:58:39Z",
-      "updates": 21875,
+      "updates": 21879,
       "versions": [
         {
           "created": "2025-07-02T13:58:39Z",
-          "downloads": 16049,
+          "downloads": 16065,
           "hash": "7bd8765ca57663a24178b05687acb52c3723518ac9eac1c14419a87904c0a872",
           "name": "0.5.3",
-          "updates": 13170
+          "updates": 13174
         },
         {
           "created": "2025-06-01T15:20:01Z",
@@ -4293,7 +4293,7 @@
       "author": "ma3a, Kernel Panic, ynhhoJ",
       "created": "2023-08-21T20:34:41Z",
       "description": "Track time you spend gaming \u2014 whether it's Steam titles or non-Steam games. Daily, weekly, and all-time stats.",
-      "downloads": 150654,
+      "downloads": 150710,
       "id": 66,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/PlayTime-b91df930175ccdfdf8e9651cdbbb9ef75e980d7e4320d18eff19ef79a257a4b7.png",
       "name": "PlayTime",
@@ -4303,14 +4303,14 @@
         "utility"
       ],
       "updated": "2026-11-05T22:27:56Z",
-      "updates": 203474,
+      "updates": 203730,
       "versions": [
         {
           "created": "2026-11-05T22:27:56Z",
-          "downloads": 2706,
+          "downloads": 2761,
           "hash": "724def939c103b37bf66955fe77926e8c2d4810bdeeb6f983d8c8b56296cc749",
           "name": "3.3.2",
-          "updates": 24688
+          "updates": 24943
         },
         {
           "created": "2026-04-17T22:20:38Z",
@@ -4321,10 +4321,10 @@
         },
         {
           "created": "2025-12-31T23:02:34Z",
-          "downloads": 27399,
+          "downloads": 27400,
           "hash": "e13e6bdb3a0908440f7646d17601673a5122ab194358cf448a52a70babdf34a9",
           "name": "3.1.4",
-          "updates": 39675
+          "updates": 39676
         },
         {
           "created": "2025-12-17T15:43:07Z",
@@ -4375,7 +4375,7 @@
       "author": "Jariullah Safi",
       "created": "2023-08-25T00:35:37Z",
       "description": "Battery tracker plugin",
-      "downloads": 117907,
+      "downloads": 117947,
       "id": 67,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Battery%20Tracker-7f96c2176e20d1dba4a107e78430aa477662a98c722465556aebf89aab916450.png",
       "name": "Battery Tracker",
@@ -4384,14 +4384,14 @@
         "template"
       ],
       "updated": "2024-03-17T18:14:15Z",
-      "updates": 17588,
+      "updates": 17589,
       "versions": [
         {
           "created": "2024-03-17T18:14:15Z",
-          "downloads": 103655,
+          "downloads": 103695,
           "hash": "91c388d3c1b52079314045b79671ad55c767510658b6193f6936ed6cad383b94",
           "name": "0.2.0",
-          "updates": 7421
+          "updates": 7422
         },
         {
           "created": "2024-01-20T03:59:57Z",
@@ -4414,7 +4414,7 @@
       "author": "FlashyReese",
       "created": "2023-08-29T06:21:15Z",
       "description": "A decky plugin to manage Steam Play compatibility tools",
-      "downloads": 254330,
+      "downloads": 254413,
       "id": 68,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Wine%20Cellar-5f72d6d282580c2a798932b92dc43aadb52d89a04a697081ed69a7d2483ec423.png",
       "name": "Wine Cellar",
@@ -4427,14 +4427,14 @@
         "wine"
       ],
       "updated": "2026-10-20T19:37:41Z",
-      "updates": 106140,
+      "updates": 106290,
       "versions": [
         {
           "created": "2026-10-20T19:37:41Z",
-          "downloads": 5988,
+          "downloads": 6071,
           "hash": "7e077b933c234414d172b5c6d1c804b026bf39fa4e18e6663495a282637031e8",
           "name": "0.2.1",
-          "updates": 26685
+          "updates": 26835
         },
         {
           "created": "2025-11-30T15:04:29Z",
@@ -4499,7 +4499,7 @@
       "author": "CEbbinghaus",
       "created": "2023-10-23T02:16:26Z",
       "description": "A plugin to manage MicroSD cards.",
-      "downloads": 57869,
+      "downloads": 57889,
       "id": 70,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MicroSDeck-09cc927e7e90010f5d0e0dc8b000fe34d045b74d281bee5aaceb320a61d43789.png",
       "name": "MicroSDeck",
@@ -4509,14 +4509,14 @@
         "sdcard"
       ],
       "updated": "2026-03-27T16:11:22Z",
-      "updates": 29050,
+      "updates": 29052,
       "versions": [
         {
           "created": "2026-03-27T16:11:22Z",
-          "downloads": 10556,
+          "downloads": 10576,
           "hash": "adec614a26864f6747245bd78b45c7e4b2fa46200b5e7aa5f55f610d2daad870",
           "name": "0.11.2",
-          "updates": 10351
+          "updates": 10353
         },
         {
           "created": "2026-01-07T02:43:38Z",
@@ -4560,7 +4560,7 @@
       "author": "CodeHz",
       "created": "2023-11-14T20:44:12Z",
       "description": "Screenshot auto uploader because valve don't do it. Upload screenshots to cloud when screenshot is taken.",
-      "downloads": 26899,
+      "downloads": 26904,
       "id": 72,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/ScreenshotUploader-0edc34053b80433d346e524d3052bc9ce74cc24164c61420ea6bd36fa84b109b.png",
       "name": "ScreenshotUploader",
@@ -4573,7 +4573,7 @@
       "versions": [
         {
           "created": "2024-05-21T13:54:14Z",
-          "downloads": 21066,
+          "downloads": 21071,
           "hash": "60152ca9a49b3a7c4fe1ac89a2ccb3bada8c84de2c1869591e6e573165d9dd6d",
           "name": "0.0.3",
           "updates": 1844
@@ -4599,7 +4599,7 @@
       "author": "EmuDeck - dragoonDorise",
       "created": "2023-12-09T04:25:58Z",
       "description": "Official EmuDeck Decky plugin",
-      "downloads": 573820,
+      "downloads": 573990,
       "id": 73,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/EmuDecky-4cbb20adfdb066cb40577bdb80311154bda4b01409cd668d967911bb80fad991.png",
       "name": "EmuDecky",
@@ -4607,14 +4607,14 @@
         "EmuDeck"
       ],
       "updated": "2024-01-20T03:59:16Z",
-      "updates": 144303,
+      "updates": 144322,
       "versions": [
         {
           "created": "2024-01-20T03:59:16Z",
-          "downloads": 550412,
+          "downloads": 550582,
           "hash": "ff19cac1cab713e7f56bd5b850d5986cef4f2f9933303432e9c66de19868a3ce",
           "name": "1.0.2-1",
-          "updates": 130018
+          "updates": 130037
         },
         {
           "created": "2023-12-09T04:25:58Z",
@@ -4630,7 +4630,7 @@
       "author": "Jariullah Safi",
       "created": "2023-12-18T04:56:53Z",
       "description": "A plugin for running KDE Connect in gamemode",
-      "downloads": 60019,
+      "downloads": 60048,
       "id": 74,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/KDE%20Connect-d57d8e3140a96ef20c874172fd19b16375e7b4605b4aa06da33042b5225395f8.png",
       "name": "KDE Connect",
@@ -4638,14 +4638,14 @@
         "control"
       ],
       "updated": "2024-03-20T20:17:22Z",
-      "updates": 6534,
+      "updates": 6536,
       "versions": [
         {
           "created": "2024-03-20T20:17:22Z",
-          "downloads": 52031,
+          "downloads": 52060,
           "hash": "5f7decb4de48290f8eec15937486c9611aec0d25256515c97f98cf7ba30c79a4",
           "name": "0.1.0-1",
-          "updates": 4521
+          "updates": 4523
         },
         {
           "created": "2024-03-05T20:51:40Z",
@@ -4675,7 +4675,7 @@
       "author": "Jariullah Safi",
       "created": "2023-12-19T00:04:04Z",
       "description": "A plugin for loading reshade shaders on steam deck",
-      "downloads": 78889,
+      "downloads": 78903,
       "id": 75,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Reshadeck-b4ed95dec3c0c2be6a898ce6bacbbf4da3c7eac45aefe690e618dd05752afaf5.png",
       "name": "Reshadeck",
@@ -4683,21 +4683,21 @@
         "control"
       ],
       "updated": "2024-05-13T18:14:38Z",
-      "updates": 16363,
+      "updates": 16368,
       "versions": [
         {
           "created": "2024-05-13T18:14:38Z",
-          "downloads": 60957,
+          "downloads": 60971,
           "hash": "f7f79c3f5d12d92d14adfdebad62053d6e10982fb7b662b6777cb06945dc4281",
           "name": "0.2.0",
-          "updates": 12158
+          "updates": 12162
         },
         {
           "created": "2024-01-20T03:58:53Z",
           "downloads": 13169,
           "hash": "13ad924d816e19c475fdeca91657ef44972a5a2f1a801bdb66854ab6e6507527",
           "name": "0.0.1-1",
-          "updates": 3747
+          "updates": 3748
         },
         {
           "created": "2023-12-19T00:04:04Z",
@@ -4713,7 +4713,7 @@
       "author": "SheffeyG",
       "created": "2023-12-24T18:03:14Z",
       "description": "A launch options manager allows you to run games with cheats and trainers.",
-      "downloads": 221857,
+      "downloads": 221984,
       "id": 76,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/CheatDeck-51bc4968c7a667d554750fa0e56e028a9ebff87d05d85c5e3ab941eb14e86d50.jpg",
       "name": "CheatDeck",
@@ -4722,21 +4722,21 @@
         "trainer"
       ],
       "updated": "2026-01-06T20:58:09Z",
-      "updates": 142002,
+      "updates": 142098,
       "versions": [
         {
           "created": "2026-01-06T20:58:09Z",
-          "downloads": 91915,
+          "downloads": 92041,
           "hash": "6dfe1f821b0cfe2a61c95e49efd6cb2587d79ff3d1e101e14fa80c12c7f6d89f",
           "name": "1.1.6",
-          "updates": 77155
+          "updates": 77245
         },
         {
           "created": "2024-11-25T00:51:46Z",
           "downloads": 106638,
           "hash": "10cef9bfbf87516f614f0b3c6ab5c7bc1c23e011b6ebb81517d33e806e1def8d",
           "name": "0.4.1",
-          "updates": 59499
+          "updates": 59505
         },
         {
           "created": "2024-10-13T18:08:28Z",
@@ -4775,7 +4775,7 @@
         },
         {
           "created": "2023-12-24T18:03:14Z",
-          "downloads": 235,
+          "downloads": 236,
           "hash": "b46f1a38fabc7a839e3e12d25e2aba03c167b6985d549fe6f41705ac06c869e1",
           "name": "0.1.2",
           "updates": 255
@@ -4787,7 +4787,7 @@
       "author": "FineWolf",
       "created": "2024-01-25T22:32:37Z",
       "description": "Allows to selectively disable and/or enable Wake-on-Bluetooth capabilities for your Bluetooth devices.",
-      "downloads": 62883,
+      "downloads": 62906,
       "id": 77,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/BT%20Wake%20Control-1747cad9085bc03d478b5468ace90c4554cd40f20538969ba35399b9a9244820.png",
       "name": "BT Wake Control",
@@ -4801,7 +4801,7 @@
       "versions": [
         {
           "created": "2025-07-13T20:09:02Z",
-          "downloads": 25058,
+          "downloads": 25081,
           "hash": "baed8ba21589fec8cbeff6c31a83f010664ea3bbeac3d8e71d64e9a9f63fd346",
           "name": "1.2.0",
           "updates": 8740
@@ -4834,7 +4834,7 @@
       "author": "rasitayaz",
       "created": "2024-03-17T18:06:28Z",
       "description": "Displays a customizable brightness bar when the brightness is changed with 'STEAM/QAM + LS up/down' shortcuts.",
-      "downloads": 71732,
+      "downloads": 71761,
       "id": 78,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Brightness%20Bar-454e29e38632fda558035fe5e042c5520fc896b83b3609d020772c1cb303a89d.jpg",
       "name": "Brightness Bar",
@@ -4843,14 +4843,14 @@
         "display"
       ],
       "updated": "2025-11-13T15:44:56Z",
-      "updates": 15230,
+      "updates": 15232,
       "versions": [
         {
           "created": "2025-11-13T15:44:56Z",
-          "downloads": 19927,
+          "downloads": 19956,
           "hash": "d7aaf6481a24c32c847aa1cd64cf23ba6fe73c5dc166587a2303494a42ae0486",
           "name": "1.0.4",
-          "updates": 2363
+          "updates": 2365
         },
         {
           "created": "2025-01-13T17:05:30Z",
@@ -4887,7 +4887,7 @@
       "author": "f1remoon",
       "created": "2024-03-17T18:11:03Z",
       "description": "Receive notifications from smartphone using KDE Connect Protocol",
-      "downloads": 14295,
+      "downloads": 14303,
       "id": 79,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Notifications.png",
       "name": "Decky Notifications",
@@ -4896,14 +4896,14 @@
         "Notifications"
       ],
       "updated": "2025-07-11T15:45:15Z",
-      "updates": 3491,
+      "updates": 3493,
       "versions": [
         {
           "created": "2025-07-11T15:45:15Z",
-          "downloads": 5599,
+          "downloads": 5607,
           "hash": "3b22dc337209615f91da566ceb968793dc163b2e509de8535fb5d0fc55817312",
           "name": "1.0.1",
-          "updates": 2898
+          "updates": 2900
         },
         {
           "created": "2024-03-17T18:11:03Z",
@@ -4919,7 +4919,7 @@
       "author": "Aleksandr Maslov",
       "created": "2024-03-20T20:05:14Z",
       "description": "Overlays the screen with black color, emulating the screen being turned off on the Steam Deck OLED.",
-      "downloads": 2162,
+      "downloads": 2183,
       "id": 80,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MagicBlack-4b5253f504d7318087c5368d8ab177538fbed92d7c3c0f178763e5f3955f70da.png",
       "name": "MagicBlack",
@@ -4932,14 +4932,14 @@
         "shortcut"
       ],
       "updated": "2026-10-20T15:04:32Z",
-      "updates": 10178,
+      "updates": 10234,
       "versions": [
         {
           "created": "2026-10-20T15:04:32Z",
-          "downloads": 2159,
+          "downloads": 2180,
           "hash": "7177850f8a818783525430b9f2fc4b63f49b9e665a63df2bd8c0abb660d9baad",
           "name": "2.0.2",
-          "updates": 10177
+          "updates": 10233
         },
         {
           "created": "2025-12-10T17:28:59Z",
@@ -4990,7 +4990,7 @@
       "author": "JtdeGraaf",
       "created": "2024-04-19T09:01:50Z",
       "description": "Shows IsThereAnyDeal data on a game's store page",
-      "downloads": 177465,
+      "downloads": 177531,
       "id": 81,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/IsThereAnyDeal%20for%20Deck-0b997b64b394fd9ab01a7c8baaba452900a813bf3685d7ccfa794fe4e39d110d.png",
       "name": "IsThereAnyDeal for Deck",
@@ -4999,14 +4999,14 @@
         "IsThereAnyDeal"
       ],
       "updated": "2025-12-27T23:54:11Z",
-      "updates": 125997,
+      "updates": 126010,
       "versions": [
         {
           "created": "2025-12-27T23:54:11Z",
-          "downloads": 49649,
+          "downloads": 49715,
           "hash": "18e133b2e6203f16fd1ee2ed83b5a90bad34491515bef7ec1c82d525f0bfadef",
           "name": "1.1.1",
-          "updates": 35157
+          "updates": 35170
         },
         {
           "created": "2025-12-10T17:37:33Z",
@@ -5057,7 +5057,7 @@
       "author": "Aleksandr Maslov & Andrey Litvintsev",
       "created": "2024-04-22T18:45:15Z",
       "description": "Monitor the battery level of your AirPods, Beats and Galaxy Buds. Easily switch between noise cancellation modes and enjoy the magic.",
-      "downloads": 220464,
+      "downloads": 220568,
       "id": 82,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MagicPods-3c3f6e4ea84d4fbbbc338cbdcc9b65bd07658d26d3cb342647b032b84737473b.png",
       "name": "MagicPods",
@@ -5069,14 +5069,14 @@
         "headphones"
       ],
       "updated": "2026-11-05T22:33:36Z",
-      "updates": 236643,
+      "updates": 236831,
       "versions": [
         {
           "created": "2026-11-05T22:33:36Z",
-          "downloads": 4421,
+          "downloads": 4525,
           "hash": "d95281ba5502cc8e5833ae8b4850aaf0d7d62a019e52852d706b6b1547981302",
           "name": "2.0.24",
-          "updates": 20188
+          "updates": 20376
         },
         {
           "created": "2026-10-19T23:45:16Z",
@@ -5183,7 +5183,7 @@
       "author": "Eben Bruyns",
       "created": "2024-04-29T15:10:24Z",
       "description": "Transform your gaming experience with Junk-Store - the ultimate solution for seamlessly integrating non-Steam games into your Steam Deck library. Say goodbye to clunky work arounds and hello to a world of endless gaming possibilities. Get ready to elevate your gaming to the next level with Junk-Store!",
-      "downloads": 380206,
+      "downloads": 380296,
       "id": 84,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Junk-Store-5eeb67c7f0d176323ad2edc1a474956830cf1a4a87a8ca320aabfd430efb1b6e.jpg",
       "name": "Junk-Store",
@@ -5193,14 +5193,14 @@
         "Launcher"
       ],
       "updated": "2026-01-19T14:02:48Z",
-      "updates": 181220,
+      "updates": 181253,
       "versions": [
         {
           "created": "2026-01-19T14:02:48Z",
-          "downloads": 69543,
+          "downloads": 69633,
           "hash": "f7ad2a0103c85bf308929b2e96ec9aeeb0d76bcc6ae97eb1e4b5f31ffba0cbb1",
           "name": "1.1.13",
-          "updates": 51387
+          "updates": 51420
         },
         {
           "created": "2026-01-08T16:23:41Z",
@@ -5286,7 +5286,7 @@
       "author": "BakaDestroyer",
       "created": "2024-08-07T03:42:48Z",
       "description": "A simple plugin that is using ryzenadj to apply Curve Optimizer to CPU.",
-      "downloads": 51201,
+      "downloads": 51222,
       "id": 85,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky-Undervolt-acd3843c29940946c267589b05074e7b8d0c6f1489052c89786576edb2ff35ba.jpg",
       "name": "Decky-Undervolt",
@@ -5300,14 +5300,14 @@
         "undervolt"
       ],
       "updated": "2025-01-13T16:56:36Z",
-      "updates": 7554,
+      "updates": 7555,
       "versions": [
         {
           "created": "2025-01-13T16:56:36Z",
-          "downloads": 38534,
+          "downloads": 38555,
           "hash": "2df6f8095acf2c6c71724dbbce8ebd34180880a3411f1a236b5b2143863dbc42",
           "name": "1.0.8",
-          "updates": 6945
+          "updates": 6946
         },
         {
           "created": "2024-08-08T03:22:25Z",
@@ -5330,7 +5330,7 @@
       "author": "xfangfang",
       "created": "2024-09-13T20:54:42Z",
       "description": "Inhibit screensaver during video playback.",
-      "downloads": 11348,
+      "downloads": 11350,
       "id": 87,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/ScreenSaver-3a76929daa4ada55cf09bcb9402484b9a6ea3468d769b412c45cc005a6ef5b50.png",
       "name": "ScreenSaver",
@@ -5343,7 +5343,7 @@
       "versions": [
         {
           "created": "2025-12-17T18:46:30Z",
-          "downloads": 3372,
+          "downloads": 3374,
           "hash": "5e61f20d53e244c55a0375d6299b16cdb9701c222519c7fecd726f1926091822",
           "name": "1.1.2",
           "updates": 1891
@@ -5369,7 +5369,7 @@
       "author": "William Goyette",
       "created": "2024-09-14T00:42:34Z",
       "description": "A plugin that lets you disable the steamdeck gamepad to prevent bugs with in game controller order and emulators not picking up the right controller.",
-      "downloads": 38218,
+      "downloads": 38233,
       "id": 88,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/steamdeck-input-disabler.png",
       "name": "steamdeck-input-disabler",
@@ -5381,14 +5381,14 @@
         "utility"
       ],
       "updated": "2024-09-14T00:42:34Z",
-      "updates": 3419,
+      "updates": 3424,
       "versions": [
         {
           "created": "2024-09-14T00:42:34Z",
-          "downloads": 38218,
+          "downloads": 38233,
           "hash": "321426191c123a354d66d5db57dc2a42eb7f3516bab24a294516b606baf94703",
           "name": "1.0.2",
-          "updates": 3419
+          "updates": 3424
         }
       ],
       "visible": true
@@ -5397,7 +5397,7 @@
       "author": "SErAphLi",
       "created": "2024-10-29T23:06:35Z",
       "description": "Spy on system information.",
-      "downloads": 8807,
+      "downloads": 8811,
       "id": 89,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/DeckySpy-51c612d591d74fc33cf7bf76d54f68f66e0c6bd1b2c5ece1e6acc68d55e19dbc.png",
       "name": "DeckySpy",
@@ -5405,14 +5405,14 @@
         "utility"
       ],
       "updated": "2024-10-29T23:06:35Z",
-      "updates": 730,
+      "updates": 731,
       "versions": [
         {
           "created": "2024-10-29T23:06:35Z",
-          "downloads": 8807,
+          "downloads": 8811,
           "hash": "2d431a89826ed5cf3fd37258373eb3b46c841c39795aa8b25f83e59f4eee87c7",
           "name": "0.6.7",
-          "updates": 730
+          "updates": 731
         }
       ],
       "visible": true
@@ -5421,7 +5421,7 @@
       "author": "Ross Squires",
       "created": "2025-01-14T19:37:27Z",
       "description": "Watch your favorite stream while you game!",
-      "downloads": 77843,
+      "downloads": 77868,
       "id": 90,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Picture%20in%20Picture-ef7800ad764271d506297ca45a9213aa67b8dc5367468dbc44a7b5dd552ba236.jpg",
       "name": "Picture in Picture",
@@ -5433,14 +5433,14 @@
         "web"
       ],
       "updated": "2025-01-14T19:37:27Z",
-      "updates": 6782,
+      "updates": 6784,
       "versions": [
         {
           "created": "2025-01-14T19:37:27Z",
-          "downloads": 77843,
+          "downloads": 77868,
           "hash": "e0115148305cd216e50bcfec8851fe3d1c6f3d36ae2f92113c199fc1bb2388e3",
           "name": "1.0.0",
-          "updates": 6782
+          "updates": 6784
         }
       ],
       "visible": true
@@ -5449,7 +5449,7 @@
       "author": "itsOwen",
       "created": "2025-01-14T19:42:25Z",
       "description": "A Steam Deck plugin that shows current player counts for your steam games.",
-      "downloads": 166013,
+      "downloads": 166109,
       "id": 91,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/PlayCount-64b375d7e4220bfd83569060e5fd8c10b70dbbb99f0a5058eb30487886fed579.png",
       "name": "PlayCount",
@@ -5460,14 +5460,14 @@
         "SteamDB"
       ],
       "updated": "2026-02-04T19:55:21Z",
-      "updates": 66249,
+      "updates": 66268,
       "versions": [
         {
           "created": "2026-02-04T19:55:21Z",
-          "downloads": 55283,
+          "downloads": 55379,
           "hash": "d53d0b406d275312e9b6b586815b622c77a6657dfb75256441ba82337c4039b6",
           "name": "1.7",
-          "updates": 44573
+          "updates": 44592
         },
         {
           "created": "2025-03-16T00:00:07Z",
@@ -5497,7 +5497,7 @@
       "author": "JSON Derulo",
       "created": "2025-01-16T18:24:55Z",
       "description": "Repurpose the performance overlay into a customizable crosshair.",
-      "downloads": 21388,
+      "downloads": 21399,
       "id": 92,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Crosshair-e284542fdaf2820f1b38ab3f203a94b134482872bb08ce291c57f73b41f6bb31.jpg",
       "name": "Crosshair",
@@ -5508,14 +5508,14 @@
         "overlay"
       ],
       "updated": "2025-06-29T19:22:28Z",
-      "updates": 4598,
+      "updates": 4600,
       "versions": [
         {
           "created": "2025-06-29T19:22:28Z",
-          "downloads": 13955,
+          "downloads": 13966,
           "hash": "19544af369622dac243874de99bc30485d1d8a27241fb05ca299b2d1dd39b2e0",
           "name": "1.1.0",
-          "updates": 3903
+          "updates": 3905
         },
         {
           "created": "2025-01-16T18:24:55Z",
@@ -5531,7 +5531,7 @@
       "author": "Josh.5",
       "created": "2025-01-25T20:28:03Z",
       "description": "Fetch and display community-driven game compatibility, settings, and configuration reports.",
-      "downloads": 136732,
+      "downloads": 136824,
       "id": 93,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Deck%20Settings-6f664f0c6452c28db7e68e9d438f22f5648d40b7028f6160046e3072d19e2e66.jpg",
       "name": "Deck Settings",
@@ -5544,14 +5544,14 @@
         "verified"
       ],
       "updated": "2025-12-10T17:23:20Z",
-      "updates": 86363,
+      "updates": 86377,
       "versions": [
         {
           "created": "2025-12-10T17:23:20Z",
-          "downloads": 62358,
+          "downloads": 62450,
           "hash": "23c2a933a6883e2622f0184c33a76ce4a4e88c0a7dcd730f9bab71b8c3702132",
           "name": "1.2.6",
-          "updates": 24632
+          "updates": 24646
         },
         {
           "created": "2025-10-15T18:20:12Z",
@@ -5588,7 +5588,7 @@
       "author": "OHaiiBuzzle",
       "created": "2025-01-31T21:43:51Z",
       "description": "A plugin to override the systemd-resolved config from Decky.",
-      "downloads": 8519,
+      "downloads": 8527,
       "id": 94,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20DoT%20DNS-1af29d743c4be2b2b1ec96f149e4ed38b7d91f310049104976bb3bb2f0cc5ed9.jpg",
       "name": "Decky DoT DNS",
@@ -5602,7 +5602,7 @@
       "versions": [
         {
           "created": "2025-01-31T21:43:51Z",
-          "downloads": 8519,
+          "downloads": 8527,
           "hash": "0e9ffd3ccc07b12f64541129189fe84184efb9242373d01fbc90395f4d6bfbbc",
           "name": "0.0.2",
           "updates": 585
@@ -5614,7 +5614,7 @@
       "author": "OHaiiBuzzle",
       "created": "2025-02-05T23:20:36Z",
       "description": "An anti-censorship plugin for Decky Loader. This plugin is a wrapper around SpoofDPI for Game Mode",
-      "downloads": 8949,
+      "downloads": 8953,
       "id": 95,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky-SpoofDPI-886d4c30973f1de2fe5f46532747581e12c30f4dec9d60010e9e360d198b8361.jpg",
       "name": "Decky-SpoofDPI",
@@ -5628,7 +5628,7 @@
       "versions": [
         {
           "created": "2025-02-05T23:20:36Z",
-          "downloads": 8949,
+          "downloads": 8953,
           "hash": "e37d613ffab3096517aeafd176ab04d86e9c97ea42d32b9eacd6ba1d2bf873ab",
           "name": "0.12.0",
           "updates": 733
@@ -5640,7 +5640,7 @@
       "author": "decktools.xyz",
       "created": "2025-02-07T03:40:01Z",
       "description": "Set a timer that will remind you when your session should end.",
-      "downloads": 22830,
+      "downloads": 22833,
       "id": 96,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Simple%20Timer-632be1dce826f97242e70ba3bff7afef15fb3f2cdc6b462db8fdfdf1ad0efc54.jpg",
       "name": "Simple Timer",
@@ -5654,7 +5654,7 @@
       "versions": [
         {
           "created": "2025-02-07T03:40:01Z",
-          "downloads": 22830,
+          "downloads": 22833,
           "hash": "973d927e9d9a1feec04679c564af7e389a729b6735d2a988ffc2cb46ce4eb312",
           "name": "1.0.0",
           "updates": 1502
@@ -5666,7 +5666,7 @@
       "author": "Kurt Himebauch",
       "created": "2025-02-14T19:22:28Z",
       "description": "This plugin installs and manages OptiScaler, a tool that enhances upscaling and enables frame generation in a range of DirectX 12 games.",
-      "downloads": 398101,
+      "downloads": 398360,
       "id": 97,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky-Framegen-627abe5182296e0328eff27567543dab8cb5e0ca8bb5ffebfcdd9d90bc7a71c2.png",
       "name": "Decky-Framegen",
@@ -5677,14 +5677,14 @@
         "upscaling"
       ],
       "updated": "2025-09-19T15:50:34Z",
-      "updates": 190791,
+      "updates": 190820,
       "versions": [
         {
           "created": "2025-09-19T15:50:34Z",
-          "downloads": 250256,
+          "downloads": 250515,
           "hash": "14015d5a652c78b2041fd9668685573840530c306e414aabc0d3cebf95be0642",
           "name": "0.11.15",
-          "updates": 104696
+          "updates": 104725
         },
         {
           "created": "2025-08-10T21:17:39Z",
@@ -5707,7 +5707,7 @@
       "author": "JSON Derulo",
       "created": "2025-02-15T17:11:31Z",
       "description": "A plugin to quickly access useful sites for the running game.",
-      "downloads": 28775,
+      "downloads": 28786,
       "id": 98,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky-Lookup-f262ab2b5afa2bc985ab3079393a96a08c4a3c33051e0a3ce2c5443d8224a025.jpg",
       "name": "Decky-Lookup",
@@ -5718,14 +5718,14 @@
         "website"
       ],
       "updated": "2025-02-15T17:11:31Z",
-      "updates": 2622,
+      "updates": 2623,
       "versions": [
         {
           "created": "2025-02-15T17:11:31Z",
-          "downloads": 28775,
+          "downloads": 28786,
           "hash": "49309a02fa028d26c77230cc9f70fec9bcce91d59e887bfe8f9d3e42f8a19139",
           "name": "0.1.0",
-          "updates": 2622
+          "updates": 2623
         }
       ],
       "visible": true
@@ -5734,7 +5734,7 @@
       "author": "Hyacz",
       "created": "2025-03-04T00:37:10Z",
       "description": "A Decky plugin for Zerotier",
-      "downloads": 6728,
+      "downloads": 6732,
       "id": 99,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Zerotier-33b98e814cd56a08700771c7108c0473d914e68265fe5ed815bb72e7af237e57.jpg",
       "name": "Decky Zerotier",
@@ -5743,14 +5743,14 @@
         "zerotier"
       ],
       "updated": "2025-03-04T00:37:10Z",
-      "updates": 1240,
+      "updates": 1241,
       "versions": [
         {
           "created": "2025-03-04T00:37:10Z",
-          "downloads": 6728,
+          "downloads": 6732,
           "hash": "4cacfcf96b11b423af41ec57cea915e26a0dac42fc03432dad1fcded135781a2",
           "name": "0.3.1",
-          "updates": 1240
+          "updates": 1241
         }
       ],
       "visible": true
@@ -5759,7 +5759,7 @@
       "author": "Josh.5",
       "created": "2025-03-05T17:45:52Z",
       "description": "Create a virtual surround sound audio sink that converts 7.1 surround audio into immersive binaural output for headphones via HRIR processing with multiple presets (Atmos, DTS, Steam, Razer, etc.).",
-      "downloads": 52097,
+      "downloads": 52109,
       "id": 100,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Virtual%20Surround%20Sound-5c99433c2709e36c15f2d204136d6c550271dcabb0cd62571ea2f79927f0d4ed.jpg",
       "name": "Virtual Surround Sound",
@@ -5775,14 +5775,14 @@
         "surround"
       ],
       "updated": "2025-03-23T23:27:11Z",
-      "updates": 5326,
+      "updates": 5328,
       "versions": [
         {
           "created": "2025-03-23T23:27:11Z",
-          "downloads": 50471,
+          "downloads": 50483,
           "hash": "b6c514d147cc46bad5331ca9da36628eb9c330976e13735687499a4a9f17f6d4",
           "name": "0.0.5",
-          "updates": 5142
+          "updates": 5144
         },
         {
           "created": "2025-03-05T17:45:52Z",
@@ -5840,7 +5840,7 @@
       "author": "Jesse Bofill",
       "created": "2025-03-17T20:05:42Z",
       "description": "Full audio effects DSP. EQ, Reverb and much more. Per-game settings possible.",
-      "downloads": 34764,
+      "downloads": 34793,
       "id": 102,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/DeckSP-d0c966999f4b4f1845909287e0c5995ecdfeded46166f75cafd864f0a7d995ef.png",
       "name": "DeckSP",
@@ -5856,14 +5856,14 @@
         "sound"
       ],
       "updated": "2026-01-02T16:15:36Z",
-      "updates": 15295,
+      "updates": 15297,
       "versions": [
         {
           "created": "2026-01-02T16:15:36Z",
-          "downloads": 17652,
+          "downloads": 17681,
           "hash": "d6cbedcd64430e1f94a2b12caf936ba270f1ceafe77c6252808ff39c88640b40",
           "name": "1.1.3",
-          "updates": 6744
+          "updates": 6746
         },
         {
           "created": "2025-11-28T03:11:55Z",
@@ -5900,7 +5900,7 @@
       "author": "GedasFX",
       "created": "2025-03-23T15:03:39Z",
       "description": "Ludusavi for Decky. Backup, restore, and keep multiple versions of your save files with ease! Requires Ludusavi installation on the device.",
-      "downloads": 19074,
+      "downloads": 19093,
       "id": 103,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Ludusavi-c4f70e9bcb2ba5f25c239953f2ab6e734304d3880ffa5cc42ff4cc6e050c620d.png",
       "name": "Decky Ludusavi",
@@ -5911,14 +5911,14 @@
         "sync"
       ],
       "updated": "2025-08-24T15:24:59Z",
-      "updates": 4926,
+      "updates": 4929,
       "versions": [
         {
           "created": "2025-08-24T15:24:59Z",
-          "downloads": 13863,
+          "downloads": 13882,
           "hash": "8a69f45aadce763406b5c27bfef194761006d5e01c5e8841badeb13a27dd0d88",
           "name": "1.2.2",
-          "updates": 3969
+          "updates": 3972
         },
         {
           "created": "2025-04-09T11:45:28Z",
@@ -5941,7 +5941,7 @@
       "author": "Renn",
       "created": "2025-04-14T12:55:52Z",
       "description": "A fork of Decky Cloud Save that manages cloud saves and mods for games",
-      "downloads": 16440,
+      "downloads": 16446,
       "id": 104,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Game%20Sync.png",
       "name": "Game Sync",
@@ -5951,14 +5951,14 @@
         "rclone"
       ],
       "updated": "2026-11-05T22:27:48Z",
-      "updates": 9184,
+      "updates": 9201,
       "versions": [
         {
           "created": "2026-11-05T22:27:48Z",
-          "downloads": 221,
+          "downloads": 227,
           "hash": "d0eba28f4b09780fff31ecd23bf260c2efd3dd8f58606f8658410e84e0f0dfd7",
           "name": "1.1.4",
-          "updates": 1230
+          "updates": 1247
         },
         {
           "created": "2026-05-01T00:14:21Z",
@@ -6002,7 +6002,7 @@
       "author": "felipejfc",
       "created": "2025-05-17T23:21:13Z",
       "description": "Lock WiFi to a specific access point to prevent background scanning.",
-      "downloads": 29046,
+      "downloads": 29061,
       "id": 105,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/WiFi%20Locker-a434fff4f4063905db646cefdd177444a143620f2bf16a72020b94f5ee1ca3de.png",
       "name": "WiFi Locker",
@@ -6012,14 +6012,14 @@
         "wifi"
       ],
       "updated": "2025-05-17T23:21:13Z",
-      "updates": 5049,
+      "updates": 5050,
       "versions": [
         {
           "created": "2025-05-17T23:21:13Z",
-          "downloads": 29046,
+          "downloads": 29061,
           "hash": "4d892785ea5ebdc61e0584eb6c2a594344efd3ce657bbd1f000ba54971a080b6",
           "name": "1.0.2",
-          "updates": 5049
+          "updates": 5050
         }
       ],
       "visible": true
@@ -6028,7 +6028,7 @@
       "author": "itsOwen",
       "created": "2025-06-09T13:17:50Z",
       "description": "ReShade plugin for Steam Deck - Enhanced version with improved shader and game management.",
-      "downloads": 50207,
+      "downloads": 50238,
       "id": 106,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/LetMeReShade-3776b51a5333d9cb2b0e107c5eff9be30e09c1a9375b24b438dab77be8090703.jpg",
       "name": "LetMeReShade",
@@ -6039,14 +6039,14 @@
         "shaders"
       ],
       "updated": "2025-09-16T21:19:29Z",
-      "updates": 21146,
+      "updates": 21151,
       "versions": [
         {
           "created": "2025-09-16T21:19:29Z",
-          "downloads": 37357,
+          "downloads": 37388,
           "hash": "ae9cf06bb59aa5694409503828d341ae635bde5429a77c766b7256156c1ccc4f",
           "name": "1.8",
-          "updates": 14186
+          "updates": 14191
         },
         {
           "created": "2025-07-02T00:25:38Z",
@@ -6069,7 +6069,7 @@
       "author": "s0t7x",
       "created": "2025-06-10T22:40:25Z",
       "description": "Stream your Steam Deck screen to another device with minimal effort.",
-      "downloads": 39459,
+      "downloads": 39502,
       "id": 107,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Sunshine-7c08989f90cb8734350b364929e4dca9cd195f66fa10e2ed19cac081f6541590.png",
       "name": "Decky Sunshine",
@@ -6081,21 +6081,21 @@
         "sunshine"
       ],
       "updated": "2025-11-27T16:56:04Z",
-      "updates": 11554,
+      "updates": 11567,
       "versions": [
         {
           "created": "2025-11-27T16:56:04Z",
-          "downloads": 31324,
+          "downloads": 31365,
           "hash": "335285d75df623492a04bb1955f6f802075623de985f426d9baaaf0b100ed437",
           "name": "2025.10.27-dddf365",
-          "updates": 8562
+          "updates": 8574
         },
         {
           "created": "2025-06-10T22:40:25Z",
-          "downloads": 8135,
+          "downloads": 8137,
           "hash": "6d02497a15096bb879877730921f117742ff789516d98060edef624d6eb23ee5",
           "name": "0.5.0",
-          "updates": 2992
+          "updates": 2993
         }
       ],
       "visible": true
@@ -6104,7 +6104,7 @@
       "author": "honjow",
       "created": "2025-06-22T15:36:38Z",
       "description": "LED controller for non-Steam Deck gaming handhelds running SteamOS.",
-      "downloads": 90886,
+      "downloads": 91019,
       "id": 108,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/HueSync-948e46730bc3a43d99d24e5b45cbc4a5df88c57806f49fe85f0a3b595d40c72e.jpg",
       "name": "HueSync",
@@ -6112,28 +6112,28 @@
         "root"
       ],
       "updated": "2026-03-26T00:14:38Z",
-      "updates": 28676,
+      "updates": 28692,
       "versions": [
         {
           "created": "2026-03-26T00:14:38Z",
-          "downloads": 43999,
+          "downloads": 44132,
           "hash": "96f8400be987d0a080e399eb108f773108eb662fe4875fcb95009dd265c1fb9c",
           "name": "3.8.0",
-          "updates": 14660
+          "updates": 14672
         },
         {
           "created": "2025-10-05T23:53:36Z",
           "downloads": 29658,
           "hash": "8a9cb1631b246a0438c4c2083b2829d6f9c195499a14f52c116ba695a92b21d0",
           "name": "2.3.0",
-          "updates": 9490
+          "updates": 9493
         },
         {
           "created": "2025-06-22T15:36:38Z",
           "downloads": 17229,
           "hash": "d651b78fcaa689ee9ca56203f984d4360955e610cddc3e869e380c2bfae03a9b",
           "name": "2.2.3",
-          "updates": 4526
+          "updates": 4527
         }
       ],
       "visible": true
@@ -6142,7 +6142,7 @@
       "author": "Moonveil Kanata - RenvyRere",
       "created": "2025-08-07T00:59:09Z",
       "description": "Adaptive mura correction, gamma correction, and dithering to fix mura effect ONLY FOR defective Samsung Panel for Steam Deck OLED.",
-      "downloads": 18229,
+      "downloads": 18232,
       "id": 109,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MuraDeck-d9ac23169200a46104800d3747761dfd6fb4897b03c3d9aaa2c0de54993eea79.jpg",
       "name": "MuraDeck",
@@ -6156,14 +6156,14 @@
         "samsung"
       ],
       "updated": "2025-12-10T17:32:19Z",
-      "updates": 2549,
+      "updates": 2550,
       "versions": [
         {
           "created": "2025-12-10T17:32:19Z",
-          "downloads": 6603,
+          "downloads": 6606,
           "hash": "7957de906e9b6721631fc0cd9a48e9524c1d7bb4371dfb183c391dfdf6d416d4",
           "name": "2.1.4",
-          "updates": 1144
+          "updates": 1145
         },
         {
           "created": "2025-08-07T00:59:09Z",
@@ -6179,7 +6179,7 @@
       "author": "Chenx Dust",
       "created": "2025-10-13T23:20:46Z",
       "description": "Make your brightness even dimmer.",
-      "downloads": 22350,
+      "downloads": 22360,
       "id": 110,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Dimmer%20Deck-f1fd245cf60fbe923e63650171faf95f450208a9bc39a56c4d39d6d7f04b288f.png",
       "name": "Dimmer Deck",
@@ -6188,14 +6188,14 @@
         "utility"
       ],
       "updated": "2025-10-13T23:20:46Z",
-      "updates": 1872,
+      "updates": 1876,
       "versions": [
         {
           "created": "2025-10-13T23:20:46Z",
-          "downloads": 22350,
+          "downloads": 22360,
           "hash": "cb4d9091e0e28277c9e79625323f0898481cb5590d0a7ab58f4d80696225a4fc",
           "name": "0.0.4",
-          "updates": 1872
+          "updates": 1876
         }
       ],
       "visible": true
@@ -6204,7 +6204,7 @@
       "author": "MartinPL",
       "created": "2025-10-21T15:35:03Z",
       "description": "Quick access for media player controls in game mode.",
-      "downloads": 40514,
+      "downloads": 40551,
       "id": 111,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Music%20Control-d48fd63af4abfc35b9acd75e907d3c081538f4726d5ef95b35c00b035c540b25.png",
       "name": "Music Control",
@@ -6214,14 +6214,14 @@
         "music"
       ],
       "updated": "2025-10-21T15:35:03Z",
-      "updates": 3691,
+      "updates": 3692,
       "versions": [
         {
           "created": "2025-10-21T15:35:03Z",
-          "downloads": 40514,
+          "downloads": 40551,
           "hash": "3f56a3f56034b277ea74a2c37cc84133b69e382aa6bcb0b43876776aac737ed9",
           "name": "1.1.7",
-          "updates": 3691
+          "updates": 3692
         }
       ],
       "visible": true
@@ -6230,7 +6230,7 @@
       "author": "Chenx Dust",
       "created": "2025-10-22T15:45:57Z",
       "description": "Better experience for physical keyboard users.",
-      "downloads": 32270,
+      "downloads": 32320,
       "id": 112,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Better%20Keyboard-fe0345ec80756a44cd8b919018b509e0c0b0118deb51df49b0da39f8363d4987.png",
       "name": "Better Keyboard",
@@ -6239,14 +6239,14 @@
         "utility"
       ],
       "updated": "2026-03-18T22:17:01Z",
-      "updates": 9764,
+      "updates": 9769,
       "versions": [
         {
           "created": "2026-03-18T22:17:01Z",
-          "downloads": 19400,
+          "downloads": 19450,
           "hash": "8e065d37b5c9d7f37203cb2ec9bc6cb54c136b901c998650c7c6ffb30aee8d46",
           "name": "0.3.4",
-          "updates": 5668
+          "updates": 5673
         },
         {
           "created": "2025-12-10T17:36:27Z",
@@ -6276,7 +6276,7 @@
       "author": "Kurt Himebauch (xXJSONDeruloXx)",
       "created": "2025-11-27T16:51:06Z",
       "description": "Enable lossless scaling frame generation on the Steam Deck using lsfg-vk compatibility layer.",
-      "downloads": 380317,
+      "downloads": 380704,
       "id": 113,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20LSFG-VK-0eb2389b3e320eff1a595d9b61ce3e47c507a97226549dfbe192cdeec9a7bb77.png",
       "name": "Decky LSFG-VK",
@@ -6289,14 +6289,14 @@
         "vulkan"
       ],
       "updated": "2025-11-27T16:51:06Z",
-      "updates": 218818,
+      "updates": 218967,
       "versions": [
         {
           "created": "2025-11-27T16:51:06Z",
-          "downloads": 380317,
+          "downloads": 380704,
           "hash": "ec59fc8aceb4e1abe2066b3a0707ed6313cabc4421b7c17765397903e2f8fd26",
           "name": "0.12.2",
-          "updates": 218818
+          "updates": 218967
         }
       ],
       "visible": true
@@ -6305,7 +6305,7 @@
       "author": "Krish",
       "created": "2025-11-27T16:56:21Z",
       "description": "Monitor network quality and track connection performance with live ping display, latency graphs, and network history tracking.",
-      "downloads": 16670,
+      "downloads": 16679,
       "id": 114,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Network%20Sentinel-a04af418bad4f7b486f1fa9257c5f893608e8b1cb99dc85c255c322974748f2c.jpg",
       "name": "Network Sentinel",
@@ -6316,14 +6316,14 @@
         "performance"
       ],
       "updated": "2026-01-11T00:02:23Z",
-      "updates": 5711,
+      "updates": 5714,
       "versions": [
         {
           "created": "2026-01-11T00:02:23Z",
-          "downloads": 9017,
+          "downloads": 9026,
           "hash": "d3e07f40a0c800e72d15594e03c8c61e9bf3092524a578a0260520e735b971a5",
           "name": "1.0.4",
-          "updates": 5308
+          "updates": 5311
         },
         {
           "created": "2025-11-27T16:56:21Z",
@@ -6339,7 +6339,7 @@
       "author": "Chenx Dust",
       "created": "2025-12-14T19:37:10Z",
       "description": "Light-weight Clash/Mihomo proxy client for Steam OS.",
-      "downloads": 1392,
+      "downloads": 1412,
       "id": 115,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Clash-cd080e812a1c7371f5e5069bbb0d830f606e3d5063c6699f5c825678fb7bad5d.png",
       "name": "Decky Clash",
@@ -6348,21 +6348,21 @@
         "root"
       ],
       "updated": "2026-10-20T15:06:10Z",
-      "updates": 2737,
+      "updates": 2761,
       "versions": [
         {
           "created": "2026-10-20T15:06:10Z",
-          "downloads": 1371,
+          "downloads": 1390,
           "hash": "2b96cc96ad3780a51fa794c250e821e15b3716851f4c96cb3d0a1e2f38890424",
           "name": "1.3.0",
-          "updates": 2711
+          "updates": 2733
         },
         {
           "created": "2026-02-22T16:36:20Z",
-          "downloads": 18,
+          "downloads": 19,
           "hash": "c7e246a6ffb104ed16d6a859069659c069ef233ffc2684a4c48151f53e13fcac",
           "name": "1.2.1",
-          "updates": 22
+          "updates": 23
         },
         {
           "created": "2026-01-05T15:37:04Z",
@@ -6376,7 +6376,7 @@
           "downloads": 0,
           "hash": "7cbaa70dbdace85dac0eee8d47bcd8a83d1bdc33b2f4a6437941ea976e51435f",
           "name": "1.0.0",
-          "updates": 1
+          "updates": 2
         }
       ],
       "visible": true
@@ -6385,7 +6385,7 @@
       "author": "Jenomorph/WTLNetwork",
       "created": "2025-12-26T23:49:42Z",
       "description": "Ad-hoc WiFi networking plugin for Decky.",
-      "downloads": 6244,
+      "downloads": 6248,
       "id": 116,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Muon-a9cdb155b41357ef5583665733bfb5f3f8d415fef6f1c4e632cc3666df6c7770.png",
       "name": "Muon",
@@ -6397,14 +6397,14 @@
         "wifi"
       ],
       "updated": "2025-12-26T23:49:42Z",
-      "updates": 1245,
+      "updates": 1249,
       "versions": [
         {
           "created": "2025-12-26T23:49:42Z",
-          "downloads": 6244,
+          "downloads": 6248,
           "hash": "a7659c79b74110476cc4458cb10530cdcb2539fa11bc8c759038a080eaa81049",
           "name": "0.2.1",
-          "updates": 1245
+          "updates": 1249
         }
       ],
       "visible": true
@@ -6413,7 +6413,7 @@
       "author": "miku",
       "created": "2026-01-06T19:38:20Z",
       "description": "Manage the deck's filesystem from a web browser via Copyparty!",
-      "downloads": 7451,
+      "downloads": 7458,
       "id": 117,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/DeckyParty%20File%20Manager-dc65af11a52fca64fa1eb79c1b51606d7bd136aa39adc19904c1753693f1b29c.jpg",
       "name": "DeckyParty File Manager",
@@ -6430,7 +6430,7 @@
       "versions": [
         {
           "created": "2026-01-11T00:18:14Z",
-          "downloads": 7115,
+          "downloads": 7122,
           "hash": "193fb3aa0446fbc3c6bae0ae15700b5f04acebfa917b8e1791988c6ce832dddf",
           "name": "1.0.0",
           "updates": 939
@@ -6449,7 +6449,7 @@
       "author": "Chris Garson",
       "created": "2026-01-06T19:38:43Z",
       "description": "Run internet speed tests directly from your Steam Deck Game Mode using Cloudflare's global network.",
-      "downloads": 31691,
+      "downloads": 31722,
       "id": 118,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Speed%20Test-2c1844c12bee3f51f95ce0597ca77b589ffa5c72d98281ec8c2d427dab0b4d62.jpg",
       "name": "Speed Test",
@@ -6459,14 +6459,14 @@
         "utility"
       ],
       "updated": "2026-01-23T23:37:30Z",
-      "updates": 4293,
+      "updates": 4295,
       "versions": [
         {
           "created": "2026-01-23T23:37:30Z",
-          "downloads": 29166,
+          "downloads": 29197,
           "hash": "8b1ee429aece9330b83ea3fc2e7e27d007ac61a737169f20bda3f1a19ab95508",
           "name": "1.0.2",
-          "updates": 3522
+          "updates": 3524
         },
         {
           "created": "2026-01-12T17:14:49Z",
@@ -6489,7 +6489,7 @@
       "author": "Torther",
       "created": "2026-01-19T14:04:37Z",
       "description": "Share clipboard between Steam Deck and other devices via web interface.",
-      "downloads": 5568,
+      "downloads": 5574,
       "id": 119,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Clipboard-709da867188bf3c2567eae030eb111705758d5190cc96116ba66831e2ac408a1.jpg",
       "name": "Decky Clipboard",
@@ -6499,14 +6499,14 @@
         "web"
       ],
       "updated": "2026-01-19T14:04:37Z",
-      "updates": 420,
+      "updates": 421,
       "versions": [
         {
           "created": "2026-01-19T14:04:37Z",
-          "downloads": 5568,
+          "downloads": 5574,
           "hash": "d283bd9a5c35b3fac3788391736a6763f3e8c4615831a7c560c9fa6e6c0950ac",
           "name": "1.0.1",
-          "updates": 420
+          "updates": 421
         }
       ],
       "visible": true
@@ -6515,7 +6515,7 @@
       "author": "Kayon",
       "created": "2026-01-30T21:21:43Z",
       "description": "A high-performance memory scanning plugin for the Steam Deck. [WARNING: Strictly for offline/single-player use only. Use at your own risk.]",
-      "downloads": 8815,
+      "downloads": 8826,
       "id": 120,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Reroll-558e0e03aa4c5d083a9b67f138fc1fa106262541d638560bb47cc2add10e0998.png",
       "name": "Reroll",
@@ -6526,14 +6526,14 @@
         "utility"
       ],
       "updated": "2026-01-30T21:21:43Z",
-      "updates": 1400,
+      "updates": 1403,
       "versions": [
         {
           "created": "2026-01-30T21:21:43Z",
-          "downloads": 8815,
+          "downloads": 8826,
           "hash": "fb573890f5f87553893c08d6cb2fd8eaf87d54ce54383365e65e545634c55b3c",
           "name": "0.2.1",
-          "updates": 1400
+          "updates": 1403
         }
       ],
       "visible": true
@@ -6542,7 +6542,7 @@
       "author": "Teppichseite",
       "created": "2026-02-11T23:52:12Z",
       "description": "DeckPass is a Decky Plugin to access passwords directly in SteamOS gaming mode. Internally it uses KeePassXC.",
-      "downloads": 3327,
+      "downloads": 3329,
       "id": 121,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/DeckPass-46092f489f5086ae2e29fba28d3a6468f496def83924d64d4f285278f1071106.jpg",
       "name": "DeckPass",
@@ -6558,7 +6558,7 @@
       "versions": [
         {
           "created": "2026-02-11T23:52:12Z",
-          "downloads": 3327,
+          "downloads": 3329,
           "hash": "4be32fd39ce406e2276b21537c98afc00a8ed1b82a23ff0e01af552352fa48f8",
           "name": "1.1.1",
           "updates": 237
@@ -6570,7 +6570,7 @@
       "author": "Schelstraete Bart",
       "created": "2026-02-14T21:32:43Z",
       "description": "Display Steam Service status, player counts, and service health",
-      "downloads": 13525,
+      "downloads": 13540,
       "id": 123,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Steam%20Status-9f694ea9a44950e85dd6256bf50a87ec17749a2ccc4f69d3b2179745168322a1.png",
       "name": "Steam Status",
@@ -6580,14 +6580,14 @@
         "steam"
       ],
       "updated": "2026-02-14T21:32:43Z",
-      "updates": 770,
+      "updates": 771,
       "versions": [
         {
           "created": "2026-02-14T21:32:43Z",
-          "downloads": 13525,
+          "downloads": 13540,
           "hash": "9053308e04a74f44745b45b9f4f50af3673348d367e7b14bacc5677de707ac4e",
           "name": "1.2.3",
-          "updates": 770
+          "updates": 771
         }
       ],
       "visible": true
@@ -6596,7 +6596,7 @@
       "author": "Guilherme Lemos",
       "created": "2026-02-14T21:37:29Z",
       "description": "Advanced alarm and timer with snooze, recurring alarms, Pomodoro mode, and persistent notifications.",
-      "downloads": 12596,
+      "downloads": 12612,
       "id": 124,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/AlarMe-084a40ef18e4cfcda80fed5da9ec42f98d947a4fc1a971562649d7c390622ea9.png",
       "name": "AlarMe",
@@ -6609,14 +6609,14 @@
         "timer"
       ],
       "updated": "2026-03-18T22:23:10Z",
-      "updates": 2078,
+      "updates": 2082,
       "versions": [
         {
           "created": "2026-03-18T22:23:10Z",
-          "downloads": 11199,
+          "downloads": 11215,
           "hash": "17d4166a9e98979df5fdb07c7eae42317acd54a453d3b82757508f971193c0fe",
           "name": "1.6.3",
-          "updates": 1569
+          "updates": 1572
         },
         {
           "created": "2026-03-06T17:28:37Z",
@@ -6630,7 +6630,7 @@
           "downloads": 896,
           "hash": "832fa3ccfb6735a0924f4f7c5727da270de296c0d868ca5ab620b7fbacdff68e",
           "name": "1.4.0",
-          "updates": 79
+          "updates": 80
         }
       ],
       "visible": true
@@ -6639,7 +6639,7 @@
       "author": "MoeMagicMango",
       "created": "2026-02-18T21:33:51Z",
       "description": "Use Localsend in gaming mode, including fast copy & paste screenshot and text by using LocalSend Client.",
-      "downloads": 9428,
+      "downloads": 9443,
       "id": 125,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Localsend-fe50eccd502758132381fc8a3cdadfd469bb050754e4f8d27bcb76ffe61d15bd.jpg",
       "name": "Decky Localsend",
@@ -6651,14 +6651,14 @@
         "transfer"
       ],
       "updated": "2026-02-18T21:33:51Z",
-      "updates": 664,
+      "updates": 665,
       "versions": [
         {
           "created": "2026-02-18T21:33:51Z",
-          "downloads": 9428,
+          "downloads": 9443,
           "hash": "e271ccb55eb23f918b99a69f79aec905df4c9b2ef7b23bbf4ec1c2d1a6f0c6b7",
           "name": "0.4.5",
-          "updates": 664
+          "updates": 665
         }
       ],
       "visible": true
@@ -6667,7 +6667,7 @@
       "author": "Wurielle",
       "created": "2026-02-22T16:32:29Z",
       "description": "Manage launch options for your games with ease.",
-      "downloads": 23315,
+      "downloads": 23339,
       "id": 126,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Launch%20Options-5a34cc61f06d25a49f304d48f74a47f4422d232812dc77810e007489d3bedcf9.png",
       "name": "Launch Options",
@@ -6676,14 +6676,14 @@
         "quality of life"
       ],
       "updated": "2026-04-22T22:22:07Z",
-      "updates": 5258,
+      "updates": 5260,
       "versions": [
         {
           "created": "2026-04-22T22:22:07Z",
-          "downloads": 14601,
+          "downloads": 14625,
           "hash": "381ac8b915402176cf768d1ccc1bc29a6b82ea9255675f0a30c0c81ea5427225",
           "name": "1.9.2",
-          "updates": 4595
+          "updates": 4597
         },
         {
           "created": "2026-02-22T16:32:29Z",
@@ -6699,7 +6699,7 @@
       "author": "cat-in-a-box",
       "created": "2026-02-27T16:43:03Z",
       "description": "Translate anything on your screen to your language",
-      "downloads": 19953,
+      "downloads": 19989,
       "id": 127,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Translator-7499f82628f3cc449677e4a45294e90362a9c239d08d882401db39c6cad6355b.png",
       "name": "Decky Translator",
@@ -6707,14 +6707,14 @@
         "Translation"
       ],
       "updated": "2026-10-20T19:34:49Z",
-      "updates": 8515,
+      "updates": 8542,
       "versions": [
         {
           "created": "2026-10-20T19:34:49Z",
-          "downloads": 2251,
+          "downloads": 2287,
           "hash": "3def99993c412b669933376b6420e44c68cd1fe9d9baf14b77a1f231242bd7e8",
           "name": "0.9.0",
-          "updates": 4381
+          "updates": 4408
         },
         {
           "created": "2026-02-27T16:43:03Z",
@@ -6730,7 +6730,7 @@
       "author": "nikitaclicks",
       "created": "2026-03-09T21:11:56Z",
       "description": "Quickly switch between Steam accounts without navigating through menus. Simplifies multi-user Steam Deck usage by allowing instant account switching from the Quick Access Menu.",
-      "downloads": 2879,
+      "downloads": 2882,
       "id": 128,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Quick%20User%20Switcher.png",
       "name": "Quick User Switcher",
@@ -6739,14 +6739,14 @@
         "utility"
       ],
       "updated": "2026-03-09T21:11:56Z",
-      "updates": 202,
+      "updates": 203,
       "versions": [
         {
           "created": "2026-03-09T21:11:56Z",
-          "downloads": 2879,
+          "downloads": 2882,
           "hash": "187871a139862fc21d70286d8c1b2c2f0f7609604f88fc16415da71c4e56cef9",
           "name": "1.0.0",
-          "updates": 202
+          "updates": 203
         }
       ],
       "visible": true
@@ -6755,7 +6755,7 @@
       "author": "Ivan Tikhomirov",
       "created": "2026-03-13T19:29:49Z",
       "description": "ShadowDeck allows you to access ShadowSocks connection.",
-      "downloads": 1827,
+      "downloads": 1830,
       "id": 129,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/ShadowDeck-b6e6713742bde2b96ee6f0516e9ee96da7076ef77c2ddec5fcc7aaf0d24fc8a7.png",
       "name": "ShadowDeck",
@@ -6770,7 +6770,7 @@
       "versions": [
         {
           "created": "2026-03-13T19:29:49Z",
-          "downloads": 1827,
+          "downloads": 1830,
           "hash": "2b97b769a49ac2a45f546090fc96d07e09e146020104d708a0efdad990687f8b",
           "name": "1.1.11",
           "updates": 352
@@ -6782,7 +6782,7 @@
       "author": "Saad Alareqi",
       "created": "2026-03-20T23:01:17Z",
       "description": "Manage Steam Deck Prefixes, delete orphans, and backup data.",
-      "downloads": 7304,
+      "downloads": 7319,
       "id": 130,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Games%20Prefix%20Manager-3c6c78adc121381e0aa108b0bee670bdac4d16779b4b575a6c220171edd923d9.jpg",
       "name": "Games Prefix Manager",
@@ -6794,7 +6794,7 @@
       "versions": [
         {
           "created": "2026-03-20T23:01:17Z",
-          "downloads": 7304,
+          "downloads": 7319,
           "hash": "ef8c727943188cad04c63fae7e4e620b8080c07f35dec0c144e99c6166307473",
           "name": "1.0.1",
           "updates": 624
@@ -6806,7 +6806,7 @@
       "author": "ben.temple",
       "created": "2026-03-28T21:44:17Z",
       "description": "Download All - A plugin that let's the user immediately queue all scheduled downloads to immediately download.",
-      "downloads": 14342,
+      "downloads": 14378,
       "id": 131,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Download%20All-8004bb65ffd88097c2392f2dfc40d910fc5250d5d6bd7e8e58b379c9ac3992f0.png",
       "name": "Download All",
@@ -6815,21 +6815,21 @@
         "queue"
       ],
       "updated": "2026-05-21T20:24:49Z",
-      "updates": 3402,
+      "updates": 3406,
       "versions": [
         {
           "created": "2026-05-21T20:24:49Z",
-          "downloads": 10653,
+          "downloads": 10689,
           "hash": "0641231eec139e3231e7b5369d0dbacefd686b52e3f2fffb39384876881408da",
           "name": "1.1.0",
-          "updates": 3043
+          "updates": 3046
         },
         {
           "created": "2026-03-28T21:44:17Z",
           "downloads": 3689,
           "hash": "286e62ab28eeb02918416fcccad0167076d1f395475dd3caf4ce33cbc94fecac",
           "name": "1.0.0",
-          "updates": 359
+          "updates": 360
         }
       ],
       "visible": true
@@ -6838,7 +6838,7 @@
       "author": "Guilherme Lemos",
       "created": "2026-04-17T22:20:44Z",
       "description": "Smart game suggestion from your Steam library, native to Steam Deck.",
-      "downloads": 11552,
+      "downloads": 11565,
       "id": 132,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/SuggestMe-5e0cd9635223baf57ace082a0e2cc47d174d10fdecdf7449b259392bbb100c11.png",
       "name": "SuggestMe",
@@ -6853,7 +6853,7 @@
       "versions": [
         {
           "created": "2026-04-17T22:20:44Z",
-          "downloads": 11552,
+          "downloads": 11565,
           "hash": "248294b5d6b9d5a5d635ce35f4b5185ce59d4e4fd59353e24df4b29d74c2ade4",
           "name": "1.5.3",
           "updates": 672
@@ -6865,7 +6865,7 @@
       "author": "sebet",
       "created": "2026-04-20T22:34:06Z",
       "description": "A Decky plugin that helps identifying non-Steam games using themed badges",
-      "downloads": 27547,
+      "downloads": 27597,
       "id": 133,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Non-Steam%20Badges-de29602c17a9037218f4f7be9e826bc75f060da803173f9038dcda58f6519117.jpg",
       "name": "Non-Steam Badges",
@@ -6877,14 +6877,14 @@
         "utility"
       ],
       "updated": "2026-04-20T22:34:06Z",
-      "updates": 2089,
+      "updates": 2093,
       "versions": [
         {
           "created": "2026-04-20T22:34:06Z",
-          "downloads": 27547,
+          "downloads": 27597,
           "hash": "9c12b21fd02da12f4c37f9aab68d75172a11787d09c3478f15b4fc97e01df131",
           "name": "0.1.0",
-          "updates": 2089
+          "updates": 2093
         }
       ],
       "visible": true
@@ -6893,7 +6893,7 @@
       "author": "Maron",
       "created": "2026-04-23T15:50:49Z",
       "description": "Automatic game tagging based on achievements, playtime, and completion time. Track your progress with visual badges in the Steam library. Features 5 intelligent tags: Mastered, Completed, Dropped, In Progress, and Backlog.",
-      "downloads": 19306,
+      "downloads": 19343,
       "id": 134,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Deck%20Progress%20Tracker-385a5da545552b02c794ee73d45d2f8d68eb9abc75d22ead83dd94f2e1ad623a.png",
       "name": "Deck Progress Tracker",
@@ -6905,14 +6905,14 @@
         "statistics"
       ],
       "updated": "2026-04-23T15:50:49Z",
-      "updates": 1175,
+      "updates": 1177,
       "versions": [
         {
           "created": "2026-04-23T15:50:49Z",
-          "downloads": 19306,
+          "downloads": 19343,
           "hash": "784c59e7e2a344eb6803d00e341c7d5f10d42cea7b60cc4332f4c3687db14fb3",
           "name": "1.3.6",
-          "updates": 1175
+          "updates": 1177
         }
       ],
       "visible": true
@@ -6921,7 +6921,7 @@
       "author": "Jonathan Santos",
       "created": "2026-05-06T21:50:20Z",
       "description": "Inject configurable shelves (Collections / Tabs / Filters) into the Steam Deck Home (library/home).",
-      "downloads": 26772,
+      "downloads": 26819,
       "id": 135,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Deck%20Shelves-c8e1831549d31d1b9a9fa8b62505db2bf659cb2f74c1fdf0dad43a7df0a65438.png",
       "name": "Deck Shelves",
@@ -6935,14 +6935,14 @@
         "tabs"
       ],
       "updated": "2026-05-06T21:50:20Z",
-      "updates": 2401,
+      "updates": 2407,
       "versions": [
         {
           "created": "2026-05-06T21:50:20Z",
-          "downloads": 26772,
+          "downloads": 26819,
           "hash": "b566280ad38fd3ecd584b5b46a855f301539eb9a86063834c64b7045f7063f91",
           "name": "2.0.0",
-          "updates": 2401
+          "updates": 2407
         }
       ],
       "visible": true
@@ -6951,7 +6951,7 @@
       "author": "Managor",
       "created": "2026-05-13T22:06:59Z",
       "description": "Record your screen even when a game is not running.",
-      "downloads": 3612,
+      "downloads": 3623,
       "id": 136,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky-Clipper-754ffbe978c882e5a3a2a1feb8e19a55091ba6edefc8c98650214e372ab50240.jpg",
       "name": "Decky-Clipper",
@@ -6961,7 +6961,7 @@
       "versions": [
         {
           "created": "2026-05-13T22:06:59Z",
-          "downloads": 3612,
+          "downloads": 3623,
           "hash": "31d4d66032eb778140b96c0b27e53cb5e969395bca6ffc288b1fa283ecfb2401",
           "name": "1.0.2",
           "updates": 325
@@ -6973,7 +6973,7 @@
       "author": "moi952",
       "created": "2026-05-13T22:21:52Z",
       "description": "Manage Steam game launch options from Gaming Mode. Set Proton environment variables like PROTON_FSR4_UPGRADE=1 or PROTON_DLSS4_UPGRADE=1 and add wrappers such as MangoHud or GameScope.",
-      "downloads": 28071,
+      "downloads": 28122,
       "id": 137,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Proton%20Launch-d33f0e4efdd3e5bac366ddacb82fe61283c47386f91ac61ad0d48a00c867465b.jpg",
       "name": "Decky Proton Launch",
@@ -6983,14 +6983,14 @@
         "proton"
       ],
       "updated": "2026-05-13T22:21:52Z",
-      "updates": 2456,
+      "updates": 2461,
       "versions": [
         {
           "created": "2026-05-13T22:21:52Z",
-          "downloads": 28071,
+          "downloads": 28122,
           "hash": "e7b98a7ca8817ef08584ed0828eee8702631af33daccc229075a012eca91f731",
           "name": "0.9.0",
-          "updates": 2456
+          "updates": 2461
         }
       ],
       "visible": true
@@ -6999,7 +6999,7 @@
       "author": "datbird",
       "created": "2026-10-19T23:43:32Z",
       "description": "Steam Deck automation: run Tasks \u2192 Actions \u2192 Modes on triggers (dock/undock, AC power, controller connect, resume, startup). Built-in fixes for docked audio, controller order, composition/stretch, and TDP, plus full Sunshine streaming control (integrated or via decky-sunshine).",
-      "downloads": 2347,
+      "downloads": 2377,
       "id": 138,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Docky-354ab78d19055680b9a38bd6dfcdb369b1ee4bb53370076dc981088f6ba2fa80.png",
       "name": "Docky",
@@ -7015,7 +7015,7 @@
       "versions": [
         {
           "created": "2026-10-19T23:43:32Z",
-          "downloads": 2347,
+          "downloads": 2377,
           "hash": "c4f9760724bfdae0581a64252a9504c225f0f9a7fc378b2ade1891e2755aae01",
           "name": "1.4.13",
           "updates": 104
@@ -7027,7 +7027,7 @@
       "author": "joeatethebeans",
       "created": "2026-10-20T19:22:15Z",
       "description": "Switch Steam Gaming Mode's display and audio outputs from the Quick Access Menu.",
-      "downloads": 1194,
+      "downloads": 1206,
       "id": 139,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Output%20Manager-f2eaa66294939d5d62cdd6def0bcb2cf2907e0da902674f1ce015dce6c47b6f0.png",
       "name": "Output Manager",
@@ -7042,7 +7042,7 @@
       "versions": [
         {
           "created": "2026-10-20T19:22:15Z",
-          "downloads": 1194,
+          "downloads": 1206,
           "hash": "a13202785b57a91462c431bb14c3fbdcbabab00822a197ea592bc375f20a9972",
           "name": "1.4.0",
           "updates": 27
@@ -7054,7 +7054,7 @@
       "author": "Seyed Pouria Mousavizadeh Tehrani",
       "created": "2026-10-20T19:27:00Z",
       "description": "Enable or disable IPv6 on your Steam Deck.",
-      "downloads": 381,
+      "downloads": 388,
       "id": 140,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/IPv6%20Enabler%20Plugin-518caef9d41ee6a070807838e7d7f6be2c3a766743acd933824e71580ece2e66.png",
       "name": "IPv6 Enabler Plugin",
@@ -7068,7 +7068,7 @@
       "versions": [
         {
           "created": "2026-10-20T19:27:00Z",
-          "downloads": 381,
+          "downloads": 388,
           "hash": "0198bdc752ff001ee704a85b15b4d5ad40cf03bdafd0fce67e3c21f01654e36f",
           "name": "0.0.1",
           "updates": 4
@@ -7080,7 +7080,7 @@
       "author": "Jaccident",
       "created": "2026-10-20T19:37:17Z",
       "description": "Manually set the system date and time",
-      "downloads": 373,
+      "downloads": 376,
       "id": 141,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/DeckyClocker-215df83b161949350622dd631824cb73982024f36f213dd659f48d71f22b0dcd.png",
       "name": "DeckyClocker",
@@ -7092,7 +7092,7 @@
       "versions": [
         {
           "created": "2026-10-20T19:37:17Z",
-          "downloads": 373,
+          "downloads": 376,
           "hash": "02a08172c878e9fe92c090df07b271190cc3f7d2b2330d05eedb027122fc7b32",
           "name": "1.0.0",
           "updates": 11
@@ -7104,7 +7104,7 @@
       "author": "roses",
       "created": "2026-10-21T18:26:45Z",
       "description": "Automatically sets volume to 0% when Steam Deck wakes from sleep.",
-      "downloads": 499,
+      "downloads": 512,
       "id": 142,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MuteOnSleep-0e89d8c0f9d8135dace652d5e68049e86d33050329cf406e30a14f397fe465c7.jpg",
       "name": "MuteOnSleep",
@@ -7117,7 +7117,7 @@
       "versions": [
         {
           "created": "2026-10-21T18:26:45Z",
-          "downloads": 499,
+          "downloads": 512,
           "hash": "4df068dc0b479a4028c3270bec544dadafe3dea63455ce05926c8dc183350ff9",
           "name": "1.0.1",
           "updates": 37
@@ -7129,7 +7129,7 @@
       "author": "Kirill Nikiforov",
       "created": "2026-10-21T20:09:22Z",
       "description": "Opens desktop apps without adding to Steam",
-      "downloads": 4246,
+      "downloads": 4289,
       "id": 143,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Desktop%20Apps-2e8207670a216a80790a8414db254ded4015a84d03195b141ef7c32b4179db97.png",
       "name": "Desktop Apps",
@@ -7140,14 +7140,14 @@
         "flatpak"
       ],
       "updated": "2026-10-21T20:09:22Z",
-      "updates": 344,
+      "updates": 347,
       "versions": [
         {
           "created": "2026-10-21T20:09:22Z",
-          "downloads": 4246,
+          "downloads": 4289,
           "hash": "33fb674993c9b2bd119f0c6118c465e379f166ec1539c8183fcf7580f1d89577",
           "name": "0.1.0",
-          "updates": 344
+          "updates": 347
         }
       ],
       "visible": true
@@ -7156,7 +7156,7 @@
       "author": "Kirill Nikiforov",
       "created": "2026-10-22T13:02:54Z",
       "description": "Controls the volume of your applications",
-      "downloads": 1585,
+      "downloads": 1612,
       "id": 144,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Mixer-1884f50e1338b2da9fb9bb0deecb8e309033ad237826e9765eb6067e1bda5826.jpg",
       "name": "Mixer",
@@ -7166,14 +7166,14 @@
         "media"
       ],
       "updated": "2026-10-22T13:02:54Z",
-      "updates": 133,
+      "updates": 135,
       "versions": [
         {
           "created": "2026-10-22T13:02:54Z",
-          "downloads": 1585,
+          "downloads": 1612,
           "hash": "4b3546170e5fbd5f9afad3b24555498ee51caac7cec9e4c86321b18cdd4b5106",
           "name": "0.1.0",
-          "updates": 133
+          "updates": 135
         }
       ],
       "visible": true
@@ -7182,7 +7182,7 @@
       "author": "VARTA contributors",
       "created": "2026-10-22T18:53:35Z",
       "description": "Marks Ukrainian and hostile game developers directly in the Steam Deck UI.",
-      "downloads": 414,
+      "downloads": 415,
       "id": 145,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/VARTA-f12e358322fa47eac40ef274ecf4b2ee2c1173a5f3f230cd5740ab1d760b7b19.png",
       "name": "VARTA",
@@ -7196,7 +7196,7 @@
       "versions": [
         {
           "created": "2026-10-22T18:53:35Z",
-          "downloads": 414,
+          "downloads": 415,
           "hash": "7c01464c55d895651295b7fae9b6258ddf570bc84ab3265fe9582102b43fa400",
           "name": "1.0.21",
           "updates": 41
@@ -7208,7 +7208,7 @@
       "author": "nicholasyoannou",
       "created": "2026-11-05T22:44:58Z",
       "description": "Turn SSH on or off, choose whether it starts at boot, and set your Steam Deck account password.",
-      "downloads": 454,
+      "downloads": 458,
       "id": 146,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/SSH%20Switch-354ec96382fbc7711d659ac558a77b2102390a6a0e14862b551bb3b2c4ea53d8.png",
       "name": "SSH Switch",
@@ -7222,7 +7222,7 @@
       "versions": [
         {
           "created": "2026-11-05T22:44:58Z",
-          "downloads": 454,
+          "downloads": 458,
           "hash": "1f0a62bf005c51ac57bf85cc638e9a0cc0c5fadfe590fe27a3abeed275d0ec01",
           "name": "0.2.3",
           "updates": 16
@@ -7234,7 +7234,7 @@
       "author": "Phill Moon",
       "created": "2026-11-16T06:21:03Z",
       "description": "Monitor battery and control ANC for your Google Pixel Buds Pro on Steam Deck.",
-      "downloads": 104,
+      "downloads": 107,
       "id": 147,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Pixel%20Buddy-27e6f370aee24530a1e4b5d63996fa171a359d60ebad1abfc6e38ebb94b0234c.png",
       "name": "Pixel Buddy",
@@ -7254,7 +7254,7 @@
       "versions": [
         {
           "created": "2026-11-16T06:21:03Z",
-          "downloads": 104,
+          "downloads": 107,
           "hash": "6c4783ad7696a6db9f39062ffa9f96e12df2f901b683bf381415e8204fa1650b",
           "name": "1.0.2",
           "updates": 3
@@ -7307,7 +7307,7 @@
       "author": "Aleksandr Maslov & Andrey Litvintsev",
       "created": "2025-02-10T21:40:27Z",
       "description": "Monitor the battery level of your AirPods, Beats and Galaxy Buds. Easily switch between noise cancellation modes and enjoy the magic.",
-      "downloads": 5063,
+      "downloads": 5067,
       "id": 343,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MagicPods-3c3f6e4ea84d4fbbbc338cbdcc9b65bd07658d26d3cb342647b032b84737473b.png",
       "name": "MagicPods",
@@ -7319,21 +7319,21 @@
         "headphones"
       ],
       "updated": "2026-12-11T08:45:19Z",
-      "updates": 11220,
+      "updates": 11367,
       "versions": [
         {
           "created": "2026-12-11T08:45:19Z",
-          "downloads": 0,
+          "downloads": 2,
           "hash": "cad3072b9668805224a9717f026ea3ca1507696a8ae6c21aaa1553a469e486ab",
           "name": "2.0.25-3b598a8",
-          "updates": 0
+          "updates": 146
         },
         {
           "created": "2026-10-31T09:42:19Z",
-          "downloads": 120,
+          "downloads": 122,
           "hash": "d8e8e7c3c68a3d493637dbf23b83a8ea572355c470b8ee79546fbd5119a330fd",
           "name": "2.0.24-1d03fd1",
-          "updates": 1152
+          "updates": 1153
         },
         {
           "created": "2026-10-05T17:09:54Z",
@@ -7503,7 +7503,7 @@
       "author": "Chrisae9, davocarli",
       "created": "2025-01-19T20:01:52Z",
       "description": "A plugin that allows you to navigate to a random game in your library or a Steam Collection.",
-      "downloads": 3036,
+      "downloads": 3037,
       "id": 364,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/DeckRoulette-00138d40f32ce83a8b2c3cf54833353a39196f4750769ab0f1e6017b06bb12c9.jpg",
       "name": "DeckRoulette",
@@ -7518,7 +7518,7 @@
       "versions": [
         {
           "created": "2025-02-13T00:06:32Z",
-          "downloads": 2772,
+          "downloads": 2773,
           "hash": "3feb556c645e3d8f619e37f61b8b82688501b41fc2869acfbd9c6ab84dbacfc9",
           "name": "1.1.6-08b59a1",
           "updates": 519
@@ -7544,7 +7544,7 @@
       "author": "JSON Derulo",
       "created": "2025-02-13T00:14:08Z",
       "description": "A plugin to quickly access useful sites for the running game.",
-      "downloads": 2130,
+      "downloads": 2131,
       "id": 371,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky-Lookup-f262ab2b5afa2bc985ab3079393a96a08c4a3c33051e0a3ce2c5443d8224a025.jpg",
       "name": "Decky-Lookup",
@@ -7559,7 +7559,7 @@
       "versions": [
         {
           "created": "2025-02-14T21:10:04Z",
-          "downloads": 2099,
+          "downloads": 2100,
           "hash": "bf6590808701ab531132074fd2636fea35101fe1b789a349b1719e529d7a43eb",
           "name": "0.1.0-846636f",
           "updates": 176
@@ -7587,14 +7587,14 @@
         "IsThereAnyDeal"
       ],
       "updated": "2025-12-17T19:25:52Z",
-      "updates": 5143,
+      "updates": 5144,
       "versions": [
         {
           "created": "2025-12-17T19:25:52Z",
           "downloads": 1826,
           "hash": "d256867d144381154e791fa33bd865ac55ed7e4d40c2f379965a5641621e904f",
           "name": "1.1.1-4a6444a",
-          "updates": 1754
+          "updates": 1755
         },
         {
           "created": "2025-12-03T15:42:54Z",
@@ -7624,7 +7624,7 @@
       "author": "FrogTheFrog",
       "created": "2025-02-14T18:57:52Z",
       "description": "MoonDeck lets you play any of your Steam games via Moonlight without needing to add them to Sunshine first, providing a similar experience to GeForce GameStream or Steam Remote Play.",
-      "downloads": 3558,
+      "downloads": 3559,
       "id": 373,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MoonDeck-eef913c811ed95e24fa296e445a6815027ff920b7912c8a01cf9fda81fc4060b.png",
       "name": "MoonDeck",
@@ -7635,14 +7635,14 @@
         "streaming"
       ],
       "updated": "2026-11-03T02:10:45Z",
-      "updates": 9469,
+      "updates": 9470,
       "versions": [
         {
           "created": "2026-11-03T02:10:45Z",
-          "downloads": 104,
+          "downloads": 105,
           "hash": "d8e097c1bcd2d1838aad692c0c1bd50919ed03e62a8e8ba9a5d296288fb45b6d",
           "name": "1.13.0-06c5c5d",
-          "updates": 362
+          "updates": 363
         },
         {
           "created": "2026-10-20T13:56:29Z",
@@ -7974,7 +7974,7 @@
       "author": "davocarli, felixhirschfeld",
       "created": "2025-03-02T17:15:15Z",
       "description": "Official plugin from Steam Deck HQ. Allows you to browse game reviews and recommended settings.",
-      "downloads": 9354,
+      "downloads": 9355,
       "id": 378,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Steam%20Deck%20HQ-0b8a4ad29019af9b72a87f220689ab1842765f88eb92b482e7de7fe7ad8d1a3b.jpg",
       "name": "Steam Deck HQ",
@@ -7986,7 +7986,7 @@
       "versions": [
         {
           "created": "2026-11-20T10:19:39Z",
-          "downloads": 109,
+          "downloads": 110,
           "hash": "7e96c5a1412f06696978fee8bcb3995433b1f270ed8880e385b72a1e653e6994",
           "name": "1.0.1-0c2df39",
           "updates": 28
@@ -8012,7 +8012,7 @@
       "author": "Josh.5",
       "created": "2025-03-05T17:44:17Z",
       "description": "Fetch and display community-driven game compatibility, settings, and configuration reports.",
-      "downloads": 8296,
+      "downloads": 8298,
       "id": 379,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Deck%20Settings-6f664f0c6452c28db7e68e9d438f22f5648d40b7028f6160046e3072d19e2e66.jpg",
       "name": "Deck Settings",
@@ -8029,7 +8029,7 @@
       "versions": [
         {
           "created": "2025-12-06T15:33:33Z",
-          "downloads": 3830,
+          "downloads": 3832,
           "hash": "00ea450090b23c8cdc5d1b94b1715a8df1096208524bd857909836ec0dbeba83",
           "name": "1.2.6-cbba017",
           "updates": 1653
@@ -8083,7 +8083,7 @@
       "author": "Witherking25 'Kernel Panic'",
       "created": "2025-03-05T22:51:17Z",
       "description": "Plugin for viewing metadata for non steam games from IGDB. Part of the EmuDeck Project",
-      "downloads": 4953,
+      "downloads": 4954,
       "id": 380,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MetaDeck-2a77861dad5cf2adba79ff87f34abe1986be9a0b74753c141dc64ba47692edb6.png",
       "name": "MetaDeck",
@@ -8092,14 +8092,14 @@
         "IGDB"
       ],
       "updated": "2025-03-06T04:34:49Z",
-      "updates": 2368,
+      "updates": 2369,
       "versions": [
         {
           "created": "2025-03-06T04:34:49Z",
-          "downloads": 4872,
+          "downloads": 4873,
           "hash": "31911f68e95d44d6af83389ac2ab5e8720a98b08e4a7a7e998f5f44adf2662a3",
           "name": "3.0.1-bfec326",
-          "updates": 2175
+          "updates": 2176
         },
         {
           "created": "2025-03-05T22:51:17Z",
@@ -8115,7 +8115,7 @@
       "author": "Eben Bruyns",
       "created": "2025-03-13T20:22:59Z",
       "description": "Transform your gaming experience with Junk-Store - the ultimate solution for seamlessly integrating non-Steam games into your Steam Deck library. Say goodbye to clunky work arounds and hello to a world of endless gaming possibilities. Get ready to elevate your gaming to the next level with Junk-Store!",
-      "downloads": 7673,
+      "downloads": 7676,
       "id": 381,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Junk-Store-5eeb67c7f0d176323ad2edc1a474956830cf1a4a87a8ca320aabfd430efb1b6e.jpg",
       "name": "Junk-Store",
@@ -8125,14 +8125,14 @@
         "Launcher"
       ],
       "updated": "2026-01-16T16:30:35Z",
-      "updates": 13527,
+      "updates": 13529,
       "versions": [
         {
           "created": "2026-01-16T16:30:35Z",
-          "downloads": 3010,
+          "downloads": 3013,
           "hash": "6d226c8a2b87b9da09ca7caf2e20a9cb0b08fafb95470b7d150bed02b7bc57c4",
           "name": "1.1.13-929595f",
-          "updates": 3102
+          "updates": 3104
         },
         {
           "created": "2026-01-12T15:00:00Z",
@@ -8245,7 +8245,7 @@
       "author": "Jesse Bofill",
       "created": "2025-03-16T00:03:19Z",
       "description": "A web browser with multiple features including tabs!, limited gamepad support, favorites and a multifunction search/url bar.",
-      "downloads": 4257,
+      "downloads": 4258,
       "id": 383,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Web%20Browser-ecbc735316cf6dd27394d34a15fb88ae06992583b059362d694fde544427533c.png",
       "name": "Web Browser",
@@ -8259,7 +8259,7 @@
       "versions": [
         {
           "created": "2025-12-31T23:03:52Z",
-          "downloads": 2094,
+          "downloads": 2095,
           "hash": "eed561c350ddb1d73e29d5a1266c8eb9c761c02cc0eb3878440120c38d645577",
           "name": "1.4.3-8b2fa0d",
           "updates": 1072
@@ -8299,7 +8299,7 @@
       "author": "dafta",
       "created": "2025-03-16T00:04:31Z",
       "description": "A plugin that allows your Steam Deck to transfer files to your PC via MTP and USB",
-      "downloads": 3104,
+      "downloads": 3106,
       "id": 384,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/DeckMTP-6cb48ce500f55131e6562ff3afb5808e4c9c35291e71f0ec421d82317867df67.png",
       "name": "DeckMTP",
@@ -8310,14 +8310,14 @@
         "utility"
       ],
       "updated": "2025-08-01T03:53:53Z",
-      "updates": 2738,
+      "updates": 2739,
       "versions": [
         {
           "created": "2025-08-01T03:53:53Z",
-          "downloads": 2292,
+          "downloads": 2294,
           "hash": "03b24656a961f7e6c2c30c73a9f69986857af2fe8d98642f70be611771892d29",
           "name": "1.0.5-6218047",
-          "updates": 1664
+          "updates": 1665
         },
         {
           "created": "2025-04-05T15:39:20Z",
@@ -8340,7 +8340,7 @@
       "author": "GedasFX",
       "created": "2025-03-17T20:07:32Z",
       "description": "Ludusavi for Decky. Backup, restore, and keep multiple versions of your save files with ease! Requires Ludusavi installation on the device.",
-      "downloads": 1291,
+      "downloads": 1292,
       "id": 385,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Ludusavi-c4f70e9bcb2ba5f25c239953f2ab6e734304d3880ffa5cc42ff4cc6e050c620d.png",
       "name": "Decky Ludusavi",
@@ -8355,7 +8355,7 @@
       "versions": [
         {
           "created": "2025-08-07T00:33:51Z",
-          "downloads": 959,
+          "downloads": 960,
           "hash": "99de9257f630f498f723e9e753482e406b5084eddff9cc18f2e97ad57fc59e54",
           "name": "1.2.2-1c704d6",
           "updates": 291
@@ -8519,14 +8519,14 @@
         "undervolt"
       ],
       "updated": "2025-03-31T00:30:55Z",
-      "updates": 2159,
+      "updates": 2162,
       "versions": [
         {
           "created": "2025-03-31T00:30:55Z",
           "downloads": 2003,
           "hash": "9ff7473ae1d32f97eb46fc408516fbe76c80461330bf0c78c312027fc5b6fc7b",
           "name": "1.0.9-d88d2c3",
-          "updates": 2159
+          "updates": 2162
         }
       ],
       "visible": true
@@ -8535,7 +8535,7 @@
       "author": "felipejfc",
       "created": "2025-04-05T15:39:14Z",
       "description": "Lock WiFi to a specific access point to prevent background scanning.",
-      "downloads": 1874,
+      "downloads": 1876,
       "id": 388,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/WiFi%20Locker-a434fff4f4063905db646cefdd177444a143620f2bf16a72020b94f5ee1ca3de.png",
       "name": "WiFi Locker",
@@ -8545,14 +8545,14 @@
         "wifi"
       ],
       "updated": "2025-10-26T21:55:59Z",
-      "updates": 1822,
+      "updates": 1824,
       "versions": [
         {
           "created": "2025-10-26T21:55:59Z",
-          "downloads": 1029,
+          "downloads": 1031,
           "hash": "78057888ceac36b7e24fb0a213a901d2a5a11100d72a0d56bcdd80476bfff160",
           "name": "1.0.5-337f9db",
-          "updates": 1500
+          "updates": 1502
         },
         {
           "created": "2025-05-05T15:39:23Z",
@@ -8589,7 +8589,7 @@
       "author": "Travis Lane (Tormak), Jesse Bofill, & Kernel Panic",
       "created": "2025-04-07T21:55:00Z",
       "description": "Gives you full control over your Steam library! Support for customizing, adding, and hiding Library Tabs.",
-      "downloads": 6344,
+      "downloads": 6351,
       "id": 389,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/TabMaster-2528f87eed33004efbea4a4de9076c0885b74b13b015e2103dbb7d73ba139a8c.png",
       "name": "TabMaster",
@@ -8599,25 +8599,25 @@
         "Tabs"
       ],
       "updated": "2026-11-23T11:11:04Z",
-      "updates": 18564,
+      "updates": 18625,
       "versions": [
         {
           "created": "2026-11-23T11:11:04Z",
-          "downloads": 105,
+          "downloads": 111,
           "hash": "5a43cca106ddd5d676647733adc742ef984a3901bc8df5e0fdd74ea39067a735",
           "name": "3.1.1-6939a7a",
-          "updates": 1492
+          "updates": 1549
         },
         {
           "created": "2026-10-19T22:28:02Z",
           "downloads": 147,
           "hash": "9299505d1eec6dc84578b23367b6d8036e73ea865d3135ed6b444276db138464",
           "name": "3.0.1-1a124d2",
-          "updates": 1856
+          "updates": 1860
         },
         {
           "created": "2026-03-13T19:16:22Z",
-          "downloads": 1943,
+          "downloads": 1944,
           "hash": "707ca3b41e21acc889957bf0d20b884b723ed23d51a9f45f162b28b9ec1292a5",
           "name": "2.15.0-8e1c353",
           "updates": 3550
@@ -8811,7 +8811,7 @@
       "author": "Capypara",
       "created": "2025-05-06T16:33:26Z",
       "description": "Plugin for managing Syncthing to synchronize files with other devices. Not officially affiliated with the Syncthing project.",
-      "downloads": 967,
+      "downloads": 968,
       "id": 392,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Syncthing-3e29af4598a6ba655f4c69e6f1a4a720f40501ba2667703db66a8c5b00db2eda.png",
       "name": "Syncthing",
@@ -8828,7 +8828,7 @@
       "versions": [
         {
           "created": "2026-01-19T14:03:31Z",
-          "downloads": 509,
+          "downloads": 510,
           "hash": "9dd1c287a879c332c9ce56876cda725de61c5a62c62668a6b445ed33c1d9ae91",
           "name": "0.2.7-35d3fad",
           "updates": 543
@@ -8868,7 +8868,7 @@
       "author": "Alex4386",
       "created": "2025-05-07T21:37:13Z",
       "description": "Your terminal is going places. The decky plugin that adds terminal emulator plugin for \"game mode\"",
-      "downloads": 1113,
+      "downloads": 1114,
       "id": 393,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Terminal.png",
       "name": "Decky Terminal",
@@ -8876,14 +8876,14 @@
         "terminal"
       ],
       "updated": "2025-07-02T13:56:22Z",
-      "updates": 896,
+      "updates": 897,
       "versions": [
         {
           "created": "2025-07-02T13:56:22Z",
-          "downloads": 990,
+          "downloads": 991,
           "hash": "b542f305abb03af109ceea7d02f30f4000f308f0d0c30ec3fc2dd13ec1b63a94",
           "name": "0.5.3-3f5bf40",
-          "updates": 569
+          "updates": 570
         },
         {
           "created": "2025-05-07T21:37:13Z",
@@ -8899,7 +8899,7 @@
       "author": "s0t7x",
       "created": "2025-06-01T15:21:54Z",
       "description": "Stream your Steam Deck screen to another device with minimal effort.",
-      "downloads": 2455,
+      "downloads": 2459,
       "id": 394,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Sunshine-7c08989f90cb8734350b364929e4dca9cd195f66fa10e2ed19cac081f6541590.png",
       "name": "Decky Sunshine",
@@ -8911,14 +8911,14 @@
         "sunshine"
       ],
       "updated": "2025-11-18T22:49:21Z",
-      "updates": 2110,
+      "updates": 2113,
       "versions": [
         {
           "created": "2025-11-18T22:49:21Z",
-          "downloads": 1912,
+          "downloads": 1916,
           "hash": "f04d2b7d244fcf2ebbd16cffd6647085b2124d116d543deb1a4024b0c69a4d36",
           "name": "2025.10.27-dddf365-cf7a1f0",
-          "updates": 1796
+          "updates": 1799
         },
         {
           "created": "2025-06-06T22:39:43Z",
@@ -8952,21 +8952,21 @@
         "shaders"
       ],
       "updated": "2026-12-09T15:01:19Z",
-      "updates": 985,
+      "updates": 1010,
       "versions": [
         {
           "created": "2026-12-09T15:01:19Z",
           "downloads": 3,
           "hash": "7d1c85df214f6a127d19dca9e08283202c271a8fb3ac0c45b53570e55b7a1dee",
           "name": "1.9.2-43aac77",
-          "updates": 61
+          "updates": 85
         },
         {
           "created": "2026-12-07T20:08:41Z",
           "downloads": 3,
           "hash": "b9d66ee4e6cfae61a36b26021b29ec6ae86cb8fa8f0240c254abe82a40821dda",
           "name": "1.9.1-20be8aa",
-          "updates": 64
+          "updates": 65
         },
         {
           "created": "2025-06-25T04:12:18Z",
@@ -9017,7 +9017,7 @@
       "author": "jwhitlow45",
       "created": "2025-06-08T14:59:15Z",
       "description": "Notifications for free games on Steam, GOG, Epic Games, and Itch.io!",
-      "downloads": 3361,
+      "downloads": 3364,
       "id": 396,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Free%20Loader-532ae8cf47ec0b98f004bb879879db5b13f6767d9e047157c976490362372027.png",
       "name": "Free Loader",
@@ -9036,14 +9036,14 @@
         "store"
       ],
       "updated": "2026-10-05T08:40:40Z",
-      "updates": 6992,
+      "updates": 6994,
       "versions": [
         {
           "created": "2026-10-05T08:40:40Z",
-          "downloads": 219,
+          "downloads": 222,
           "hash": "f51a0cd4906d0360862f47f102a31adaccf61910b1e55c573b4fbab7bc53effd",
           "name": "1.6.0-1cb17c9",
-          "updates": 1597
+          "updates": 1599
         },
         {
           "created": "2026-02-02T19:05:08Z",
@@ -9094,7 +9094,7 @@
       "author": "honjow",
       "created": "2025-06-09T21:08:58Z",
       "description": "LED controller for non-Steam Deck gaming handhelds running SteamOS.",
-      "downloads": 3562,
+      "downloads": 3565,
       "id": 397,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/HueSync-948e46730bc3a43d99d24e5b45cbc4a5df88c57806f49fe85f0a3b595d40c72e.jpg",
       "name": "HueSync",
@@ -9106,7 +9106,7 @@
       "versions": [
         {
           "created": "2026-03-20T23:10:41Z",
-          "downloads": 1765,
+          "downloads": 1768,
           "hash": "109131e8ca68923d3a1b812a6e1a6ca2ae9c5c2d076740bee169f7d3df683fc6",
           "name": "3.8.0-1c33a52",
           "updates": 1136
@@ -9139,7 +9139,7 @@
       "author": "jurassicplayer",
       "created": "2025-06-22T14:24:52Z",
       "description": "A plugin to manage, notify, and automatically update flatpaks on your steamdeck console",
-      "downloads": 4043,
+      "downloads": 4046,
       "id": 398,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/AutoFlatpaks-93dbace5a31e869ea8e1c6e822c17a8498e651d86c83a195d9bb501030321758.png",
       "name": "AutoFlatpaks",
@@ -9155,7 +9155,7 @@
       "versions": [
         {
           "created": "2025-06-22T14:24:52Z",
-          "downloads": 4043,
+          "downloads": 4046,
           "hash": "c28641ac6fe07015777eb17d732be24f9a0125b3176243fb4be69d80d8d564cd",
           "name": "1.6.8-4c7ad65",
           "updates": 2488
@@ -9194,7 +9194,7 @@
       "author": "SteamGridDB",
       "created": "2025-07-04T06:26:10Z",
       "description": "Customize your library with user-submitted images or local files, and other style tweaks like square capsules, uniform sizing, and more!",
-      "downloads": 15872,
+      "downloads": 15898,
       "id": 400,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/SteamGridDB-1a938447c46d3d7816c87181c20b96ca438840cbdbb556c13c37cf1f923b3512.png",
       "name": "SteamGridDB",
@@ -9203,28 +9203,28 @@
         "sgdb"
       ],
       "updated": "2026-10-04T21:59:30Z",
-      "updates": 45990,
+      "updates": 46052,
       "versions": [
         {
           "created": "2026-10-04T21:59:30Z",
-          "downloads": 2394,
+          "downloads": 2420,
           "hash": "69dedfc4bf6221d4245540b0a3cfc1e5af3449e4dce376a1a06a58b83a5c3a60",
           "name": "1.8.1-88b52c1",
-          "updates": 11564
+          "updates": 11621
         },
         {
           "created": "2026-10-04T14:25:37Z",
           "downloads": 57,
           "hash": "69bb6a1be710f66211cc0a767fef6a36f7d716881552f52e6d527e470bc178e5",
           "name": "1.8.0-52cba3a",
-          "updates": 963
+          "updates": 966
         },
         {
           "created": "2026-03-26T00:18:09Z",
           "downloads": 6235,
           "hash": "ee0dd228b4ccd710747462455a50ca6038171e7cb4ff6294409d01af58ba9a44",
           "name": "1.7.1-b6bcdd0",
-          "updates": 13897
+          "updates": 13898
         },
         {
           "created": "2026-03-23T21:34:34Z",
@@ -9245,7 +9245,7 @@
           "downloads": 2418,
           "hash": "bc8efd3e72a4d65141aa263141c8b92c5748cbce2411084eea6ee021c262cf40",
           "name": "1.6.0-a742e2f",
-          "updates": 8059
+          "updates": 8060
         }
       ],
       "visible": true
@@ -9254,7 +9254,7 @@
       "author": "Aleksandr Maslov",
       "created": "2025-07-04T15:54:32Z",
       "description": "Overlays the screen with black color, emulating the screen being turned off on the Steam Deck OLED.",
-      "downloads": 77,
+      "downloads": 78,
       "id": 401,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MagicBlack-4b5253f504d7318087c5368d8ab177538fbed92d7c3c0f178763e5f3955f70da.png",
       "name": "MagicBlack",
@@ -9266,15 +9266,22 @@
         "screen",
         "shortcut"
       ],
-      "updated": "2026-10-17T19:50:10Z",
-      "updates": 170,
+      "updated": "2026-12-11T09:43:53Z",
+      "updates": 172,
       "versions": [
+        {
+          "created": "2026-12-11T09:43:53Z",
+          "downloads": 1,
+          "hash": "6f08c923ae65d788cdef12f0ac421e2f7c2abfa4b5304e080b6da6c08d825994",
+          "name": "2.0.0-4659598",
+          "updates": 1
+        },
         {
           "created": "2026-10-17T19:50:10Z",
           "downloads": 77,
           "hash": "04df170abdf6f1eccbb6c465af1f413c6aff210d732f76cfc4f9478e881897c1",
           "name": "2.0.2-d9376bc",
-          "updates": 170
+          "updates": 171
         },
         {
           "created": "2026-09-06T07:09:35Z",
@@ -9337,7 +9344,7 @@
       "author": "yxx",
       "created": "2025-07-07T14:17:25Z",
       "description": "A decky plugin for custom performance monitoring style.",
-      "downloads": 2463,
+      "downloads": 2464,
       "id": 403,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MangoPeel-52ba42012bc0a46044793bbc34a0242519338bd33b8594240b0796c9c32561bb.png",
       "name": "MangoPeel",
@@ -9346,14 +9353,14 @@
         "mangohud"
       ],
       "updated": "2025-10-13T23:33:45Z",
-      "updates": 2098,
+      "updates": 2099,
       "versions": [
         {
           "created": "2025-10-13T23:33:45Z",
-          "downloads": 2001,
+          "downloads": 2002,
           "hash": "87d0705ce5a60d165d9e40477125ffe901f4cc2219e9357887fe47ab126ebc51",
           "name": "0.0.7-94c1713",
-          "updates": 1453
+          "updates": 1454
         },
         {
           "created": "2025-07-07T14:17:25Z",
@@ -9378,14 +9385,14 @@
         "Notifications"
       ],
       "updated": "2026-09-10T13:11:20Z",
-      "updates": 352,
+      "updates": 355,
       "versions": [
         {
           "created": "2026-09-10T13:11:20Z",
           "downloads": 46,
           "hash": "e441ae2e15ecf1e2d19697d53c7160ef5a136ea9f8dc896c9a680774e111f18f",
           "name": "1.0.2-80b665b",
-          "updates": 196
+          "updates": 199
         },
         {
           "created": "2025-07-11T15:43:21Z",
@@ -9401,7 +9408,7 @@
       "author": "Moonveil Kanata - RenvyRere",
       "created": "2025-07-15T18:29:31Z",
       "description": "Adaptive mura correction, gamma correction, and dithering to fix mura effect ONLY FOR defective Samsung Panel for Steam Deck OLED.",
-      "downloads": 1273,
+      "downloads": 1274,
       "id": 405,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/MuraDeck-d9ac23169200a46104800d3747761dfd6fb4897b03c3d9aaa2c0de54993eea79.jpg",
       "name": "MuraDeck",
@@ -9419,7 +9426,7 @@
       "versions": [
         {
           "created": "2025-11-30T15:00:18Z",
-          "downloads": 614,
+          "downloads": 615,
           "hash": "17a19c67d3ba297eebc43fe9fd50741e58353dfa7aa4f120cfb1bd8b891b7a83",
           "name": "2.1.4-18636d5",
           "updates": 141
@@ -9445,7 +9452,7 @@
       "author": "Jenomorph/WTLNetwork",
       "created": "2025-07-21T21:44:42Z",
       "description": "Ad-hoc WiFi networking plugin for Decky.",
-      "downloads": 903,
+      "downloads": 904,
       "id": 406,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Muon-a9cdb155b41357ef5583665733bfb5f3f8d415fef6f1c4e632cc3666df6c7770.png",
       "name": "Muon",
@@ -9457,21 +9464,21 @@
         "wifi"
       ],
       "updated": "2025-11-28T18:27:28Z",
-      "updates": 323,
+      "updates": 325,
       "versions": [
         {
           "created": "2025-11-28T18:27:28Z",
-          "downloads": 424,
+          "downloads": 425,
           "hash": "90c53baade1afe642ea4031513215d2aac8016868f1b7ab219e75fb2d5fe578c",
           "name": "0.2.1-bca4fe0",
-          "updates": 139
+          "updates": 140
         },
         {
           "created": "2025-08-22T19:42:20Z",
           "downloads": 336,
           "hash": "11b95e5f8584f9e2ed0a2769851194bff3f09337a6d5fe6eff9c8f24eedff26b",
           "name": "0.1.7-71249f1",
-          "updates": 111
+          "updates": 112
         },
         {
           "created": "2025-07-31T18:55:19Z",
@@ -9494,7 +9501,7 @@
       "author": "Daniel Stoynev",
       "created": "2025-08-07T00:37:51Z",
       "description": "Developed for people with sentivitity to PWM flickering. Allows you to adjust brightness without affecting PWM using a simple slider. The optimal way to use this is to set the brightness of the Steam Deck to 100% and then use the slider to adjust the brightness without affecting PWM.",
-      "downloads": 1396,
+      "downloads": 1398,
       "id": 407,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/PWMless%20Brightness-2135b1dee6b6c29de4ee8618f384fc849b7f3a31bf41dc1a486fab97722f99c3.jpg",
       "name": "PWMless Brightness",
@@ -9507,7 +9514,7 @@
       "versions": [
         {
           "created": "2025-08-07T00:37:51Z",
-          "downloads": 1396,
+          "downloads": 1398,
           "hash": "60f30ec7d6a635eead20b0798c548c34a1735f3bf77fca1305d9d34b327cda85",
           "name": "1.0.0-f0287f5",
           "updates": 153
@@ -9519,7 +9526,7 @@
       "author": "SheffeyG",
       "created": "2025-09-17T18:48:10Z",
       "description": "A launch options manager allows you to run games with cheats and trainers.",
-      "downloads": 30789,
+      "downloads": 30811,
       "id": 408,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/CheatDeck-51bc4968c7a667d554750fa0e56e028a9ebff87d05d85c5e3ab941eb14e86d50.jpg",
       "name": "CheatDeck",
@@ -9528,21 +9535,21 @@
         "trainer"
       ],
       "updated": "2026-03-27T15:46:45Z",
-      "updates": 39673,
+      "updates": 39699,
       "versions": [
         {
           "created": "2026-03-27T15:46:45Z",
-          "downloads": 15037,
+          "downloads": 15059,
           "hash": "b98640dd0f6dbb57c40a75a11ef91799948554c885fef69ff9cb32aab48c6b62",
           "name": "1.2.1-ffa3314",
-          "updates": 22808
+          "updates": 22833
         },
         {
           "created": "2025-12-31T22:59:36Z",
           "downloads": 7301,
           "hash": "0e364358a0e3a0594eae4eb3b932e423aff62a00e9be187baddaf062e1eae62f",
           "name": "1.1.6-864782a",
-          "updates": 5621
+          "updates": 5622
         },
         {
           "created": "2025-12-17T18:39:35Z",
@@ -9586,7 +9593,7 @@
       "author": "Saumya Banthia",
       "created": "2025-09-27T11:46:51Z",
       "description": "A Decky plugin to boost volume.",
-      "downloads": 1360,
+      "downloads": 1361,
       "id": 409,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Volume%20Boost.png",
       "name": "Volume Boost",
@@ -9603,7 +9610,7 @@
       "versions": [
         {
           "created": "2025-09-27T11:46:51Z",
-          "downloads": 1360,
+          "downloads": 1361,
           "hash": "98192303f3ec7295b2615bb9a0a5ff04e123195c4a1d3fd2ecda4b0240e3be23",
           "name": "0.0.7-e879b85",
           "updates": 1656
@@ -9615,7 +9622,7 @@
       "author": "EMERALD0874 & Beebles",
       "created": "2025-10-03T16:39:16Z",
       "description": "Replaces Steam UI sound effects with custom sounds and adds music to menus.",
-      "downloads": 4688,
+      "downloads": 4692,
       "id": 410,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Audio%20Loader.png",
       "name": "Audio Loader",
@@ -9629,7 +9636,7 @@
       "versions": [
         {
           "created": "2025-10-03T16:39:16Z",
-          "downloads": 4688,
+          "downloads": 4692,
           "hash": "da5e1948eaee0eb71249c618960a1cf6403dbafeecaa9c7e37a97f45cb9f8fa5",
           "name": "1.6.1-a683513",
           "updates": 3674
@@ -9651,14 +9658,14 @@
         "utility"
       ],
       "updated": "2026-10-20T01:00:15Z",
-      "updates": 2139,
+      "updates": 2148,
       "versions": [
         {
           "created": "2026-10-20T01:00:15Z",
           "downloads": 104,
           "hash": "63ac6f11f78306ae0deca78b5bcd2a9743b057535b5ea55232fa006d5e9eda2c",
           "name": "3.3.2-9342d50",
-          "updates": 2138
+          "updates": 2147
         },
         {
           "created": "2026-04-01T18:49:48Z",
@@ -9723,7 +9730,7 @@
       "author": "Chenx Dust",
       "created": "2025-10-03T16:48:36Z",
       "description": "Make your brightness even dimmer.",
-      "downloads": 1130,
+      "downloads": 1131,
       "id": 412,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Dimmer%20Deck-f1fd245cf60fbe923e63650171faf95f450208a9bc39a56c4d39d6d7f04b288f.png",
       "name": "Dimmer Deck",
@@ -9736,7 +9743,7 @@
       "versions": [
         {
           "created": "2025-10-13T23:17:47Z",
-          "downloads": 960,
+          "downloads": 961,
           "hash": "f5fb29a4ff231d1fabc462b5c40ec23f4433c621e8fd0814f6b175b5792969d5",
           "name": "0.0.4-574ae9e",
           "updates": 124
@@ -9769,7 +9776,7 @@
       "author": "popsUlfr & wynn1212 & AkazaRenn",
       "created": "2025-10-05T16:08:00Z",
       "description": "Pause/Resume games to redirect resources and even play/stop apps that don't natively have an immediate option to do so.",
-      "downloads": 2178,
+      "downloads": 2180,
       "id": 413,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Pause%20Games-14da87b69a6682d5cee6644f03daa6e4b13655ef96061f097d963ac84a5ef9af.jpg",
       "name": "Pause Games",
@@ -9785,14 +9792,14 @@
         "suspend"
       ],
       "updated": "2026-10-19T22:13:41Z",
-      "updates": 3478,
+      "updates": 3486,
       "versions": [
         {
           "created": "2026-10-19T22:13:41Z",
-          "downloads": 145,
+          "downloads": 147,
           "hash": "ecd082237ed699c21ea2d07dc640241f51d33d91fd9be231e3004ef1224c19db",
           "name": "1.0.3-9a94545",
-          "updates": 1472
+          "updates": 1480
         },
         {
           "created": "2025-10-05T16:08:00Z",
@@ -9808,7 +9815,7 @@
       "author": "OMGDuke, MegalonVII",
       "created": "2025-10-13T23:31:54Z",
       "description": "Play theme songs on your game pages",
-      "downloads": 4782,
+      "downloads": 4785,
       "id": 414,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Game%20Theme%20Music-dce63e3764f8114afd8e21ae8288bb54c09077d8202baa7dab572b352cb12512.png",
       "name": "Game Theme Music",
@@ -9816,21 +9823,21 @@
         "audio"
       ],
       "updated": "2025-10-26T21:54:26Z",
-      "updates": 5111,
+      "updates": 5113,
       "versions": [
         {
           "created": "2025-10-26T21:54:26Z",
-          "downloads": 4444,
+          "downloads": 4447,
           "hash": "cf9fbcdb31e59e6055b273e8c065f1b6fdd822e9ca06e4fcfd4e60ce075b35ad",
           "name": "1.7.1-1-4621abd",
-          "updates": 3385
+          "updates": 3386
         },
         {
           "created": "2025-10-22T02:17:23Z",
           "downloads": 127,
           "hash": "5562ccdc76a906e85859da31f52347aabc20a20aeb5dc455b2aad5d180815289",
           "name": "1.7.1-1-9d9d511",
-          "updates": 721
+          "updates": 722
         },
         {
           "created": "2025-10-21T18:22:41Z",
@@ -9862,14 +9869,14 @@
         "screensaver"
       ],
       "updated": "2025-12-06T15:33:47Z",
-      "updates": 194,
+      "updates": 195,
       "versions": [
         {
           "created": "2025-12-06T15:33:47Z",
           "downloads": 212,
           "hash": "0c0d09429b648b99f669bdae11d1abc2f00a24ae5908d019635874d55178a70e",
           "name": "1.1.2-8ad8e75",
-          "updates": 117
+          "updates": 118
         },
         {
           "created": "2025-10-15T18:15:15Z",
@@ -9885,7 +9892,7 @@
       "author": "MartinPL",
       "created": "2025-10-15T18:15:35Z",
       "description": "Quick access for media player controls in game mode.",
-      "downloads": 1739,
+      "downloads": 1740,
       "id": 416,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Music%20Control-d48fd63af4abfc35b9acd75e907d3c081538f4726d5ef95b35c00b035c540b25.png",
       "name": "Music Control",
@@ -9899,7 +9906,7 @@
       "versions": [
         {
           "created": "2025-10-15T18:15:35Z",
-          "downloads": 1739,
+          "downloads": 1740,
           "hash": "7aa7412fcf8733ed276e68d8c6ba85c421129b83888d3c3600fcdb78548ae080",
           "name": "1.1.7-f18254b",
           "updates": 164
@@ -9964,7 +9971,7 @@
       "author": "Deceptacle",
       "created": "2025-10-26T21:57:59Z",
       "description": "Displays current Steam Deck game in Discord",
-      "downloads": 2026,
+      "downloads": 2028,
       "id": 418,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Discord%20Status-97272e072a4a387ab14f139b77c7d3e0a9e597b04b40270b7999acad958378ec.png",
       "name": "Discord Status",
@@ -9976,7 +9983,7 @@
       "versions": [
         {
           "created": "2025-10-26T21:57:59Z",
-          "downloads": 2026,
+          "downloads": 2028,
           "hash": "0d9fd8d218c370f921ca0e80019c4e18b807d5f8b0e711acca8bd895956174e5",
           "name": "1.5.0-05e2060",
           "updates": 1408
@@ -10104,7 +10111,7 @@
       "author": "Kurt Himebauch (xXJSONDeruloXx)",
       "created": "2025-11-18T22:57:51Z",
       "description": "Enable lossless scaling frame generation on the Steam Deck using lsfg-vk compatibility layer.",
-      "downloads": 18076,
+      "downloads": 18082,
       "id": 422,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20LSFG-VK-0eb2389b3e320eff1a595d9b61ce3e47c507a97226549dfbe192cdeec9a7bb77.png",
       "name": "Decky LSFG-VK",
@@ -10117,14 +10124,14 @@
         "vulkan"
       ],
       "updated": "2025-11-18T22:57:51Z",
-      "updates": 13107,
+      "updates": 13112,
       "versions": [
         {
           "created": "2025-11-18T22:57:51Z",
-          "downloads": 18076,
+          "downloads": 18082,
           "hash": "bf9c7e5d80b538b83af2a70b3ad107e56520c63cfbcce0462bdd11bb09e0f835",
           "name": "0.12.2-781ab64",
-          "updates": 13107
+          "updates": 13112
         }
       ],
       "visible": true
@@ -10133,7 +10140,7 @@
       "author": "contributors and morwy",
       "created": "2025-11-23T17:41:46Z",
       "description": "A plugin to show you game lengths according to How Long To Beat",
-      "downloads": 4883,
+      "downloads": 4887,
       "id": 423,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/HLTB%20for%20Deck-b407060820a5928d859fba7510b21733ebd6b77a1ae6ec47d6b8dba01aa5d4e9.png",
       "name": "HLTB for Deck",
@@ -10143,14 +10150,14 @@
         "utility"
       ],
       "updated": "2026-10-08T15:30:28Z",
-      "updates": 22455,
+      "updates": 22469,
       "versions": [
         {
           "created": "2026-10-08T15:30:28Z",
-          "downloads": 533,
+          "downloads": 537,
           "hash": "792fdb7be1b44a66f2a158b40d597e6eb417d530c4b9080a48b6246599e9bc1c",
           "name": "2.0.12-800f649",
-          "updates": 4082
+          "updates": 4096
         },
         {
           "created": "2026-09-08T17:37:26Z",
@@ -10211,14 +10218,14 @@
         "sdcard"
       ],
       "updated": "2026-03-20T23:12:39Z",
-      "updates": 1516,
+      "updates": 1517,
       "versions": [
         {
           "created": "2026-03-20T23:12:39Z",
           "downloads": 520,
           "hash": "d5376e745ba9f0db108e7c5048e902545a92cc1b678502f04ea473a96fb46b82",
           "name": "0.11.2",
-          "updates": 712
+          "updates": 713
         },
         {
           "created": "2025-12-31T23:05:33Z",
@@ -10241,7 +10248,7 @@
       "author": "FlashyReese",
       "created": "2025-11-27T16:44:49Z",
       "description": "A decky plugin to manage Steam Play compatibility tools",
-      "downloads": 3344,
+      "downloads": 3345,
       "id": 425,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Wine%20Cellar-5f72d6d282580c2a798932b92dc43aadb52d89a04a697081ed69a7d2483ec423.png",
       "name": "Wine Cellar",
@@ -10254,14 +10261,14 @@
         "wine"
       ],
       "updated": "2026-10-19T23:19:16Z",
-      "updates": 4402,
+      "updates": 4410,
       "versions": [
         {
           "created": "2026-10-19T23:19:16Z",
-          "downloads": 194,
+          "downloads": 195,
           "hash": "8a8b090a5deb8075b8ab0354e64161e6347b2418b08e1fa5f2312a955bae9e16",
           "name": "0.2.1-ac918b7",
-          "updates": 2042
+          "updates": 2050
         },
         {
           "created": "2025-11-27T16:44:49Z",
@@ -10277,7 +10284,7 @@
       "author": "Fisch03",
       "created": "2025-12-02T17:13:55Z",
       "description": "Quickly Launch Non-Steam-Apps from the Quick Access menu without adding them as Shortcuts, or add them to the Steam Library.",
-      "downloads": 1063,
+      "downloads": 1064,
       "id": 426,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Quick%20Launch-7c408083451947f5be988e7a1905fd731631c10b248839bb7efb50b6cc0f181c.png",
       "name": "Quick Launch",
@@ -10289,7 +10296,7 @@
       "versions": [
         {
           "created": "2025-12-02T17:13:55Z",
-          "downloads": 1063,
+          "downloads": 1064,
           "hash": "bcecb4b585d2599aa4b8c35b40d00a5cca0ee48053b9c8f341c3d74704cc4952",
           "name": "1.2.1-32aa4b2",
           "updates": 970
@@ -10335,7 +10342,7 @@
       "author": "Chenx Dust",
       "created": "2025-12-06T15:35:13Z",
       "description": "Light-weight Clash/Mihomo proxy client for Steam OS.",
-      "downloads": 1595,
+      "downloads": 1597,
       "id": 428,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Clash-cd080e812a1c7371f5e5069bbb0d830f606e3d5063c6699f5c825678fb7bad5d.png",
       "name": "Decky Clash",
@@ -10344,14 +10351,14 @@
         "root"
       ],
       "updated": "2026-09-08T17:40:25Z",
-      "updates": 2516,
+      "updates": 2519,
       "versions": [
         {
           "created": "2026-09-08T17:40:25Z",
-          "downloads": 273,
+          "downloads": 275,
           "hash": "ea82b10bdec234821f948ecd080a137ce23b16b4ed8b15470df25b268d1bf3de",
           "name": "1.3.0-5407b72",
-          "updates": 920
+          "updates": 923
         },
         {
           "created": "2026-02-18T21:34:36Z",
@@ -10424,7 +10431,7 @@
       "author": "Schelstraete Bart",
       "created": "2026-01-05T04:59:32Z",
       "description": "Display tappable ProtonDB badges on your game pages",
-      "downloads": 5311,
+      "downloads": 5316,
       "id": 430,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/ProtonDB%20Badges-aa57ab7fbf2d1fcbd51e8d671c7e702405df674aeac6de039f77a135c8c7586a.png",
       "name": "ProtonDB Badges",
@@ -10432,14 +10439,14 @@
         "protondb"
       ],
       "updated": "2026-09-15T15:01:07Z",
-      "updates": 17586,
+      "updates": 17601,
       "versions": [
         {
           "created": "2026-09-15T15:01:07Z",
-          "downloads": 1352,
+          "downloads": 1357,
           "hash": "617b62778732190a389898461d62285d14b893f18d9fb9d9a5ca54b0ee3cbc74",
           "name": "1.3.4-809751c",
-          "updates": 9499
+          "updates": 9514
         },
         {
           "created": "2026-01-05T04:59:32Z",
@@ -10555,7 +10562,7 @@
       "author": "Keith Baker",
       "created": "2026-01-12T15:44:30Z",
       "description": "A comprehensive control center for the ASUS ROG Ally - RGB lighting, battery health, device info, performance profiles, and screen control.",
-      "downloads": 4238,
+      "downloads": 4241,
       "id": 434,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Ally%20Center-565ee974f21f4f58c70afc8b07150e645566ffdd087294a8c28c1905df6df901.png",
       "name": "Ally Center",
@@ -10572,7 +10579,7 @@
       "versions": [
         {
           "created": "2026-01-12T15:44:30Z",
-          "downloads": 4238,
+          "downloads": 4241,
           "hash": "fd4d22908a4587a51acc9cc87ee1967f5240b26fb276ecb6192c0ec348674d2b",
           "name": "1.1.0-805dd99",
           "updates": 403
@@ -10632,7 +10639,7 @@
       "author": "Schelstraete Bart",
       "created": "2026-01-29T01:23:16Z",
       "description": "Display Steam Service status, player counts, and service health",
-      "downloads": 709,
+      "downloads": 710,
       "id": 436,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Steam%20Status-9f694ea9a44950e85dd6256bf50a87ec17749a2ccc4f69d3b2179745168322a1.png",
       "name": "Steam Status",
@@ -10646,7 +10653,7 @@
       "versions": [
         {
           "created": "2026-01-29T01:23:16Z",
-          "downloads": 709,
+          "downloads": 710,
           "hash": "aaef6ffe7fb367e360e60f78db1324da78f83ec4c72e5042e4d0d9b1b6992231",
           "name": "1.2.3-d76348f",
           "updates": 49
@@ -10870,7 +10877,7 @@
       "author": "Wurielle",
       "created": "2026-02-11T23:33:56Z",
       "description": "Manage launch options for your games with ease.",
-      "downloads": 1869,
+      "downloads": 1871,
       "id": 444,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Launch%20Options-5a34cc61f06d25a49f304d48f74a47f4422d232812dc77810e007489d3bedcf9.png",
       "name": "Launch Options",
@@ -10883,7 +10890,7 @@
       "versions": [
         {
           "created": "2026-04-22T22:17:52Z",
-          "downloads": 1111,
+          "downloads": 1113,
           "hash": "b3ef9bb050223dac6373e0cea0c2757c9c3c3b857a81884d4d540a24ce0fc6f5",
           "name": "1.9.2-85fcd45",
           "updates": 393
@@ -10978,14 +10985,14 @@
         "Translation"
       ],
       "updated": "2026-10-19T22:52:19Z",
-      "updates": 751,
+      "updates": 753,
       "versions": [
         {
           "created": "2026-10-19T22:52:19Z",
           "downloads": 117,
           "hash": "6f93f9d0b2c2bea75769dccf900323822c2f689f5d71a07876838748876efcd2",
           "name": "0.9.0-dbce968",
-          "updates": 366
+          "updates": 368
         },
         {
           "created": "2026-02-22T20:25:32Z",
@@ -11008,7 +11015,7 @@
       "author": "sebet",
       "created": "2026-03-06T17:13:32Z",
       "description": "A Decky plugin that helps identifying non-Steam games using themed badges",
-      "downloads": 2548,
+      "downloads": 2551,
       "id": 447,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Non-Steam%20Badges-de29602c17a9037218f4f7be9e826bc75f060da803173f9038dcda58f6519117.jpg",
       "name": "Non-Steam Badges",
@@ -11024,7 +11031,7 @@
       "versions": [
         {
           "created": "2026-04-10T13:56:26Z",
-          "downloads": 1869,
+          "downloads": 1872,
           "hash": "04054626faab3ba45aa7a2463703a0f2b6cdd10afd896659f759b42a82f30911",
           "name": "0.1.0-7a03374",
           "updates": 226
@@ -11100,7 +11107,7 @@
       "author": "ben.temple",
       "created": "2026-03-27T19:52:36Z",
       "description": "Download All - A plugin that let's the user immediately queue all scheduled downloads to immediately download.",
-      "downloads": 987,
+      "downloads": 991,
       "id": 450,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Download%20All-8004bb65ffd88097c2392f2dfc40d910fc5250d5d6bd7e8e58b379c9ac3992f0.png",
       "name": "Download All",
@@ -11113,7 +11120,7 @@
       "versions": [
         {
           "created": "2026-04-17T22:38:36Z",
-          "downloads": 801,
+          "downloads": 805,
           "hash": "0be3efe8d6b99f38821cf65a8f9b474d2db04e00901b8a1f2a8bfc312f4f7eb2",
           "name": "1.1.0-9a591e3",
           "updates": 299
@@ -11333,7 +11340,7 @@
       "author": "Jonathan Santos",
       "created": "2026-05-03T15:57:42Z",
       "description": "Inject configurable shelves (Collections / Tabs / Filters) into the Steam Deck Home (library/home).",
-      "downloads": 1671,
+      "downloads": 1675,
       "id": 457,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Deck%20Shelves-c8e1831549d31d1b9a9fa8b62505db2bf659cb2f74c1fdf0dad43a7df0a65438.png",
       "name": "Deck Shelves",
@@ -11351,7 +11358,7 @@
       "versions": [
         {
           "created": "2026-05-03T15:57:42Z",
-          "downloads": 1671,
+          "downloads": 1675,
           "hash": "a74523ab3236ed4264cdcb0d798dfe5463730dadf3332657da23caa163879414",
           "name": "2.0.0-41f1c6a",
           "updates": 168
@@ -11363,7 +11370,7 @@
       "author": "Kirill Nikiforov",
       "created": "2026-05-03T15:57:59Z",
       "description": "Controls the volume of your applications",
-      "downloads": 714,
+      "downloads": 717,
       "id": 458,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Mixer-1884f50e1338b2da9fb9bb0deecb8e309033ad237826e9765eb6067e1bda5826.jpg",
       "name": "Mixer",
@@ -11373,11 +11380,11 @@
         "media"
       ],
       "updated": "2026-05-13T21:53:29Z",
-      "updates": 56,
+      "updates": 57,
       "versions": [
         {
           "created": "2026-05-13T21:53:29Z",
-          "downloads": 652,
+          "downloads": 655,
           "hash": "c685646fb8ac5d0f6f7a13e0226776a96798e98796f0c6b28528450d646dfe25",
           "name": "0.1.0-3bf361a",
           "updates": 49
@@ -11387,7 +11394,7 @@
           "downloads": 62,
           "hash": "e8714f3a1790be54e28fbcb57ac6b5a4863ec04d57fe36a61fc0c5993d1b45cc",
           "name": "0.1.0-b4390fd",
-          "updates": 7
+          "updates": 8
         }
       ],
       "visible": true
@@ -11396,7 +11403,7 @@
       "author": "Kirill Nikiforov",
       "created": "2026-05-03T16:07:17Z",
       "description": "Opens desktop apps without adding to Steam",
-      "downloads": 1870,
+      "downloads": 1874,
       "id": 459,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Desktop%20Apps-2e8207670a216a80790a8414db254ded4015a84d03195b141ef7c32b4179db97.png",
       "name": "Desktop Apps",
@@ -11411,7 +11418,7 @@
       "versions": [
         {
           "created": "2026-05-03T16:07:17Z",
-          "downloads": 1870,
+          "downloads": 1874,
           "hash": "d40bb039da390926e8e63d463a90368d6527a83b5668eab59cb4606ccb45cca4",
           "name": "0.1.0-f7740f4",
           "updates": 87
@@ -11423,7 +11430,7 @@
       "author": "moi952",
       "created": "2026-05-06T21:37:24Z",
       "description": "Manage Steam game launch options from Gaming Mode. Set Proton environment variables like PROTON_FSR4_UPGRADE=1 or PROTON_DLSS4_UPGRADE=1 and add wrappers such as MangoHud or GameScope.",
-      "downloads": 2291,
+      "downloads": 2292,
       "id": 460,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Proton%20Launch-d33f0e4efdd3e5bac366ddacb82fe61283c47386f91ac61ad0d48a00c867465b.jpg",
       "name": "Decky Proton Launch",
@@ -11437,7 +11444,7 @@
       "versions": [
         {
           "created": "2026-05-13T22:15:08Z",
-          "downloads": 2134,
+          "downloads": 2135,
           "hash": "b457d5e46c0a907719683080beb261529da61c080bde620f1bf9b19e38bc7dcd",
           "name": "0.9.0-7191517",
           "updates": 212
@@ -11456,7 +11463,7 @@
       "author": "Outpox",
       "created": "2026-05-06T22:18:09Z",
       "description": "Quickly connect to your already paired bluetooth devices.",
-      "downloads": 1809,
+      "downloads": 1813,
       "id": 461,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Bluetooth-c04d77cc7911ae2ed69cf648dc7066b0c27b150c3fe1043ca7d0956338464826.png",
       "name": "Bluetooth",
@@ -11465,14 +11472,14 @@
         "utility"
       ],
       "updated": "2026-10-23T14:48:55Z",
-      "updates": 3585,
+      "updates": 3594,
       "versions": [
         {
           "created": "2026-10-23T14:48:55Z",
-          "downloads": 183,
+          "downloads": 187,
           "hash": "ca53273456c93e3672f22f47f6d0951b3ea0b11f81cdbd74e024fa2fdc6b72cd",
           "name": "3.1.1-0e03614",
-          "updates": 1487
+          "updates": 1496
         },
         {
           "created": "2026-10-20T18:52:14Z",
@@ -11502,7 +11509,7 @@
       "author": "zarif98",
       "created": "2026-09-21T14:31:09Z",
       "description": "See the cheapest price available right now across ~30 stores on any Steam store page, and get notified when a wishlisted game goes on sale anywhere - not just on Steam. Forked from Deckdeals by ebdevag.",
-      "downloads": 495,
+      "downloads": 498,
       "id": 462,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/DeckySales-9cd8c4b8a9651ebe0da17585531963f2e4bac2d7bb1280ea03d1f8a21003d62e.jpg",
       "name": "DeckySales",
@@ -11513,14 +11520,14 @@
         "Wishlist"
       ],
       "updated": "2026-12-06T22:06:36Z",
-      "updates": 89,
+      "updates": 101,
       "versions": [
         {
           "created": "2026-12-06T22:06:36Z",
-          "downloads": 16,
+          "downloads": 19,
           "hash": "d1b5c23f7090b8e4c67e457c414e7e1ca79d1cee182241b372dd8f0c59275ee6",
           "name": "1.2.9-e8ddf85",
-          "updates": 67
+          "updates": 79
         },
         {
           "created": "2026-09-21T14:31:09Z",
@@ -11560,7 +11567,7 @@
       "author": "datbird",
       "created": "2026-09-21T15:10:56Z",
       "description": "Steam Deck automation: run Tasks \u2192 Actions \u2192 Modes on triggers (dock/undock, AC power, controller connect, resume, startup). Built-in fixes for docked audio, controller order, composition/stretch, and TDP, plus full Sunshine streaming control (integrated or via decky-sunshine).",
-      "downloads": 376,
+      "downloads": 378,
       "id": 464,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Docky-354ab78d19055680b9a38bd6dfcdb369b1ee4bb53370076dc981088f6ba2fa80.png",
       "name": "Docky",
@@ -11572,14 +11579,14 @@
         "triggers"
       ],
       "updated": "2026-11-19T19:22:54Z",
-      "updates": 135,
+      "updates": 136,
       "versions": [
         {
           "created": "2026-11-19T19:22:54Z",
-          "downloads": 39,
+          "downloads": 41,
           "hash": "0aff6c138b369d7972595b8593b5f6bf235a3afabdb0e73a778d688aa4a396b4",
           "name": "1.4.15-e9d93dd",
-          "updates": 71
+          "updates": 72
         },
         {
           "created": "2026-10-19T23:28:11Z",
@@ -11633,7 +11640,7 @@
       "author": "zomars",
       "created": "2026-10-19T20:20:56Z",
       "description": "Switch the default audio output device from the Quick Access Menu \u2014 for docks, TVs, headsets and DACs, without going through Settings \u2192 Audio. Lists the outputs Steam exposes, switches with one tap, and moves already-playing streams over so audio follows immediately. A handheld with nothing attached has only one output to pick.",
-      "downloads": 180,
+      "downloads": 181,
       "id": 466,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Audio%20Output%20Switcher-1227940cbed00dc4de294e3c05cd5b5c6bdcdc4905b361df6702a1e1dba00e9d.png",
       "name": "Audio Output Switcher",
@@ -11642,14 +11649,14 @@
         "utility"
       ],
       "updated": "2026-11-16T06:17:51Z",
-      "updates": 48,
+      "updates": 49,
       "versions": [
         {
           "created": "2026-11-16T06:17:51Z",
-          "downloads": 71,
+          "downloads": 72,
           "hash": "5e53086b348b95a2ccd22a9783c9760cb3aafdf82540dd7fc64a2519a631ca08",
           "name": "1.4.1-a15380d",
-          "updates": 46
+          "updates": 47
         },
         {
           "created": "2026-10-19T20:20:56Z",
@@ -11692,7 +11699,7 @@
       "author": "DeckThemes",
       "created": "2026-10-19T23:06:50Z",
       "description": "Dynamically loads themes developed with CSS into the Steam UI. For more information, visit deckthemes.com.",
-      "downloads": 748,
+      "downloads": 755,
       "id": 468,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/CSS%20Loader-521e6e0b59bd89ba3632f15b7a1463cb96127a8a43449d487a4e49b1f1cbafe2.png",
       "name": "CSS Loader",
@@ -11700,14 +11707,14 @@
         "style"
       ],
       "updated": "2026-10-19T23:06:50Z",
-      "updates": 7011,
+      "updates": 7051,
       "versions": [
         {
           "created": "2026-10-19T23:06:50Z",
-          "downloads": 748,
+          "downloads": 755,
           "hash": "12eadd59a02a208490a91b4353e55ddb33ef963d862bdb7745dd1a2ff5405292",
           "name": "2.1.3-f191788",
-          "updates": 7011
+          "updates": 7051
         }
       ],
       "visible": true
@@ -11781,7 +11788,7 @@
       "author": "ElYarim",
       "created": "2026-10-20T13:56:57Z",
       "description": "Animated edge dots respond to motion on Steam Deck (LCD/OLED) and Linux handhelds with an accelerometer (ROG Ally, Legion Go, Ayaneo) and may help reduce motion discomfort while gaming in vehicles.",
-      "downloads": 223,
+      "downloads": 226,
       "id": 471,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Deckamine-2ab4eca3f09ecee414bce7ecf8a94cf0caf832cd8d3cf54ccbb2430c98e148ff.png",
       "name": "Deckamine",
@@ -11797,7 +11804,7 @@
       "versions": [
         {
           "created": "2026-11-05T22:45:51Z",
-          "downloads": 134,
+          "downloads": 137,
           "hash": "ce76236f873717a2dd9596ba7e5c698d6f503dcd16a31c0e0f5caa6547baf579",
           "name": "1.0.2-9292e6b",
           "updates": 45
@@ -11816,7 +11823,7 @@
       "author": "nicholasyoannou",
       "created": "2026-10-21T20:02:04Z",
       "description": "Turn SSH on or off, choose whether it starts at boot, and set your Steam Deck account password.",
-      "downloads": 55,
+      "downloads": 57,
       "id": 472,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/SSH%20Switch-b244566304d15edd15390b33e4598ea7177cfaafa92684b69ea8475868ad6852.png",
       "name": "SSH Switch",
@@ -11826,14 +11833,14 @@
         "utility"
       ],
       "updated": "2026-12-06T09:50:52Z",
-      "updates": 12,
+      "updates": 13,
       "versions": [
         {
           "created": "2026-12-06T09:50:52Z",
-          "downloads": 2,
+          "downloads": 4,
           "hash": "8fe427fc3a7ab7b66fba061af8042fc5319b493c40ac5e42fe60d17d667e3b5a",
           "name": "0.2.4-3c5f50c",
-          "updates": 12
+          "updates": 13
         },
         {
           "created": "2026-10-21T20:02:04Z",
@@ -11849,7 +11856,7 @@
       "author": "ynhhoJ",
       "created": "2026-11-01T15:09:14Z",
       "description": "Bring social features to non-Steam games in Steam's interface. View friends' activity, share comments, and see RetroAchievements progress. Optionally share playtime with the PlayTime plugin.",
-      "downloads": 350,
+      "downloads": 354,
       "id": 473,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Activity-a0df82438074cee7abeaccba1cd2bb58cb9aec045f4a7dad8f7e0a5d3862317c.png",
       "name": "Activity",
@@ -11863,7 +11870,7 @@
       "versions": [
         {
           "created": "2026-11-01T15:09:14Z",
-          "downloads": 350,
+          "downloads": 354,
           "hash": "0cfe4ee194b99b53b7e8b9ed3b6ed5fc9281a3dafaa80d07e066ad065846b90e",
           "name": "0.0.1-fcbdf08",
           "updates": 7
@@ -11885,14 +11892,14 @@
         "root"
       ],
       "updated": "2026-11-21T09:52:58Z",
-      "updates": 87,
+      "updates": 88,
       "versions": [
         {
           "created": "2026-11-21T09:52:58Z",
           "downloads": 5,
           "hash": "39395384f9988c41d77b532f5c6661c40ddd7e6c0648f7b85bede19573105e8a",
           "name": "0.0.5-6e2eefc",
-          "updates": 49
+          "updates": 50
         },
         {
           "created": "2026-11-05T22:29:07Z",
@@ -11908,7 +11915,7 @@
       "author": "Store Shortcut contributors",
       "created": "2026-11-16T06:47:27Z",
       "description": "Open a library game's Steam store page from its context menu, or with L3/R3 while its capsule is focused.",
-      "downloads": 102,
+      "downloads": 103,
       "id": 475,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Store%20Shortcut-42384cf1a165ba59220318814bddd10c74583b83ee9c25a01bd29f9626ffa401.png",
       "name": "Store Shortcut",
@@ -11922,7 +11929,7 @@
       "versions": [
         {
           "created": "2026-11-16T06:47:27Z",
-          "downloads": 102,
+          "downloads": 103,
           "hash": "9d2702b55bb8b10f8da28a60f3b5dfc24883dd401f72189f9247ebd64afada8b",
           "name": "1.1.3-a44e0c0",
           "updates": 0
@@ -11934,7 +11941,7 @@
       "author": "olivervbk",
       "created": "2026-11-21T10:09:37Z",
       "description": "Record and replay precise gamepad macros.",
-      "downloads": 29,
+      "downloads": 30,
       "id": 476,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20Macro-5a6cc283d64c770f42a6076307d0c31093b780c7f29b50a3a0a8d5c5d4be71b8.jpg",
       "name": "Decky Macro",
@@ -11948,7 +11955,7 @@
       "versions": [
         {
           "created": "2026-11-21T10:09:37Z",
-          "downloads": 29,
+          "downloads": 30,
           "hash": "3466e3968afba976c9c1fcc15a8b87ef8cbad1e99b29a655e053449e0cb251d0",
           "name": "1.2.0-9061fc2",
           "updates": 1
@@ -11960,7 +11967,7 @@
       "author": "Dmitriy Starohorodskyi",
       "created": "2026-11-21T10:17:30Z",
       "description": "Adjustable black rounded display corners in Gaming Mode.",
-      "downloads": 59,
+      "downloads": 62,
       "id": 477,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Round%20Corners-ca4ca5dad424838986fee0a805d697aded3db121b86cba7c18561ecdb48a5819.png",
       "name": "Round Corners",
@@ -11968,21 +11975,21 @@
         "appearance"
       ],
       "updated": "2026-11-26T08:43:08Z",
-      "updates": 3,
+      "updates": 5,
       "versions": [
         {
           "created": "2026-11-26T08:43:08Z",
-          "downloads": 36,
+          "downloads": 39,
           "hash": "092cbc26c61273baef713da8a2d018701a8e2a65a7aac339cd9059244757c3f6",
           "name": "1.1.0-89c17c5",
-          "updates": 3
+          "updates": 4
         },
         {
           "created": "2026-11-21T10:17:30Z",
           "downloads": 23,
           "hash": "c914f56352e8bc185156d05422d10f5bad81450b79857c1cde803b8594077587",
           "name": "1.1.0-cdd54bb",
-          "updates": 0
+          "updates": 1
         }
       ],
       "visible": true
@@ -11991,7 +11998,7 @@
       "author": "DeckFilter",
       "created": "2026-11-23T04:36:40Z",
       "description": "Battery tracker plugin",
-      "downloads": 37,
+      "downloads": 40,
       "id": 478,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Battery%20Tracker-7f96c2176e20d1dba4a107e78430aa477662a98c722465556aebf89aab916450.png",
       "name": "Battery Tracker",
@@ -12000,14 +12007,14 @@
         "template"
       ],
       "updated": "2026-12-06T10:35:08Z",
-      "updates": 497,
+      "updates": 519,
       "versions": [
         {
           "created": "2026-12-06T10:35:08Z",
-          "downloads": 7,
+          "downloads": 10,
           "hash": "9e73951d822802d917053e363c080728af488ddd683a4f3301db4bd93cd4b828",
           "name": "0.3.4-268581b",
-          "updates": 182
+          "updates": 204
         },
         {
           "created": "2026-11-23T04:36:40Z",
@@ -12023,7 +12030,7 @@
       "author": "Justin Parisio",
       "created": "2026-11-26T08:42:59Z",
       "description": "Displays a badge on the tiles of Steam games you've 100% completed. Choose Steam's Completed icon, a platinum trophy, or your own image. Detection runs automatically against Steam's local achievement data \u2014 no API key, no setup. Position and size are configurable.",
-      "downloads": 61,
+      "downloads": 64,
       "id": 479,
       "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Completionist-5e305ee2548a0dc7632e7b7a7d91de2391f4bb03bdf37782e2eb762a79b785c4.png",
       "name": "Completionist",
@@ -12033,12 +12040,19 @@
         "library",
         "qol"
       ],
-      "updated": "2026-12-08T10:57:46Z",
-      "updates": 14,
+      "updated": "2026-12-11T18:32:50Z",
+      "updates": 15,
       "versions": [
         {
+          "created": "2026-12-11T18:32:50Z",
+          "downloads": 2,
+          "hash": "243704b5f12e95c263eb6223d5409b506cac884d1466646fe3f8defb1b493bb0",
+          "name": "1.0.0-2b0cc55",
+          "updates": 1
+        },
+        {
           "created": "2026-12-08T10:57:46Z",
-          "downloads": 10,
+          "downloads": 11,
           "hash": "ef37b9da219c8c2f54eb2b8d5e28d716ebc213e26ca59f0824169ac04a755c0e",
           "name": "1.0.0-7f30af8",
           "updates": 12
@@ -12076,6 +12090,31 @@
           "hash": "eb44bc4e89cf02c8929eaea61883a77a636cb130d748180a972c4a60e951d865",
           "name": "1.0.9-afd47ca",
           "updates": 1
+        }
+      ],
+      "visible": true
+    },
+    {
+      "author": "Gryphou",
+      "created": "2026-12-11T14:33:58Z",
+      "description": "Wake and stop your Windows PCs from Game Mode.",
+      "downloads": 1,
+      "id": 481,
+      "image_url": "https://cdn.tzatzikiweeb.moe/file/steam-deck-homebrew/artifact_images/Decky%20My%20Rig-d8ce97b3a02cc504d184ed38bc67e99269a1af2ee49859959d61821a1b947d55.png",
+      "name": "Decky My Rig",
+      "tags": [
+        "network",
+        "utility"
+      ],
+      "updated": "2026-12-11T14:33:58Z",
+      "updates": 0,
+      "versions": [
+        {
+          "created": "2026-12-11T14:33:58Z",
+          "downloads": 1,
+          "hash": "ffa708f1b16ab70a8dfbf804b0d60d91a596c7e20c8b95f8f60d57ee0568aafa",
+          "name": "0.0.0-a59c3c4",
+          "updates": 0
         }
       ],
       "visible": true
