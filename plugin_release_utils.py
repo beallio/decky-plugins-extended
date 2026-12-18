@@ -823,6 +823,10 @@ _VERSION_IN_TAG = re.compile(
 _SEMVER = re.compile(
     r"^(\d+)(?:\.(\d+))?(?:\.(\d+))?(?:\.(\d+))?(?:-([0-9A-Za-z.\-]+))?(?:\+[0-9A-Za-z.\-]+)?$"
 )
+# Fork version: upstream base followed by -rust.N and optional -rc.M.
+_FORK_VERSION = re.compile(
+    r"^(\d+)\.(\d+)\.(\d+)-rust\.(\d+)(?:-rc\.(\d+))?(?:\+[0-9A-Za-z.\-]+)?$"
+)
 
 
 def normalize_version(tag_name: str) -> str:
@@ -869,10 +873,25 @@ def version_sort_key(name: str, created: str = "") -> tuple:
     number sort last.
 
     A prerelease ranks below the release it leads to: 1.0.0 > 1.0.0-beta.1.
+    Fork releases rank above upstream X.Y.Z: X.Y.Z < X.Y.Z-rust.N-rc.M < X.Y.Z-rust.N.
     """
+    fork = _FORK_VERSION.fullmatch((name or "").strip())
+    if fork:
+        major, minor, patch, rust, rc = fork.groups()
+        return (
+            1,
+            int(major),
+            int(minor),
+            int(patch),
+            0,
+            int(rust),
+            0 if rc is not None else 1,
+            [(0, int(rc), "")] if rc is not None else [],
+            created,
+        )
     parsed = parse_semver(name)
     if parsed is None:
-        return (0, 0, 0, 0, 0, 0, [], created)
+        return (0, 0, 0, 0, 0, 0, 0, [], created)
     major, minor, patch, revision, prerelease = parsed
     return (
         1,
@@ -880,6 +899,7 @@ def version_sort_key(name: str, created: str = "") -> tuple:
         minor,
         patch,
         revision,
+        0,
         0 if prerelease else 1,
         prerelease,
         created,

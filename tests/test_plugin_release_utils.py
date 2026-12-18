@@ -820,6 +820,24 @@ def test_version_sort_key_orders_numeric_revisions_and_prereleases():
     assert version_sort_key("1.2.3.4.5", created) < version_sort_key("0.7.6", created)
 
 
+def test_version_sort_key_orders_fork_releases_below_final_and_above_upstream():
+    created = "2026-01-01T00:00:00Z"
+    versions = [
+        "2.1.3",
+        "2.1.4",
+        "2.1.4-rust.1-rc.2",
+        "2.1.4-rust.1-rc.14",
+        "2.1.4-rust.1",
+        "2.1.4-rust.2-rc.1",
+        "2.1.4-rust.2",
+        "2.1.4-rust.10",
+        "2.1.5-rc.1",
+        "2.1.5",
+    ]
+    keys = [version_sort_key(version, created) for version in versions]
+    assert all(lower < higher for lower, higher in zip(keys, keys[1:]))
+
+
 def test_version_sort_key_preserves_created_tiebreaker():
     older = "2026-01-01T00:00:00Z"
     newer = "2026-02-01T00:00:00Z"

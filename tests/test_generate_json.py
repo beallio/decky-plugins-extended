@@ -476,6 +476,18 @@ class GenerateJsonTests(unittest.TestCase):
             ["2.0.0", "2.0.0-beta.10", "2.0.0-beta.2", "1.0.1", "nightly"],
         )
 
+    def test_sort_versions_orders_fork_releases_below_final(self):
+        versions = [
+            {"name": "2.1.4-rust.1-rc.14", "created": "2026-12-17T06:55:43Z"},
+            {"name": "2.1.4", "created": "2026-10-12T00:49:30Z"},
+            {"name": "2.1.4-rust.1", "created": "2026-12-17T16:01:16Z"},
+        ]
+
+        self.assertEqual(
+            [v["name"] for v in generate_json.sort_versions(versions)],
+            ["2.1.4-rust.1", "2.1.4-rust.1-rc.14", "2.1.4"],
+        )
+
     def test_official_latest_version_uses_semver_order_not_position(self):
         entry = {
             "versions": [
