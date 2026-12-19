@@ -39,7 +39,8 @@
     "1.1.2-32e0fb9",
     "1.1.3-eb7000e",
     "1.1.4",
-    "1.1.4-270594c"
+    "1.1.4-270594c",
+    "1.1.6-d202eaf"
   ],
   "https://github.com/bkohler616/tunneldeck": [
     "1.0.1",
@@ -166,6 +167,11 @@
     "2.1.2",
     "2.1.3",
     "2.1.3-f191788"
+  ],
+  "https://github.com/elyarim/deckamine": [
+    "1.0.1-5677420",
+    "1.0.2",
+    "1.0.2-9292e6b"
   ],
   "https://github.com/emudeck/emudecky": [
     "1.0.2",
@@ -300,6 +306,7 @@
     "1.0.2",
     "1.0.2-4b26f82",
     "1.0.3-24bbc69",
+    "1.0.4",
     "1.0.4-fb0d450"
   ],
   "https://github.com/maroun2/deck-progress-tracker": [
@@ -453,6 +460,7 @@
   "https://github.com/ohaiibuzzle/decky-dot-dns": [
     "0.0.2",
     "0.0.4-d6ba4c6",
+    "0.0.5",
     "0.0.5-6e2eefc"
   ],
   "https://github.com/ohaiibuzzle/decky-spoof-dpi": [
@@ -539,6 +547,8 @@
     "2.0.21-eba7c6e",
     "2.0.24",
     "2.0.24-1d03fd1",
+    "2.0.25",
+    "2.0.25-3b598a8",
     "2.0.3",
     "2.0.3-bae1e28",
     "2.0.4",
@@ -592,6 +602,7 @@
     "2.9.1",
     "2.9.1-07edf34",
     "3.0.1-1a124d2",
+    "3.1.1",
     "3.1.1-6939a7a"
   ],
   "https://github.com/totallynotbakadestroyer/decky-undervolt": [
@@ -678,5 +689,10 @@
     "0.11.10",
     "0.11.15",
     "0.9.1"
+  ],
+  "https://github.com/zomars/audio-output-switcher": [
+    "1.4.0-10323d2",
+    "1.4.1",
+    "1.4.1-a15380d"
   ]
 }

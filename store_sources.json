@@ -1,4 +1,7 @@
 {
+  "Activity": [
+    "https://github.com/o3h3-activity/activity-decky"
+  ],
   "AlarMe": [
     "https://github.com/lemossilva/alarme-decky-plugin"
   ],
@@ -7,6 +10,9 @@
   ],
   "Audio Loader": [
     "https://github.com/deckthemes/sdh-audioloader"
+  ],
+  "Audio Output Switcher": [
+    "https://github.com/zomars/audio-output-switcher"
   ],
   "AutoFlatpaks": [
     "https://github.com/jurassicplayer/decky-autoflatpaks"
@@ -49,6 +55,9 @@
   ],
   "deck settings": [
     "https://github.com/davocarli/sharedeck-y"
+  ],
+  "Deckamine": [
+    "https://github.com/elyarim/deckamine"
   ],
   "DeckMTP": [
     "https://github.com/dafta/deckmtp"

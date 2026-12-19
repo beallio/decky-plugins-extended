@@ -19,6 +19,7 @@ https://github.com/davocarli/deck-roulette
 https://github.com/decksettings/decky-game-settings
 https://github.com/decksettings/decky-virtual-surround-sound
 https://github.com/deckthemes/sdh-cssloader
+https://github.com/elyarim/deckamine
 https://github.com/emudeck/emudecky
 https://github.com/felipejfc/decky-wifi-locker
 https://github.com/gedasfx/decky-cloud-save
@@ -64,3 +65,4 @@ https://github.com/wurielle/decky-launch-options
 https://github.com/wynn1212/sdh-pausegames
 https://github.com/xfangfang/deckyinhibitscreensaver
 https://github.com/xxjsonderuloxx/decky-framegen
+https://github.com/zomars/audio-output-switcher
