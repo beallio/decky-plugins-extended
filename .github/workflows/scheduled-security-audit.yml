@@ -444,6 +444,7 @@ jobs:
           errors=${errors:-No AUDIT_ERROR or BLOCK report is available. Examine the failed jobs in the run.}
           # Comment only when the errors differ from the latest bot report (A, B, A posts three times).
           marker="<!-- audit-errors:$(sha256sum <<<"$errors" | cut -c1-16) -->"
+          # shellcheck disable=SC2016  # The backticks are Markdown, not a command.
           body=$(printf 'Scheduled Security Audit failed: %s\n\nJob results: %s\n\n```text\n%s\n```\n\n%s\n' \
             "$RUN_URL" "$RESULTS" "$errors" "$marker")
           if [[ -z "$issue" ]]; then
