@@ -140,15 +140,15 @@ jobs:
         id: publish
         if: steps.discovery.outputs.refreshed == 'true'
         run: |
-          tracked='store_plugins.txt store_versions.json store_sources.json store_catalogs.json'
-          if git diff --quiet -- $tracked; then
+          tracked=(store_plugins.txt store_versions.json store_sources.json store_catalogs.json)
+          if git diff --quiet -- "${tracked[@]}"; then
             echo "Catalog source data is already current."
             exit 0
           fi
 
           git config user.name "decky-plugins-extended catalog bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- $tracked
+          git add -- "${tracked[@]}"
           git commit -m "chore(catalog): refresh official store source data"
 
           git status --porcelain
