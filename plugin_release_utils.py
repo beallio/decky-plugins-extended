@@ -931,11 +931,18 @@ def release_exceeds_download_limit(release: dict[str, Any], max_bytes: int) -> b
     return isinstance(size, int) and not isinstance(size, bool) and size > max_bytes
 
 
+# Decky Loader's plugin template keeps pull request test builds in this prerelease.
+# Its files change and disappear with the pull requests, so it is not a version.
+PR_BUILDS_TAG = "pr-builds"
+
+
 def is_release_eligible(
     release: dict[str, Any],
     allow_prerelease: bool = True,
 ) -> bool:
     """Return whether a release may be audited or published by a consumer."""
+    if release.get("tag_name") == PR_BUILDS_TAG:
+        return False
     if release.get("draft") or not has_exactly_one_zip(release):
         return False
     return allow_prerelease or not release.get("prerelease")

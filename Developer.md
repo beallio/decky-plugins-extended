@@ -180,7 +180,8 @@ audit matching still requires the exact case-sensitive tag and artifact hash.
 
 Stable releases are included in both catalogs. GitHub prereleases are included
 only in the testing catalog. Releases with zero or multiple `.zip` assets are
-skipped.
+skipped. The `pr-builds` prerelease is also skipped: it holds pull request test
+builds for Decky Loader's Testing page, not a version.
 
 The official feeds can list a plugin before it has any published versions.
 The generator keeps that entry available for GitHub release merging, preserving
