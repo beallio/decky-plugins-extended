@@ -4736,6 +4736,50 @@ class TestSourceArtifactDiffSnapshot(unittest.TestCase):
         self.assertEqual(summary["zip_only_executables"], [])
         self.assertEqual(findings, [])
 
+    def test_snapshot_adapter_accepts_identical_files_moved_by_packaging(self):
+        elf = b"\x7fELF\x02\x01\x01\x00abc"
+        snapshot = self._mk_source_snapshot(
+            {
+                "backend/main.py": b"print('a')\nprint('b')\n",
+                "backend/util.py": b"print('util')\n",
+                "backend/bin/helper": elf,
+            }
+        )
+        summary, findings, status = self._snapshot_compare(
+            {
+                "plugin/main.py": b"print('a')\r\nprint('b')\r\n",
+                "plugin/util.py": b"print('util')\n",
+                "plugin/bin/helper": elf,
+            },
+            snapshot,
+        )
+
+        self.assertEqual(status.status, "passed")
+        self.assertEqual(summary["zip_only_scripts"], [])
+        self.assertEqual(summary["zip_only_executables"], [])
+        self.assertEqual(findings, [])
+
+    def test_snapshot_adapter_flags_moved_files_that_changed_or_were_renamed(self):
+        snapshot = self._mk_source_snapshot(
+            {
+                "backend/main.py": b"print('source')\n",
+                "backend/util.py": b"print('util')\n",
+            }
+        )
+        summary, findings, status = self._snapshot_compare(
+            {
+                "plugin/main.py": b"print('changed')\n",
+                "plugin/renamed.py": b"print('util')\n",
+            },
+            snapshot,
+        )
+
+        self.assertEqual(status.status, "found_issue")
+        self.assertEqual(
+            summary["zip_only_scripts"], ["plugin/main.py", "plugin/renamed.py"]
+        )
+        self.assertEqual({f.rule_id for f in findings}, {"ZIP_ONLY_SCRIPT"})
+
     def test_snapshot_adapter_classifies_elf_only_as_executable(self):
         snapshot = self._mk_source_snapshot({"plugin/main.py": b"print('source')"})
         summary, findings, status = self._snapshot_compare(

@@ -3064,6 +3064,9 @@ def compare_source_and_artifact_from_snapshot(
     source_tree_exact, source_tree_lower, source_path_lower, source_entries = (
         _snapshot_source_inventory_lookup(source_snapshot.inventory)
     )
+    source_name_hashes = {
+        (posixpath.basename(path), sha) for path, sha in source_tree_exact.items()
+    }
 
     summary["checked"] = True
 
@@ -3105,6 +3108,13 @@ def compare_source_and_artifact_from_snapshot(
                 continue
 
             if not in_source:
+                # Packaging may move files (e.g. backend/main.py to main.py).
+                if (fname, git_blob_sha1(raw)) in source_name_hashes or (
+                    fname,
+                    git_blob_sha1(raw.replace(b"\r\n", b"\n")),
+                ) in source_name_hashes:
+                    continue
+
                 bin_info = identify_binary(raw[:16], rel_path)
                 if bin_info:
                     summary["zip_only_executables"].append(rel_path)
