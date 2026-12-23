@@ -186,7 +186,7 @@ https://github.com/RhanCandia/decky-sidedeck
 https://github.com/scallsen/japanese-lookup
 https://github.com/barrence01/decky-file-explorer
 https://github.com/MarioWork/retroachievements-decky
-https://github.com/matthieupoupin3704-alt/AirDeck
+https://github.com/chebmann/AirDeck
 https://github.com/Hintay/decky-manifest-downloader
 https://github.com/thedavidweng/DeckPad
 https://github.com/YAHUkhannan/decky-game-presence
