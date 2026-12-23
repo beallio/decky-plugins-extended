@@ -180,6 +180,9 @@ def test_release_eligibility_is_shared_for_stable_testing_and_audit_consumers():
     assert not pru.is_release_eligible(no_zip, allow_prerelease=True)
     assert not pru.is_release_eligible(multi_zip, allow_prerelease=True)
 
+    pr_builds = {**prerelease, "tag_name": "pr-builds"}
+    assert not pru.is_release_eligible(pr_builds, allow_prerelease=True)
+
 
 def test_ordered_eligible_releases_is_deterministic_and_missing_timestamps_sort_last():
     newest = _release(1, 10, published_at="2025-03-01T00:00:00Z")
