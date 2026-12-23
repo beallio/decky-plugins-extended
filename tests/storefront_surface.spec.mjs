@@ -841,6 +841,24 @@ test("detail view ranks related plugins by shared tags and downloads", async ({ 
   await expect(provenance).not.toContainText("Unknown");
 });
 
+test("status text that is too wide for its cell stays centered", async ({ page }) => {
+  await loadStorefront(page);
+  await page.setViewportSize({ width: 390, height: 844 });
+  // Wide letters give the same result with the fonts of every computer.
+  await page.addStyleTag({ content: ".status-item { letter-spacing: .3em !important; } .status-label { letter-spacing: inherit !important; }" });
+  const offsets = await page.locator(".status-item").evaluateAll((cells) => {
+    const midpoint = (element) => {
+      const rect = element.getBoundingClientRect();
+      return rect.left + rect.width / 2;
+    };
+    return cells.flatMap((cell) =>
+      [".status-content", ".status-label-content"].map((part) => midpoint(cell.querySelector(part)) - midpoint(cell)),
+    );
+  });
+  assert.equal(offsets.length, 8);
+  assert.ok(offsets.every((offset) => Math.abs(offset) <= 2), `offsets: ${offsets}`);
+});
+
 test("status cells stay centered and the mobile and desktop surfaces do not overflow", async ({ page }) => {
   await loadStorefront(page);
   const screenshots = [];
