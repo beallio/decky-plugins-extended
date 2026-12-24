@@ -249,3 +249,4 @@ https://github.com/JDLKMR/Decky-CheevoViewer
 https://github.com/beallio/decky-syncthing-rust
 https://github.com/JDLKMR/Decky-Picture-in-Picture
 https://github.com/JDLKMR/Decky-Window-Switcher
+https://github.com/JDLKMR/Decky-Context-Sorter
