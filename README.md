@@ -1,5 +1,8 @@
 # Decky Plugins Extended
 
+> [!IMPORTANT]
+> This is not a Decky Loader plugin. This is a custom store to be used in Decky Loader (and derivatives)
+
 Get newer versions of Decky plugins without waiting for them to reach the
 official Decky store.
 
