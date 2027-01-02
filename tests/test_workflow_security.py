@@ -255,6 +255,12 @@ class WorkflowSecurityTests(unittest.TestCase):
         ):
             job = self._job_body(workflow, job_name)
             self.assertIn("name: Save scanner package cache", job)
+            # A fixed key would pin the first archives ever saved.
+            self.assertIn(
+                "key: ${{ steps.scanner-package-cache-key.outputs.key }}-"
+                "${{ hashFiles('.scanner-package-cache/apt-archives/*.deb') }}",
+                job,
+            )
             self.assertIn(
                 "actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9", job
             )

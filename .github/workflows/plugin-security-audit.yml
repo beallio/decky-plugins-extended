@@ -279,7 +279,8 @@ jobs:
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
         with:
           path: .scanner-package-cache/apt-archives
-          key: ${{ steps.scanner-package-cache-key.outputs.key }}
+          # Saved caches are immutable: key by content so new packages replace old ones.
+          key: ${{ steps.scanner-package-cache-key.outputs.key }}-${{ hashFiles('.scanner-package-cache/apt-archives/*.deb') }}
 
       - name: Start ClamAV daemon
         run: scripts/start-clamd
@@ -496,7 +497,8 @@ jobs:
         uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9
         with:
           path: .scanner-package-cache/apt-archives
-          key: ${{ steps.scanner-package-cache-key.outputs.key }}
+          # Saved caches are immutable: key by content so new packages replace old ones.
+          key: ${{ steps.scanner-package-cache-key.outputs.key }}-${{ hashFiles('.scanner-package-cache/apt-archives/*.deb') }}
 
       - name: Run fast single-release smoke audit
         id: smoke

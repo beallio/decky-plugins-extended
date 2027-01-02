@@ -159,6 +159,10 @@ if [[ ! -d "$archive_dir" ]]; then
   exit 100
 fi
 
+if [[ -n "${FAKE_APT_INTERRUPT_ONCE:-}" && "$*" == *"--no-download"* ]]; then
+  printf '%s\\n' 'E: Unable to fetch some archives' >&2
+  exit 100
+fi
 archive="$archive_dir/fake-clamav_1.0_all.deb"
 expected_contents="${FAKE_APT_ARCHIVE_CONTENT:-signed-indexed-archive}"
 expected_checksum="$(printf '%s' "$expected_contents" | sha256sum | awk '{print $1}')"
@@ -177,6 +181,10 @@ else
   printf 'Get:1 mirror.example fake-clamav [1 B]\\n'
   printf '%s' "$expected_contents" > "$archive"
   printf '%s\\n' "apt-get cache-download $archive" >> "$FAKE_COMMAND_LOG"
+  if [[ -n "${FAKE_APT_INTERRUPT_ONCE:-}" && ! -e "$FAKE_APT_INTERRUPT_ONCE" ]]; then
+    : > "$FAKE_APT_INTERRUPT_ONCE"
+    exit 100
+  fi
 fi
 [[ -z "${FAKE_APT_INSTALL_MARKER:-}" ]] || : > "$FAKE_APT_INSTALL_MARKER"
 if [[ "$keep_downloaded_packages" != true ]] || [[ "${FAKE_APT_DELETE_ARCHIVES_AFTER_INSTALL:-}" == "1" ]]; then
@@ -813,6 +821,33 @@ def test_scanner_bootstrap_cold_cache_retention_supports_a_warm_second_run(tmp_p
     assert warm_result.returncode == 0, warm_result.stderr
     assert warm_archive_result.returncode == 0, warm_archive_result.stderr
     assert "cache=warm downloaded=false archive-retained=true" in warm_result.stdout
+    commands = (tmp_path / "commands.log").read_text(encoding="utf-8")
+    assert commands.count("apt-get cache-download") == 1
+
+
+def test_scanner_bootstrap_retry_keeps_archives_fetched_by_interrupted_attempt(
+    tmp_path,
+):
+    archive_dir = tmp_path / "apt-archives"
+    archive_dir.mkdir()
+    stale = archive_dir / "fake-clamav_0.9_all.deb"
+    stale.write_text("superseded archive", encoding="utf-8")
+    environment = _fake_environment(
+        tmp_path,
+        FAKE_APT_PACKAGE_CACHE="1",
+        FAKE_APT_INTERRUPT_ONCE=str(tmp_path / "interrupted"),
+        BASE_APT_ARCHIVE_DIR=str(archive_dir),
+    )
+
+    result = _run_bootstrap(
+        tmp_path,
+        script=_script_with_short_timeouts(tmp_path, APT_RETRY_BACKOFF_SECONDS=0),
+        environment=environment,
+    )
+
+    assert result.returncode == 0, result.stderr
+    assert "phase=install base packages retry=1/2" in result.stderr
+    assert not stale.exists()
     commands = (tmp_path / "commands.log").read_text(encoding="utf-8")
     assert commands.count("apt-get cache-download") == 1
 

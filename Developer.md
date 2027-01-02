@@ -702,6 +702,9 @@ before setup and save it afterwards; its key includes the runner OS identity
 (rather than an image build that can vary between shards), the exact
 base-package set (`wget`, `apt-transport-https`, `gnupg`, `lsb-release`,
 `clamav`, `clamav-daemon`, and `clamdscan`), and the bootstrap script's SHA-256.
+The save key also ends with a hash of the archives. GitHub never overwrites a
+saved cache, so this suffix lets a new ClamAV package replace the old archives.
+The restore step has no suffix and takes the newest cache with its prefix.
 During a cold base-package install, the bootstrap tells APT to retain the
 downloaded archives in that directory, then removes APT's transient `lock`
 file and `partial/` working directory before the cache save. The install phase
@@ -713,7 +716,9 @@ That cache is untrusted input. Before a cached archive is installed, APT checks
 it against the signed package index with its normal checksum verification; the
 bootstrap never installs a cached `.deb` with `dpkg -i`. A checksum mismatch
 causes the bootstrap to discard the restored archives and perform a cold,
-signed-index-verified install. That verification makes the OS-level cache key
+signed-index-verified install. If an install attempt is interrupted, the retry
+keeps the archives that attempt fetched and downloads only the rest. That
+verification makes the OS-level cache key
 granularity safe even when a restored archive no longer matches the current
 index. Cache reuse therefore never bypasses signed-index verification. A valid
 warm cache takes APT's no-download path and logs
