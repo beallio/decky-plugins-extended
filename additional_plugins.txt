@@ -139,7 +139,6 @@ https://github.com/codevski/decky-ftpd
 https://github.com/18798aa12/DeckyMods
 https://github.com/Rayekkk/SpotiDeck
 https://github.com/otisabiburada/decky-video-pip
-https://github.com/sadxpc/steamdeck-discord-status
 https://github.com/Ch1mpleo/decky-dns-unblock
 https://github.com/xXJSONDeruloXx/omfg-deck
 https://github.com/xXJSONDeruloXx/decky-nested-desktop
@@ -235,7 +234,7 @@ https://github.com/JDLKMR/Decky-Launch-Manager
 https://github.com/JDLKMR/DateDeck
 https://github.com/JDLKMR/Emuchievements
 https://github.com/JDLKMR/playcount-decky
-https://github.com/JDLKMR/deck-roulette
+https://github.com/JDLKMR/DeckRoulette
 https://github.com/JDLKMR/Museck
 https://github.com/JDLKMR/Decky-GlucoDeck
 https://github.com/JDLKMR/Remove-Decky-Warnings
